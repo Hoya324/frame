@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T18:35:24.002865+00:00",
+  "generated_at": "2026-11-30T00:16:51.297577+00:00",
   "exhibitions": [
     {
       "id": "aa1868e0dbbf",
@@ -90898,7 +90898,7 @@
       "price_max": null,
       "start_date": "2026-10-16",
       "end_date": "2026-11-28",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "020ae6e78a04",
@@ -103780,7 +103780,7 @@
       "price_max": null,
       "start_date": "2026-10-22",
       "end_date": "2026-11-28",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "02db9d878919",
@@ -107226,7 +107226,7 @@
       "price_max": null,
       "start_date": "2026-10-22",
       "end_date": "2026-11-28",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "e56f6a95848f",
@@ -108181,7 +108181,7 @@
       "price_max": null,
       "start_date": "2026-11-14",
       "end_date": "2026-11-28",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "275ea47887fd",
@@ -109749,7 +109749,7 @@
       "price_max": null,
       "start_date": "2026-11-13",
       "end_date": "2026-11-28",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "75b535c40c0e",
@@ -109877,7 +109877,7 @@
       "price_max": null,
       "start_date": "2026-11-10",
       "end_date": "2026-11-28",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "ca7f1ae6eb50",
@@ -110129,7 +110129,7 @@
       "price_max": null,
       "start_date": "2026-11-10",
       "end_date": "2026-11-28",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "f00fc907708f",
@@ -113899,18 +113899,11 @@
       "popularity_score": null
     },
     {
-      "id": "251627e80f6a",
+      "id": "16f9c4364da8",
       "source": "gallery_now",
-      "title": "<풍경을 사유하다 Contemplating the Landscape>남경민 개인전",
-      "lang": "ko",
-      "tr": {
-        "en": {
-          "title": "Nam Kyung-min Solo Exhibition <Contemplating the Landscape>"
-        },
-        "ja": {
-          "title": "ナム・ギョンミン 個展 <風景を思惟する Contemplating the Landscape>"
-        }
-      },
+      "title": "<풍경을 사유하다 Meditations on the Mindscape>남경민 개인전",
+      "lang": null,
+      "tr": {},
       "poster_image_url": "https://blogthumb.pstatic.net/MjAyNjExMTlfMTE2/MDAxNzk1MDc0ODYxMjY5.Gi31tEEza0PvdEYjDjK73wyA0v394QyW47MyRySziGgg.4Z99J5Vo81hX-ljKjzJXCq-RsptBoZDKdn2DELNLVREg.JPEG/%B9%E3%C0%C7_%C1%A4%BF%F8%B0%FA_%BC%F6%BF%B5%C0%E5%2C_130.3x162cm%2C_Oil_on_linen%2C_2026.jpg?type=s3",
       "description": null,
       "medium": "photo",
@@ -115562,7 +115555,7 @@
       "price_max": null,
       "start_date": "2026-11-22",
       "end_date": "2026-11-28",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "56dcce833be6",
@@ -115764,7 +115757,7 @@
       "price_max": null,
       "start_date": "2026-11-14",
       "end_date": "2026-11-28",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "fcfa773c090a",
@@ -116888,7 +116881,7 @@
       "price_max": null,
       "start_date": "2026-10-24",
       "end_date": "2026-11-28",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "56667e9fa67c",
@@ -118169,21 +118162,14 @@
       "popularity_score": null
     },
     {
-      "id": "bd3ed8b00530",
-      "source": "tokyo_art_beat",
-      "title": "中島里菜 「赤い靴を履いて」",
-      "lang": "ja",
-      "tr": {
-        "ko": {
-          "title": "나카지마 리나 「빨간 구두를 신고」"
-        },
-        "en": {
-          "title": "Nakajima Rina \"Wearing Red Shoes\""
-        }
-      },
-      "poster_image_url": "https://cdn.prod.tabdev.net/asset_files/uploaded/2026-11/321631ab/12365b24-a2c8-4fe9-ac2a-9c7133af8815.jpeg",
-      "description": null,
-      "medium": "mixed",
+      "id": "d78590e22a3a",
+      "source": "totem_pole",
+      "title": "In My Red Shoes",
+      "lang": null,
+      "tr": {},
+      "poster_image_url": "https://tppg.jp/wp/wp-content/uploads/2026/10/0001.jpg",
+      "description": "中島 里菜 / NAKAJIMA Rina\n\n赤い靴を履いて / In My Red Shoes\n\n2026.12.15 (tue) – 12.27 (sun)\n\nOpen 12:00 – 19:00 Closed Mondays\n\n幼い頃、祖母が赤い靴を買ってくれた。私はその靴が大のお気に入りで、スーパーに行くのにも東京に行くのにも履いていった。いつかつま先の赤が剥がれて、いつの日にか履かなくなった。赤い靴もそれ以来履いていない。思い返せばそのような出来事が続いては繰り返してばかりいる気がする。ステッドラーの消しゴムも、四葉のクローバーのカバンも、押し花で作った栞ですら、すっかり忘れてしまうのだから不思議だ。写真を見返していると、自分がかつて大切にしていたものが甦る。忘れてしまってごめんねという気持ちを抱きしめながら、また赤い靴を履いて風にのって歩いていこう。\n\n中島 里菜 / NAKAJIMA Rina\n\n2001年 長野県伊那市生まれ2021年 専門学校 東京ビジュアルアーツ写真学科卒業2024年- GRAF Publishers 所属活動2020年3月 個展「とるにたらないものもの」 長野県辰野 甘酒屋an’s2021年3月 グループ展「透明な布」東京都馬喰町 Roonee 247Fine Arts2021年3月 吉祥寺ZINEフェス 出店2022年5月 写真集『海と玉ねぎ』 刊行 GRAF Publishers2022年5月 個展「海と玉ねぎ」 東京都新宿 サードディストリクトギャラリー2022年9月 個展「海と玉ねぎ」長野県下諏訪 ヤミヤ2022年12月 グループ展「GRAF Publishers10周年記念展」東京都新宿 眼科画廊2023年8月 グループ展「ユニバーサルミュージック『Music Time Travel-あの頃の夏へー』写真家レスリーキーと学生たちのコラボレーション展「夏の想い出の一枚」東京都原宿 creative space harajuku2024年7月 個展「DAYLIGHT」長野県伊那 汕2024年11月 Polycopies フランスパリ 出展2025年3月 グループ展「HOMETOWN」長野県伊那市 西町ガレージ2025年11月 ZINE『花の名前を知るとき』刊行 GRAF Publishers2025年11月 グループ展「大人の文化祭」長野県伊那市 momentom2026年10月 ZINE『今でも好きな歌』刊行 GRAF PublishersWebsitehttp://nakajimarina.com/",
+      "medium": "photo",
       "exhibition_type": "solo",
       "genre_tags": [],
       "fee_type": "free",
@@ -118212,6 +118198,12 @@
       },
       "artists": [
         {
+          "id": "4cb01155bced",
+          "name": "中島 里菜 / NAKAJIMA Rina",
+          "lang": null,
+          "tr": {}
+        },
+        {
           "id": "3c1eb20b2f67",
           "name": "中島里菜",
           "lang": "ja",
@@ -118225,7 +118217,7 @@
           }
         }
       ],
-      "source_url": "https://www.tokyoartbeat.com/events/-/Rina-Nakajima-In-My-Red-Shoes/2-D82-C04-B/2026-12-15",
+      "source_url": "https://tppg.jp/in-my-red-shoes/",
       "featured": false,
       "popularity_score": null
     },
@@ -175360,6 +175352,12 @@
           "name": "Tanaka Ikko"
         }
       }
+    },
+    {
+      "id": "4cb01155bced",
+      "name": "中島 里菜 / NAKAJIMA Rina",
+      "lang": null,
+      "tr": {}
     }
   ]
 }
