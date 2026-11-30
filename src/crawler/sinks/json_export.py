@@ -101,7 +101,7 @@ def _is_photo_relevant(row: dict) -> bool:
 # above can't merge them. We collapse them here, preferring the primary
 # (non-aggregator) row. tokyo_art_beat is Japan's cross-venue aggregator, the
 # JP analogue of artmap.
-_AGGREGATOR_SOURCES = {"artmap", "naver", "tokyo_art_beat"}
+_AGGREGATOR_SOURCES = {"artmap", "naver", "tokyo_art_beat", "mcst_culture"}
 
 # Title noise stripped before matching: bracket/quote ornaments and all
 # whitespace. Two sources punctuate the same title differently, so we compare

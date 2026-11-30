@@ -68,3 +68,49 @@ def media_category(short_text: str, long_text: str | None = None) -> str | None:
     if video:
         return "영상"
     return None
+
+
+# Photographic-practice vocabulary for small-gallery artist notes. A painter's
+# note may mention "사진" once (working from a reference photo); a
+# photographer's note talks about the camera, the shutter, film, printing.
+_PHOTO_PRACTICE_TERMS: tuple[str, ...] = (
+    "사진", "카메라", "셔터", "필름", "렌즈", "인화", "암실",
+)
+# Each alternative is one concept; the group name is what gets counted, so
+# "photography and photographs" is a single hit, not two.
+_PHOTO_PRACTICE_LATIN_RE = re.compile(
+    r"\b(?:(?P<photograph>photograph\w*)|(?P<camera>cameras?)|(?P<shutter>shutter)"
+    r"|(?P<darkroom>darkroom)|(?P<print>gelatin\s+silver|c-print|pigment\s+print))\b",
+    re.IGNORECASE,
+)
+# Visitor-information boilerplate that says nothing about the medium: "전시장
+# 내 사진 촬영은 가능합니다", "포토존 운영". Removed before counting, otherwise
+# every painting show with a photography notice would pass.
+_VISITOR_NOTICE_RE = re.compile(
+    r"사진\s*(?:및\s*(?:동)?영상\s*)?촬영|촬영\s*(?:가능|금지|불가|허용|제한)"
+    r"|포토\s*(?:존|월|타임|부스)|photo\s*(?:zone|wall|booth)",
+    re.IGNORECASE,
+)
+
+
+_LONG_NOTE_CHARS = 1500
+
+
+def photo_practice_category(long_text: str | None, min_terms: int = 2) -> str | None:
+    """Looser photo gate for venues whose notes never say "사진전" outright.
+
+    Returns ``"사진"`` when ``long_text`` uses at least ``min_terms`` *distinct*
+    photographic-practice terms, else ``None``. Meant as a fallback after
+    :func:`media_category` for small independent/rental galleries — not for
+    large museums, whose long catalogue prose would trip it constantly.
+    """
+    if not long_text:
+        return None
+    # Long curatorial essays mention "사진"/"촬영" in passing whatever the
+    # medium, so the bar rises with length.
+    if len(long_text) > _LONG_NOTE_CHARS:
+        min_terms += 1
+    text = _VISITOR_NOTICE_RE.sub(" ", long_text)
+    hits = {term for term in _PHOTO_PRACTICE_TERMS if term in text}
+    hits |= {m.lastgroup for m in _PHOTO_PRACTICE_LATIN_RE.finditer(text) if m.lastgroup}
+    return "사진" if len(hits) >= min_terms else None

@@ -13,6 +13,7 @@ from crawler.sources import (
     artmap,  # noqa: F401
     canon_gallery,  # noqa: F401
     daegu_art_museum,  # noqa: F401
+    etrium,  # noqa: F401
     fujifilm_square,  # noqa: F401
     gallery_bresson,  # noqa: F401
     gallery_kong,  # noqa: F401
@@ -24,6 +25,9 @@ from crawler.sources import (
     ilmin,  # noqa: F401
     ilwoo_space,  # noqa: F401
     koba,  # noqa: F401
+    kp_gallery,  # noqa: F401
+    local_venues,  # noqa: F401
+    mcst_culture,  # noqa: F401
     mmca,  # noqa: F401
     moca_busan,  # noqa: F401
     museum_hanmi,  # noqa: F401

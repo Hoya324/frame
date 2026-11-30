@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import json
 import logging
+import re
 import sys
 from datetime import UTC, date, datetime
 
@@ -39,10 +40,42 @@ _SOFT_FAIL_SOURCES = frozenset({
 })
 
 
+# These Korean origins block the runner only *some* days (2026-11: gmoma /
+# njp_art_center answered 403 on two of four nightly runs, daegu_art_museum
+# timed out on connect on three; art_space_j's board does the same). Unlike the
+# always-blocked set above they do get crawled most nights, so a failure is
+# tolerated only when it carries a network-block signature — a parser or
+# markup error from the same source still fails the run.
+_INTERMITTENT_BLOCK_SOURCES = frozenset({
+    SourceName.GMOMA,
+    SourceName.NJP_ART_CENTER,
+    SourceName.DAEGU_ART_MUSEUM,
+    SourceName.ART_SPACE_J,
+})
+
+_BLOCK_SIGNATURE_RE = re.compile(
+    r"ConnectTimeout|ConnectError|ReadTimeout|RemoteProtocolError"
+    r"|403 Forbidden|non-JSON body|SilentlyEmptyListPage"
+)
+
+
+def _is_tolerated_failure(name: str, failure: str | None) -> bool:
+    """True when a source's failure is a known runner-side block, not a bug."""
+    if not failure:
+        return False
+    if name in {s.value for s in _SOFT_FAIL_SOURCES}:
+        return True
+    if name in {s.value for s in _INTERMITTENT_BLOCK_SOURCES}:
+        return bool(_BLOCK_SIGNATURE_RE.search(failure))
+    return False
+
+
 def _hard_failures(reports: list) -> list:
-    """Failed reports that should fail the run — excludes known soft-fail sources."""
-    soft = {s.value for s in _SOFT_FAIL_SOURCES}
-    return [r for r in reports if r.failure and r.name not in soft]
+    """Failed reports that should fail the run — excludes tolerated blocks."""
+    return [
+        r for r in reports
+        if r.failure and not _is_tolerated_failure(r.name, r.failure)
+    ]
 
 
 def _today() -> date:
@@ -169,8 +202,7 @@ def run_all_cmd() -> None:
         log.warning("global status recompute failed: %s", exc)
     run_report = RunReport(started_at=datetime.now(UTC), sources=reports)
     md = render_markdown(run_report)
-    soft = {s.value for s in _SOFT_FAIL_SOURCES}
-    tolerated = [r for r in reports if r.failure and r.name in soft]
+    tolerated = [r for r in reports if _is_tolerated_failure(r.name, r.failure)]
     if tolerated:
         md += (
             "\n> Tolerated (known CI block, not counted as a run failure): "
@@ -192,7 +224,12 @@ def healthcheck_cmd() -> None:
     """Probe every registered source — counts extracted items and surfaces
     selector failures. Does not write to the sheet; safe to run without
     sheet / geocoder credentials. Exits 1 if any source raised an exception
-    so the workflow goes red and the user sees the alert."""
+    so the workflow goes red and the user sees the alert.
+
+    Sources the runner is known to be geo-blocked from are reported as
+    ``blocked`` and do not fail the check — the same tolerance ``run-all``
+    applies. Without it the weekly check was red every single week for the
+    same three sites, which hides the day a different source really breaks."""
     from crawler.sources.base import all_sources
 
     rows: list[tuple[str, int, str, str]] = []
@@ -204,8 +241,12 @@ def healthcheck_cmd() -> None:
             status = "ok" if count > 0 else "empty"
             rows.append((src.value, count, status, ""))
         except Exception as exc:
-            any_failure = True
-            rows.append((src.value, 0, "FAIL", f"{type(exc).__name__}: {exc}"))
+            failure = f"{type(exc).__name__}: {exc}"
+            if _is_tolerated_failure(src.value, failure):
+                rows.append((src.value, 0, "blocked", failure))
+            else:
+                any_failure = True
+                rows.append((src.value, 0, "FAIL", failure))
 
     typer.echo("| source | count | status | error |")
     typer.echo("|--------|-------|--------|-------|")
@@ -213,6 +254,36 @@ def healthcheck_cmd() -> None:
         typer.echo(f"| {name} | {count} | {status} | {err} |")
 
     if any_failure:
+        raise typer.Exit(code=1)
+
+
+@app.command("probe-venue")
+def probe_venue_cmd(
+    key: str = typer.Argument("", help="Registry key; omit to probe every venue."),
+) -> None:
+    """Crawl small venues from the local_venues registry and print what each
+    yields — the check to run after adding or editing a registry entry."""
+    from crawler.sources.local_venues import LocalVenuesExtractor
+    from crawler.sources.local_venues_registry import VENUES
+
+    venues = [v for v in VENUES if not key or v.key == key]
+    if not venues:
+        raise typer.BadParameter(f"no venue with key {key!r} in the registry")
+    extractor = LocalVenuesExtractor(venues=venues)
+    failed = 0
+    for venue in venues:
+        try:
+            rows = list(extractor.crawl_venue(venue))
+        except Exception as exc:  # noqa: BLE001
+            failed += 1
+            typer.echo(f"{venue.key}: FAIL {type(exc).__name__}: {exc}")
+            continue
+        typer.echo(f"{venue.key}: {len(rows)} in-scope")
+        for raw in rows:
+            typer.echo(
+                f"  {raw.raw['date_range']}  {raw.raw['title'][:60]}  <{raw.source_url}>"
+            )
+    if failed:
         raise typer.Exit(code=1)
 
 

@@ -42,6 +42,10 @@ class SourceName(StrEnum):
     DAEGU_ART_MUSEUM = "daegu_art_museum"
     ILMIN = "ilmin"
     APMA = "apma"
+    MCST_CULTURE = "mcst_culture"
+    KP_GALLERY = "kp_gallery"
+    ETRIUM = "etrium"
+    LOCAL_VENUES = "local_venues"
 
 
 class Medium(StrEnum):
