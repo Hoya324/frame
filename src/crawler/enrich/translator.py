@@ -309,13 +309,33 @@ class GeminiTranslator:
         reraise=True,
     )
     def _post(self, payload: dict, key: str) -> dict:
+        # The key travels in a header, never the query string: httpx puts the
+        # full URL into every HTTPStatusError message, so a `?key=` param ends
+        # up verbatim in tracebacks and CI logs (public for a public repo, and
+        # GitHub's secret masking misses the individual keys of a
+        # comma-separated GEMINI_API_KEY).
         r = self._client.post(
             _GEMINI_URL.format(model=self._model),
-            params={"key": key},
+            headers={"x-goog-api-key": key},
             json=payload,
         )
         r.raise_for_status()
         return r.json()
+
+    def _generation_config(self, **extra) -> dict:
+        """generationConfig shared by the translation calls.
+
+        Translation needs no reasoning, but gemini-2.5-flash "thinks" by
+        default, which multiplies latency — a 10-job batch of long descriptions
+        then overruns the read timeout on every attempt, so the same rows stay
+        untranslated run after run. A zero thinking budget turns that off. Only
+        sent for the 2.5 flash family (other models reject or ignore the
+        field); override with GEMINI_THINKING_BUDGET ("" = don't send)."""
+        config = {"temperature": 0, **extra}
+        budget = os.environ.get("GEMINI_THINKING_BUDGET", "0").strip()
+        if budget and "2.5-flash" in self._model:
+            config["thinkingConfig"] = {"thinkingBudget": int(budget)}
+        return config
 
     @staticmethod
     def _extract(data: dict) -> str:
@@ -336,10 +356,9 @@ class GeminiTranslator:
             "contents": [{"parts": [{"text": self._batch_prompt(jobs)}]}],
             # No maxOutputTokens: let the model default (large) apply so a big
             # batch's JSON array isn't truncated, which would fail parsing.
-            "generationConfig": {
-                "temperature": 0,
-                "responseMimeType": "application/json",
-            },
+            "generationConfig": self._generation_config(
+                responseMimeType="application/json"
+            ),
         }, key)
         raw = self._extract(data).strip()
         try:
@@ -365,7 +384,7 @@ class GeminiTranslator:
         key = self._acquire_key()
         data = self._post({
             "contents": [{"parts": [{"text": self._prompt(text, from_code, to_code)}]}],
-            "generationConfig": {"temperature": 0},
+            "generationConfig": self._generation_config(),
         }, key)
         out = self._extract(data).strip()
         # Empty / safety-blocked response: keep the original rather than wiping

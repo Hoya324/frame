@@ -35,6 +35,10 @@ const SOURCE_LABELS: Record<string, string> = {
   daegu_art_museum: "대구미술관",
   ilmin: "일민미술관",
   apma: "아모레퍼시픽미술관",
+  mcst_culture: "문화포털",
+  kp_gallery: "KP Gallery",
+  etrium: "갤러리 이트리움",
+  local_venues: "전시 공간 홈페이지",
 };
 
 // Fallback for snapshots exported before the `source` field existed: map the

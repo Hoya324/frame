@@ -173,3 +173,50 @@ def test_export_json_writes_file(tmp_path, monkeypatch):
     assert result.exit_code == 0, result.output
     assert out.exists()
     assert "1 exhibitions" in result.output
+
+
+def test_intermittently_blocked_sources_are_tolerated_only_for_block_errors():
+    """gmoma / njp / daegu answer the runner with 403 or a connect timeout on
+    some nights. That is tolerated; a parser error from the same source is not."""
+    from crawler.cli import _is_tolerated_failure
+
+    assert _is_tolerated_failure(
+        "gmoma", "HTTPStatusError: Client error '403 Forbidden' for url 'https://x'"
+    )
+    assert _is_tolerated_failure("daegu_art_museum", "ConnectTimeout: timed out")
+    assert not _is_tolerated_failure("gmoma", "AttributeError: 'NoneType' has no attribute")
+    assert not _is_tolerated_failure("goeun", "ConnectTimeout: timed out")
+    assert not _is_tolerated_failure("gmoma", None)
+
+
+def test_healthcheck_reports_known_blocks_without_failing(monkeypatch):
+    import httpx
+
+    from crawler.models import SourceName
+    from crawler.sources import base
+
+    class Blocked:
+        def crawl(self):
+            raise httpx.ConnectTimeout("timed out")
+
+    class Fine:
+        def crawl(self):
+            return iter([object()])
+
+    class Broken:
+        def crawl(self):
+            raise ValueError("selector drift")
+
+    runner = CliRunner()
+    monkeypatch.setattr(base, "_REGISTRY", {
+        SourceName.MOCA_BUSAN: Blocked, SourceName.ARTMAP: Fine,
+    })
+    result = runner.invoke(app, ["healthcheck"])
+    assert result.exit_code == 0
+    assert "| moca_busan | 0 | blocked |" in result.stdout
+    assert "| artmap | 1 | ok |" in result.stdout
+
+    monkeypatch.setattr(base, "_REGISTRY", {SourceName.GOEUN: Broken})
+    result = runner.invoke(app, ["healthcheck"])
+    assert result.exit_code == 1
+    assert "| goeun | 0 | FAIL |" in result.stdout

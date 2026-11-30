@@ -11,6 +11,7 @@ would just burn quota faster.
 
 from __future__ import annotations
 
+import logging
 import os
 
 import httpx
@@ -22,6 +23,23 @@ from tenacity import (
 )
 
 _URL = "https://maps.googleapis.com/maps/api/geocode/json"
+
+log = logging.getLogger(__name__)
+
+# country → (region bias, response language)
+_BIAS = {"JP": ("jp", "ja"), "KR": ("kr", "ko")}
+
+
+def _is_precise(result: dict) -> bool:
+    """False for a guess: a partial match, or only an area centroid.
+
+    For an unknown place name Google happily returns the centre of the city or
+    district it recognised in the query. Saved as a venue's coordinates that is
+    a confident-looking wrong pin, and it is permanent — the geocode backfill
+    only revisits venues with *no* coordinates. No pin is the better outcome."""
+    if result.get("partial_match"):
+        return False
+    return (result.get("geometry") or {}).get("location_type") != "APPROXIMATE"
 
 
 class GoogleMapsGeocoder:
@@ -45,20 +63,39 @@ class GoogleMapsGeocoder:
         return r.json()
 
     def geocode(
-        self, query: str, country: str = "KR"  # noqa: ARG002
+        self, query: str, country: str = "JP"
     ) -> tuple[float | None, float | None]:
+        """Geocode ``query``. ``country`` picks the region/language bias.
+
+        JP (the default — Google is Japan's primary backend) accepts Google's
+        best result as before. KR is only ever a second opinion after a Kakao
+        miss, usually for a bare "VENUE REGION" query, so it is held to a
+        higher bar: see ``_is_precise``."""
         if not query or not query.strip():
             return None, None
+        region, language = _BIAS.get(country, _BIAS["JP"])
         data = self._get({
             "address": query,
             "key": self._key,
-            "region": "jp",
-            "language": "ja",
+            "region": region,
+            "language": language,
         })
-        if data.get("status") != "OK":
+        status = data.get("status")
+        if status != "OK":
+            # ZERO_RESULTS is an ordinary miss. Anything else (REQUEST_DENIED =
+            # bad/unauthorised key or API not enabled, OVER_QUERY_LIMIT = quota)
+            # is a configuration problem that would otherwise look exactly like
+            # "no match" and silently leave every new venue off the map.
+            if status != "ZERO_RESULTS":
+                log.warning(
+                    "google geocoding returned %s: %s",
+                    status, data.get("error_message") or "(no error_message)",
+                )
             return None, None
         results = data.get("results") or []
         if not results:
+            return None, None
+        if country == "KR" and not _is_precise(results[0]):
             return None, None
         loc = results[0]["geometry"]["location"]
         return float(loc["lat"]), float(loc["lng"])

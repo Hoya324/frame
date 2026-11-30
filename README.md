@@ -113,6 +113,7 @@ crawler dry-run artmap    # crawl and print normalized JSON, no writes
 crawler run artmap        # crawl one source and upsert
 crawler run-all           # crawl every registered source
 crawler export-json       # write web/public/data/exhibitions.json snapshot
+crawler probe-venue [key] # check small venues in the local_venues registry (no writes)
 crawler backfill-translations            # fill missing ko/en/ja translations (incremental)
 crawler backfill-translations --reset    # clear + rebuild all translations (run once)
 ```
@@ -133,6 +134,11 @@ following runs. The recurring jobs must stay incremental (no `--reset`).
 4. Add `tests/sources/test_<name>.py` mirroring `test_artmap.py`.
 5. Add the source value to `SourceName` enum in `models.py` if it's new.
 
+**소규모·대관 공간은 모듈을 새로 쓰지 않는다.** 서버 렌더링되는 전시 목록이 있는
+공간이면 `src/crawler/sources/local_venues_registry.py`에 `LocalVenue` 한 항목을
+추가하고 `crawler probe-venue <key>`로 확인하면 끝이다. 자세한 내용은
+`docs/sources/local_venues.md`.
+
 ## Currently supported sources
 
 | Name | Type | Status |
@@ -152,6 +158,10 @@ following runs. The recurring jobs must stay incremental (no `--reset`).
 | `daegu_art_museum` | museum (대구미술관, media-gated) | ✅ |
 | `ilmin` | museum (일민미술관, media-gated) | ✅ |
 | `apma` | museum (아모레퍼시픽미술관, media-gated) | ✅ |
+| `mcst_culture` | nationwide aggregator (문체부 문화예술 일정 = 문화포털 피드, media-gated) | ✅ |
+| `kp_gallery` | photo gallery (KP Gallery, 서울 후암동) | ✅ |
+| `etrium` | rental gallery (갤러리 이트리움, 서울 연남동, media-gated) | ✅ |
+| `local_venues` | 소규모·대관 공간 묶음 — `local_venues_registry.py`의 설정으로 크롤링 | ✅ |
 
 > **media-gated** — 종합 미술관 소스는 `crawler.sources._media`의 사진/영상/미디어
 > 키워드 게이트를 통과한 전시만 수집한다. 회화·조각 시즌에 산출 0건은 정상 동작.

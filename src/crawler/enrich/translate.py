@@ -15,6 +15,8 @@ import time
 from collections.abc import Callable
 from dataclasses import dataclass
 
+import httpx
+
 from crawler.enrich.translator import (
     Translator,
     _gemini_is_daily_429,
@@ -174,6 +176,27 @@ def _collect_work(
     return len(rows), work
 
 
+def _is_splittable_failure(exc: BaseException) -> bool:
+    """True when retrying the batch in smaller pieces can plausibly succeed.
+
+    Timeouts and 504s mean the batch took too long to generate; a ValueError is
+    the model returning malformed JSON or the wrong number of items. Quota
+    (429) and overload (503) failures are about the request *rate*, not its
+    size — splitting those would only multiply the requests being refused."""
+    if isinstance(exc, httpx.TimeoutException | ValueError):
+        return True
+    return (
+        isinstance(exc, httpx.HTTPStatusError) and exc.response.status_code == 504
+    )
+
+
+def _describe_error(exc: BaseException) -> str:
+    """One-line error label for logs — status code instead of the request URL."""
+    if isinstance(exc, httpx.HTTPStatusError):
+        return f"HTTP {exc.response.status_code}"
+    return f"{type(exc).__name__}: {exc}"[:200]
+
+
 def backfill_translations(
     repo: Repository,
     translator: Translator,
@@ -240,39 +263,64 @@ def backfill_translations(
     consecutive_quota_fails = 0
     circuit_open = False
 
+    def translate_jobs(
+        jobs: list[tuple[str, str, str]], is_retry: bool = False
+    ) -> list[str | None]:
+        """Translate jobs, returning one result per job (None = failed).
+
+        A batch that fails for a payload-shaped reason is split in half and
+        retried, down to single jobs. Without this, one oversized or awkward
+        item poisons its whole batch: the batch times out (or the model returns
+        a malformed/short array), every job in it is counted as an error, and —
+        because batching is deterministic — the very same batch fails again on
+        every later run, so those rows never get translated."""
+        nonlocal consecutive_quota_fails, circuit_open
+        # A split leaves sibling halves queued on the stack; each could spend
+        # minutes in retries. Once the budget is gone (or the breaker opened)
+        # they must not start, or a slow API turns a 20-minute budget into 40
+        # and the workflow dies before the export/commit steps.
+        if is_retry and (circuit_open or (deadline is not None and now() >= deadline)):
+            return [None] * len(jobs)
+        try:
+            out = list(translator.translate_batch(jobs))
+            consecutive_quota_fails = 0
+            return out
+        except Exception as exc:
+            logger.warning(
+                "translate_batch failed for %d jobs: %s",
+                len(jobs), _describe_error(exc),
+            )
+            out_of_time = deadline is not None and now() >= deadline
+            if len(jobs) > 1 and _is_splittable_failure(exc) and not out_of_time:
+                mid = len(jobs) // 2
+                return translate_jobs(jobs[:mid], True) + translate_jobs(jobs[mid:], True)
+            # Only a per-DAY quota 429 trips the breaker — that means the
+            # day's request budget is gone, so retrying only burns time and
+            # tomorrow's quota. Transient 503s (overload) and per-MINUTE 429s
+            # (RPM spikes) recover on their own — the translator's retry/backoff
+            # absorbs them — so they must NOT count, or a brief blip would abort
+            # a run whose daily quota is fine ("quota left but it stopped"). The
+            # time budget bounds a run that keeps hitting transient limits.
+            if _gemini_is_daily_429(exc):
+                consecutive_quota_fails += 1
+                if consecutive_quota_fails >= _MAX_CONSECUTIVE_QUOTA_FAILS:
+                    circuit_open = True
+            else:
+                consecutive_quota_fails = 0
+            return [None] * len(jobs)
+
     def run_batch() -> None:
         nonlocal fields_translated, errors, buf_jobs
-        nonlocal consecutive_quota_fails, circuit_open
         if not work_buf:
             return
         jobs = [(text, src, loc) for w in work_buf for (_f, loc, text, src) in w["jobs"]]
-        results: list[str] | None = None
-        if jobs:
-            try:
-                results = translator.translate_batch(jobs)
-                consecutive_quota_fails = 0
-            except Exception as exc:
-                logger.exception("translate_batch failed for %d jobs", len(jobs))
-                results = None
-                # Only a per-DAY quota 429 trips the breaker — that means the
-                # day's request budget is gone, so retrying only burns time and
-                # tomorrow's quota. Transient 503s (overload) and per-MINUTE 429s
-                # (RPM spikes) recover on their own — the translator's retry/backoff
-                # absorbs them — so they must NOT count, or a brief blip would abort
-                # a run whose daily quota is fine ("quota left but it stopped"). The
-                # time budget bounds a run that keeps hitting transient limits.
-                if _gemini_is_daily_429(exc):
-                    consecutive_quota_fails += 1
-                    if consecutive_quota_fails >= _MAX_CONSECUTIVE_QUOTA_FAILS:
-                        circuit_open = True
-                else:
-                    consecutive_quota_fails = 0
+        results: list[str | None] = translate_jobs(jobs) if jobs else []
         idx = 0
         for w in work_buf:
             existing = w["existing"]
             changed = w["changed"]
             for field, loc, _text, _src in w["jobs"]:
-                if results is not None:
+                if results[idx] is not None:
                     existing.setdefault(loc, {})[field] = results[idx]
                     fields_translated += 1
                     changed = True

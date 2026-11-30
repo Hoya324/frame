@@ -20,7 +20,9 @@ jobs:
     # Raised again from 45: the source registry doubled to 32 (10 Korean
     # museums added 2026-07), adding several minutes of serial crawling on
     # top of the 20-minute translation budget.
-    timeout-minutes: 60
+    # Raised from 60: nationwide + small-venue sources (mcst_culture,
+    # local_venues) added 2026-11 crawl several dozen more sites.
+    timeout-minutes: 80
     permissions:
       contents: write
       actions: write  # dispatch deploy-pages after a data push

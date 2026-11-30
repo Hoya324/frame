@@ -265,8 +265,43 @@ def test_gemini_rotates_across_multiple_keys():
     t = GeminiTranslator(api_key=["k1", "k2", "k3"], min_interval=0)
     for _ in range(4):
         t.translate("a", "ja", "ko")
-    used = [c.request.url.params.get("key") for c in route.calls]
+    used = [c.request.headers.get("x-goog-api-key") for c in route.calls]
     assert used == ["k1", "k2", "k3", "k1"]
+
+
+@respx.mock
+def test_gemini_key_never_appears_in_url_or_error_message():
+    # httpx embeds the request URL in HTTPStatusError messages, which land in
+    # public CI logs — so the key must travel in a header, not `?key=`.
+    from crawler.enrich.translator import GeminiTranslator
+
+    route = respx.post(_GEMINI_URL).mock(return_value=httpx.Response(400))
+    t = GeminiTranslator(api_key="super-secret", min_interval=0)
+    with pytest.raises(httpx.HTTPStatusError) as err:
+        t.translate("a", "ja", "ko")
+    assert "super-secret" not in str(route.calls.last.request.url)
+    assert "super-secret" not in str(err.value)
+
+
+@respx.mock
+def test_gemini_disables_thinking_for_flash_translation(monkeypatch):
+    # 2.5-flash "thinks" by default; on a batch of long descriptions that
+    # pushed generation past the read timeout on every attempt.
+    from crawler.enrich.translator import GeminiTranslator
+
+    route = respx.post(_GEMINI_URL).mock(
+        return_value=httpx.Response(200, json=_candidate('["x"]'))
+    )
+    t = GeminiTranslator(api_key="k", model="gemini-2.5-flash", min_interval=0)
+    t.translate_batch([("a", "ja", "ko")])
+    cfg = json.loads(route.calls.last.request.content)["generationConfig"]
+    assert cfg["thinkingConfig"] == {"thinkingBudget": 0}
+    assert cfg["responseMimeType"] == "application/json"
+
+    monkeypatch.setenv("GEMINI_THINKING_BUDGET", "")
+    t.translate_batch([("a", "ja", "ko")])
+    cfg = json.loads(route.calls.last.request.content)["generationConfig"]
+    assert "thinkingConfig" not in cfg
 
 
 def test_gemini_from_env_parses_comma_separated_keys(monkeypatch):

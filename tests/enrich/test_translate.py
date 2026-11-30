@@ -380,3 +380,62 @@ def test_prunes_out_of_scope_translations():
     assert "blurb" not in tr.get("en", {})        # out-of-scope field pruned
     assert tr["en"]["name"] == "[en]keep"          # in-scope kept (idempotent)
     assert tr["ja"]["name"] == "[ja]공근혜갤러리"   # missing locale filled
+
+
+def test_failed_batch_is_split_so_one_bad_item_does_not_poison_the_rest():
+    # A batch that times out is retried in halves down to single jobs: only the
+    # genuinely untranslatable item is left as an error, instead of the whole
+    # batch failing identically on every run.
+    class OneBadItem:
+        def __init__(self):
+            self.sizes = []
+
+        def translate(self, *a):
+            raise AssertionError("unused")
+
+        def translate_batch(self, jobs):
+            self.sizes.append(len(jobs))
+            if any("POISON" in text for text, _s, _t in jobs):
+                raise httpx.ReadTimeout("The read operation timed out")
+            return [f"[{to}]{text}" for text, _src, to in jobs]
+
+    rows = [{"id": f"e{i}", "title": "POISON 제목" if i == 3 else f"제목{i}",
+             "description": "", "tr": "", "lang": ""} for i in range(5)]
+    repo = FakeRepo({"exh": rows})
+    t = OneBadItem()
+    report = backfill_translations(repo, t)
+
+    patched = {r["id"]: json.loads(r["tr"]) for r in repo.patched[SheetName.EXHIBITIONS]}
+    assert patched["e0"]["en"]["title"] == "[en]제목0"
+    assert patched["e4"]["ja"]["title"] == "[ja]제목4"
+    assert "e3" not in patched            # the poisoned row stays untranslated
+    assert report.errors == 2             # its two target locales, nothing else
+    assert report.fields_translated == 8
+    assert t.sizes[0] == 10 and 1 in t.sizes  # split all the way down
+
+
+def test_rate_failures_are_not_split():
+    # 503/429 are about request rate, not size — splitting would only multiply
+    # the requests being refused.
+    def _err(code):
+        req = httpx.Request("POST", "https://x/")
+        return httpx.HTTPStatusError(
+            "err", request=req, response=httpx.Response(code, request=req)
+        )
+
+    class Overloaded:
+        def __init__(self):
+            self.calls = 0
+
+        def translate(self, *a):
+            raise _err(503)
+
+        def translate_batch(self, jobs):
+            self.calls += 1
+            raise _err(503)
+
+    rows = [{"id": f"e{i}", "title": f"제목{i}", "description": "", "tr": "", "lang": ""}
+            for i in range(5)]
+    t = Overloaded()
+    backfill_translations(FakeRepo({"exh": rows}), t)
+    assert t.calls == 1
