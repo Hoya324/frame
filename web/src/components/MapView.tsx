@@ -1,29 +1,22 @@
 "use client";
 import { useEffect, useRef } from "react";
-import maplibregl, { type StyleSpecification, type GeoJSONSource } from "maplibre-gl";
+import maplibregl, { type GeoJSONSource } from "maplibre-gl";
 import "maplibre-gl/dist/maplibre-gl.css";
 import type { Exhibition } from "@/lib/catalog";
 
-// CARTO Dark Matter raster basemap — free, key-less, and minimal enough to
-// match the app's black theme. Attribution is required and rendered by the map.
-const STYLE: StyleSpecification = {
-  version: 8,
-  sources: {
-    carto: {
-      type: "raster",
-      tiles: [
-        "https://a.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}@2x.png",
-        "https://b.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}@2x.png",
-        "https://c.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}@2x.png",
-        "https://d.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}@2x.png",
-      ],
-      tileSize: 256,
-      attribution:
-        '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> © <a href="https://carto.com/attributions">CARTO</a>',
-    },
-  },
-  layers: [{ id: "carto", type: "raster", source: "carto" }],
-};
+// OpenFreeMap "dark" vector basemap — needs no API key, sign-up or domain
+// registration, and its near-black background matches the app's theme. The
+// style brings its own sources, glyphs and attribution (OpenFreeMap /
+// OpenMapTiles / OpenStreetMap), which the map's attribution control renders.
+//
+// This replaced CARTO's Dark Matter raster tiles, which began answering
+// key-less requests with "API KEY REQUIRED" watermark tiles (still HTTP 200,
+// so nothing showed up as an error — the map just rendered the watermark).
+const STYLE = "https://tiles.openfreemap.org/styles/dark";
+
+// Font for our own text layers. It must exist on the basemap style's glyph
+// server (tiles.openfreemap.org/fonts), which serves the Noto Sans family only.
+const LABEL_FONT = ["Noto Sans Bold"];
 
 const SEOUL: [number, number] = [126.98, 37.57];
 
@@ -206,7 +199,7 @@ export function MapView({ items, height = 480, onSelect, onVenueSelect, onViewCh
             [">", ["get", "exhibitions"], 999], "999+",
             ["to-string", ["get", "exhibitions"]],
           ],
-          "text-font": ["Open Sans Bold", "Arial Unicode MS Bold"],
+          "text-font": LABEL_FONT,
           "text-size": 13,
         },
         paint: { "text-color": "#000000" },
