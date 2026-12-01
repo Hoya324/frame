@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-01T11:07:49.266529+00:00",
+  "generated_at": "2026-12-01T22:21:58.244735+00:00",
   "masters": [
     {
       "id": "percival-lowell",
@@ -452,26 +452,6 @@
           }
         },
         {
-          "id": "wikimedia-10462984",
-          "title": "Kusakabe Kimbei - 2. WORK MEN'S HOLIDAY.",
-          "year": "1890",
-          "medium": null,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/07/Kusakabe_Kimbei_-_2._WORK_MEN%27S_HOLIDAY..jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-          "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/0/07/Kusakabe_Kimbei_-_2._WORK_MEN%27S_HOLIDAY..jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-          "source": "wikimedia",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kusakabe_Kimbei_-_2._WORK_MEN%27S_HOLIDAY..jpg",
-          "credit": "Wikimedia Commons · Public domain",
-          "commentary": "쉬는 날을 즐기는 노동자들을 담은 풍속 사진입니다. 명소와 미인 사진이 주류였던 수출용 사진 시장에서 서민들의 일상에 카메라를 향했다는 점이 눈길을 끕니다. 꾸밈없는 인물 군상이 메이지 시대 보통 사람들의 삶을 증언합니다.",
-          "tr": {
-            "en": {
-              "commentary": "A genre photograph of workmen enjoying a day of rest. In an export market dominated by famous views and studio beauties, it stands out for turning the camera toward the everyday lives of common people. The unadorned group of figures bears witness to ordinary life in Meiji Japan."
-            },
-            "ja": {
-              "commentary": "休みの日を楽しむ職人たちをとらえた風俗写真です。名所写真や美人写真が主流だった輸出向け写真の市場で、庶民の日常にカメラを向けた点が目を引きます。飾らない人物群像が、明治時代の市井の人々の暮らしを証言しています。"
-            }
-          }
-        },
-        {
           "id": "wikimedia-10481465",
           "title": "Kusakabe Kimbei - 16. Girl in Heavy Storm",
           "year": "1880",
@@ -488,6 +468,26 @@
             },
             "ja": {
               "commentary": "激しい風雨のなかを歩く女性をスタジオ内で演出した、金兵衛の代表作のひとつです。風にあおられる着物の裾や傘の緊張感が、静止した画面に劇的な動きを吹き込みます。自然を舞台装置のように再構成する発想に、写真を絵画的な場面演出へと高めた横浜写真の想像力がうかがえます。"
+            }
+          }
+        },
+        {
+          "id": "wikimedia-10462984",
+          "title": "Kusakabe Kimbei - 2. WORK MEN'S HOLIDAY.",
+          "year": "1890",
+          "medium": null,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/07/Kusakabe_Kimbei_-_2._WORK_MEN%27S_HOLIDAY..jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/0/07/Kusakabe_Kimbei_-_2._WORK_MEN%27S_HOLIDAY..jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "source": "wikimedia",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kusakabe_Kimbei_-_2._WORK_MEN%27S_HOLIDAY..jpg",
+          "credit": "Wikimedia Commons · Public domain",
+          "commentary": "쉬는 날을 즐기는 노동자들을 담은 풍속 사진입니다. 명소와 미인 사진이 주류였던 수출용 사진 시장에서 서민들의 일상에 카메라를 향했다는 점이 눈길을 끕니다. 꾸밈없는 인물 군상이 메이지 시대 보통 사람들의 삶을 증언합니다.",
+          "tr": {
+            "en": {
+              "commentary": "A genre photograph of workmen enjoying a day of rest. In an export market dominated by famous views and studio beauties, it stands out for turning the camera toward the everyday lives of common people. The unadorned group of figures bears witness to ordinary life in Meiji Japan."
+            },
+            "ja": {
+              "commentary": "休みの日を楽しむ職人たちをとらえた風俗写真です。名所写真や美人写真が主流だった輸出向け写真の市場で、庶民の日常にカメラを向けた点が目を引きます。飾らない人物群像が、明治時代の市井の人々の暮らしを証言しています。"
             }
           }
         },
@@ -520,6 +520,26 @@
           "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Kusakabe_Kimbei_-_194_Eating._Dinner.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
           "source": "wikimedia",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kusakabe_Kimbei_-_194_Eating._Dinner.jpg",
+          "credit": "Wikimedia Commons · Public domain",
+          "commentary": "",
+          "tr": {
+            "en": {
+              "commentary": ""
+            },
+            "ja": {
+              "commentary": ""
+            }
+          }
+        },
+        {
+          "id": "wikimedia-16976948",
+          "title": "Kusakabe Kimbei 1203 Kobe",
+          "year": "1890",
+          "medium": null,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/12/Kusakabe_Kimbei_1203_Kobe.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/1/12/Kusakabe_Kimbei_1203_Kobe.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "source": "wikimedia",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kusakabe_Kimbei_1203_Kobe.JPG",
           "credit": "Wikimedia Commons · Public domain",
           "commentary": "",
           "tr": {
@@ -572,34 +592,14 @@
           }
         },
         {
-          "id": "wikimedia-10478318",
-          "title": "Kusakabe Kimbei - 216 Fishing",
+          "id": "wikimedia-10476736",
+          "title": "Kusakabe Kimbei - 400 Greeting",
           "year": null,
           "medium": null,
-          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Kusakabe_Kimbei_-_216_Fishing.jpg/1280px-Kusakabe_Kimbei_-_216_Fishing.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Kusakabe_Kimbei_-_216_Fishing.jpg/1280px-Kusakabe_Kimbei_-_216_Fishing.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/15/Kusakabe_Kimbei_-_400_Greeting.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/1/15/Kusakabe_Kimbei_-_400_Greeting.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
           "source": "wikimedia",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kusakabe_Kimbei_-_216_Fishing.jpg",
-          "credit": "Wikimedia Commons · Public domain",
-          "commentary": "",
-          "tr": {
-            "en": {
-              "commentary": ""
-            },
-            "ja": {
-              "commentary": ""
-            }
-          }
-        },
-        {
-          "id": "wikimedia-16977008",
-          "title": "Kusakabe Kimbei Nagasaki",
-          "year": null,
-          "medium": null,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Kusakabe_Kimbei_Nagasaki.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-          "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Kusakabe_Kimbei_Nagasaki.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-          "source": "wikimedia",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kusakabe_Kimbei_Nagasaki.JPG",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kusakabe_Kimbei_-_400_Greeting.jpg",
           "credit": "Wikimedia Commons · Public domain",
           "commentary": "",
           "tr": {
@@ -716,26 +716,6 @@
           }
         },
         {
-          "id": "wikimedia-10437365",
-          "title": "Ogawa Kazumasa - E 175 (Omizuza) Shinto Temple Nikko",
-          "year": "1880",
-          "medium": null,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Ogawa_Kazumasa_-_E_175_%28Omizuza%29_Shinto_Temple_Nikko.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-          "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Ogawa_Kazumasa_-_E_175_%28Omizuza%29_Shinto_Temple_Nikko.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-          "source": "wikimedia",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ogawa_Kazumasa_-_E_175_(Omizuza)_Shinto_Temple_Nikko.jpg",
-          "credit": "Wikimedia Commons · Public domain",
-          "commentary": "닛코의 신사 건축을 담은 사진입니다. 정교한 목조 장식과 석조 구조물의 질감이 풍부한 계조로 표현되어 있습니다. 닛코의 사원과 신사를 체계적으로 기록한 오가와 건축 사진 연작의 자료적 가치를 잘 보여 줍니다.",
-          "tr": {
-            "en": {
-              "commentary": "A photograph of shrine architecture at Nikko. The intricate wooden ornament and the texture of stone structures are rendered in a rich tonal range. It exemplifies the documentary value of Ogawa's series systematically recording the temples and shrines of Nikko."
-            },
-            "ja": {
-              "commentary": "日光の神社建築をとらえた写真です。精緻な木彫装飾と石造物の質感が、豊かな階調で表現されています。日光の社寺を体系的に記録した小川の建築写真連作の、資料的価値をよく示しています。"
-            }
-          }
-        },
-        {
           "id": "wikimedia-10622992",
           "title": "Shirokiya Nihonbashi Tokyo 1911 Kazumasa Ogawa-2",
           "year": "1911",
@@ -752,6 +732,26 @@
             },
             "ja": {
               "commentary": "同じ1911年の白木屋百貨店をとらえた、もうひとつの写真です。角度を変えて切り取られた建物と街路の姿から、近代東京の空気がいっそう立体的に伝わってきます。小川が残した都市記録写真の精密さを示す一枚です。"
+            }
+          }
+        },
+        {
+          "id": "wikimedia-10437365",
+          "title": "Ogawa Kazumasa - E 175 (Omizuza) Shinto Temple Nikko",
+          "year": "1880",
+          "medium": null,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Ogawa_Kazumasa_-_E_175_%28Omizuza%29_Shinto_Temple_Nikko.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Ogawa_Kazumasa_-_E_175_%28Omizuza%29_Shinto_Temple_Nikko.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "source": "wikimedia",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ogawa_Kazumasa_-_E_175_(Omizuza)_Shinto_Temple_Nikko.jpg",
+          "credit": "Wikimedia Commons · Public domain",
+          "commentary": "닛코의 신사 건축을 담은 사진입니다. 정교한 목조 장식과 석조 구조물의 질감이 풍부한 계조로 표현되어 있습니다. 닛코의 사원과 신사를 체계적으로 기록한 오가와 건축 사진 연작의 자료적 가치를 잘 보여 줍니다.",
+          "tr": {
+            "en": {
+              "commentary": "A photograph of shrine architecture at Nikko. The intricate wooden ornament and the texture of stone structures are rendered in a rich tonal range. It exemplifies the documentary value of Ogawa's series systematically recording the temples and shrines of Nikko."
+            },
+            "ja": {
+              "commentary": "日光の神社建築をとらえた写真です。精緻な木彫装飾と石造物の質感が、豊かな階調で表現されています。日光の社寺を体系的に記録した小川の建築写真連作の、資料的価値をよく示しています。"
             }
           }
         },
@@ -1348,26 +1348,6 @@
           }
         },
         {
-          "id": "wikimedia-49683458",
-          "title": "Miyanoshita by Tamamura Kozaburo, Honolulu Museum of Art",
-          "year": "1880",
-          "medium": null,
-          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Miyanoshita_by_Tamamura_Kozaburo%2C_Honolulu_Museum_of_Art.JPG/1280px-Miyanoshita_by_Tamamura_Kozaburo%2C_Honolulu_Museum_of_Art.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Miyanoshita_by_Tamamura_Kozaburo%2C_Honolulu_Museum_of_Art.JPG/1280px-Miyanoshita_by_Tamamura_Kozaburo%2C_Honolulu_Museum_of_Art.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "source": "wikimedia",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Miyanoshita_by_Tamamura_Kozaburo,_Honolulu_Museum_of_Art.JPG",
-          "credit": "Wikimedia Commons · Public domain",
-          "commentary": "1880년대 하코네의 온천 마을 미야노시타를 담은 사진으로, 호놀룰루 미술관 소장품입니다. 산자락에 자리한 마을의 지형을 살린 구도가 여행지의 정취를 효과적으로 전합니다. 개항기 서양인 여행자들에게 사랑받던 명소를 기록한, 관광 사진의 이른 사례이기도 합니다.",
-          "tr": {
-            "en": {
-              "commentary": "A photograph of Miyanoshita, the hot-spring town in Hakone, from the 1880s, in the collection of the Honolulu Museum of Art. The composition, attentive to the village's setting on the mountainside, effectively conveys the atmosphere of a destination. It is also an early example of travel photography, recording a spot beloved by Western visitors in the treaty-port era."
-            },
-            "ja": {
-              "commentary": "1880年代、箱根の温泉町・宮ノ下を収めた写真で、ホノルル美術館の所蔵品です。山裾に位置する町の地形を生かした構図が、旅先の情趣を効果的に伝えます。開港期の西洋人旅行者に愛された名所を記録した、観光写真の早い例でもあります。"
-            }
-          }
-        },
-        {
           "id": "wikimedia-49683553",
           "title": "Graveyard in Kyoto attributed to Tamamura Kozaburo, Honolulu Museum of Art",
           "year": "1880",
@@ -1384,6 +1364,26 @@
             },
             "ja": {
               "commentary": "京都の墓地を写した1880年代の写真で、玉村康三郎の作とされ、ホノルル美術館に所蔵されています。名所や風俗を中心とする輸出写真の中で、死と記憶の空間へ向けられた稀なまなざしが際立ちます。立ち並ぶ墓標が生み出すリズムが、画面に静かな重みを与えています。"
+            }
+          }
+        },
+        {
+          "id": "wikimedia-49683458",
+          "title": "Miyanoshita by Tamamura Kozaburo, Honolulu Museum of Art",
+          "year": "1880",
+          "medium": null,
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Miyanoshita_by_Tamamura_Kozaburo%2C_Honolulu_Museum_of_Art.JPG/1280px-Miyanoshita_by_Tamamura_Kozaburo%2C_Honolulu_Museum_of_Art.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Miyanoshita_by_Tamamura_Kozaburo%2C_Honolulu_Museum_of_Art.JPG/1280px-Miyanoshita_by_Tamamura_Kozaburo%2C_Honolulu_Museum_of_Art.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source": "wikimedia",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Miyanoshita_by_Tamamura_Kozaburo,_Honolulu_Museum_of_Art.JPG",
+          "credit": "Wikimedia Commons · Public domain",
+          "commentary": "1880년대 하코네의 온천 마을 미야노시타를 담은 사진으로, 호놀룰루 미술관 소장품입니다. 산자락에 자리한 마을의 지형을 살린 구도가 여행지의 정취를 효과적으로 전합니다. 개항기 서양인 여행자들에게 사랑받던 명소를 기록한, 관광 사진의 이른 사례이기도 합니다.",
+          "tr": {
+            "en": {
+              "commentary": "A photograph of Miyanoshita, the hot-spring town in Hakone, from the 1880s, in the collection of the Honolulu Museum of Art. The composition, attentive to the village's setting on the mountainside, effectively conveys the atmosphere of a destination. It is also an early example of travel photography, recording a spot beloved by Western visitors in the treaty-port era."
+            },
+            "ja": {
+              "commentary": "1880年代、箱根の温泉町・宮ノ下を収めた写真で、ホノルル美術館の所蔵品です。山裾に位置する町の地形を生かした構図が、旅先の情趣を効果的に伝えます。開港期の西洋人旅行者に愛された名所を記録した、観光写真の早い例でもあります。"
             }
           }
         },
@@ -2348,14 +2348,14 @@
           }
         },
         {
-          "id": "wikimedia-15325392",
-          "title": "Ansel Adams - National Archives 79-AA-H14",
-          "year": "1941",
+          "id": "wikimedia-15325209",
+          "title": "Ansel Adams - National Archives 79-AA-F01",
+          "year": "1942",
           "medium": null,
-          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Ansel_Adams_-_National_Archives_79-AA-H14.jpg/1280px-Ansel_Adams_-_National_Archives_79-AA-H14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Ansel_Adams_-_National_Archives_79-AA-H14.jpg/1280px-Ansel_Adams_-_National_Archives_79-AA-H14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Ansel_Adams_-_National_Archives_79-AA-F01.jpg/1280px-Ansel_Adams_-_National_Archives_79-AA-F01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Ansel_Adams_-_National_Archives_79-AA-F01.jpg/1280px-Ansel_Adams_-_National_Archives_79-AA-F01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
           "source": "wikimedia",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ansel_Adams_-_National_Archives_79-AA-H14.jpg",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ansel_Adams_-_National_Archives_79-AA-F01.jpg",
           "credit": "Wikimedia Commons · Public domain",
           "commentary": "",
           "tr": {
@@ -2552,14 +2552,14 @@
           }
         },
         {
-          "id": "wikimedia-33422394",
-          "title": "A Boat On A River With Rolling Hills In The Background In The Kiangsu Province Or Yunnan Province In China (1946) Arthur Rothstein (RESTORED) (4094285750)",
-          "year": "1946",
+          "id": "wikimedia-187069463",
+          "title": "Nethers Store and Post Office",
+          "year": "1935",
           "medium": null,
-          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/A_Boat_On_A_River_With_Rolling_Hills_In_The_Background_In_The_Kiangsu_Province_Or_Yunnan_Province_In_China_%281946%29_Arthur_Rothstein_%28RESTORED%29_%284094285750%29.jpg/1280px-A_Boat_On_A_River_With_Rolling_Hills_In_The_Background_In_The_Kiangsu_Province_Or_Yunnan_Province_In_China_%281946%29_Arthur_Rothstein_%28RESTORED%29_%284094285750%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/A_Boat_On_A_River_With_Rolling_Hills_In_The_Background_In_The_Kiangsu_Province_Or_Yunnan_Province_In_China_%281946%29_Arthur_Rothstein_%28RESTORED%29_%284094285750%29.jpg/1280px-A_Boat_On_A_River_With_Rolling_Hills_In_The_Background_In_The_Kiangsu_Province_Or_Yunnan_Province_In_China_%281946%29_Arthur_Rothstein_%28RESTORED%29_%284094285750%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Nethers_Store_and_Post_Office.tif/lossy-page1-1280px-Nethers_Store_and_Post_Office.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Nethers_Store_and_Post_Office.tif/lossy-page1-1280px-Nethers_Store_and_Post_Office.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
           "source": "wikimedia",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_Boat_On_A_River_With_Rolling_Hills_In_The_Background_In_The_Kiangsu_Province_Or_Yunnan_Province_In_China_(1946)_Arthur_Rothstein_(RESTORED)_(4094285750).jpg",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nethers_Store_and_Post_Office.tif",
           "credit": "Wikimedia Commons · Public domain",
           "commentary": "",
           "tr": {
@@ -2592,14 +2592,14 @@
           }
         },
         {
-          "id": "wikimedia-149274531",
-          "title": "Slot machine players. Las Vegas, Nevada circa 1940 FSA photo by Arthur Rothstein",
-          "year": "1940",
+          "id": "wikimedia-33422394",
+          "title": "A Boat On A River With Rolling Hills In The Background In The Kiangsu Province Or Yunnan Province In China (1946) Arthur Rothstein (RESTORED) (4094285750)",
+          "year": "1946",
           "medium": null,
-          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Slot_machine_players._Las_Vegas%2C_Nevada_circa_1940_FSA_photo_by_Arthur_Rothstein.jpg/1280px-Slot_machine_players._Las_Vegas%2C_Nevada_circa_1940_FSA_photo_by_Arthur_Rothstein.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Slot_machine_players._Las_Vegas%2C_Nevada_circa_1940_FSA_photo_by_Arthur_Rothstein.jpg/1280px-Slot_machine_players._Las_Vegas%2C_Nevada_circa_1940_FSA_photo_by_Arthur_Rothstein.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/A_Boat_On_A_River_With_Rolling_Hills_In_The_Background_In_The_Kiangsu_Province_Or_Yunnan_Province_In_China_%281946%29_Arthur_Rothstein_%28RESTORED%29_%284094285750%29.jpg/1280px-A_Boat_On_A_River_With_Rolling_Hills_In_The_Background_In_The_Kiangsu_Province_Or_Yunnan_Province_In_China_%281946%29_Arthur_Rothstein_%28RESTORED%29_%284094285750%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/A_Boat_On_A_River_With_Rolling_Hills_In_The_Background_In_The_Kiangsu_Province_Or_Yunnan_Province_In_China_%281946%29_Arthur_Rothstein_%28RESTORED%29_%284094285750%29.jpg/1280px-A_Boat_On_A_River_With_Rolling_Hills_In_The_Background_In_The_Kiangsu_Province_Or_Yunnan_Province_In_China_%281946%29_Arthur_Rothstein_%28RESTORED%29_%284094285750%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
           "source": "wikimedia",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Slot_machine_players._Las_Vegas,_Nevada_circa_1940_FSA_photo_by_Arthur_Rothstein.jpg",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_Boat_On_A_River_With_Rolling_Hills_In_The_Background_In_The_Kiangsu_Province_Or_Yunnan_Province_In_China_(1946)_Arthur_Rothstein_(RESTORED)_(4094285750).jpg",
           "credit": "Wikimedia Commons · Public domain",
           "commentary": "",
           "tr": {
@@ -2716,26 +2716,6 @@
           }
         },
         {
-          "id": "wikimedia-126292843",
-          "title": "On the 'RIP' tracks (Repair In Place), an Illinois Central employee jacks up a gondola to swap out a truck during November, 1942. Jack Delano photo",
-          "year": "1942",
-          "medium": null,
-          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/On_the_%27RIP%27_tracks_%28Repair_In_Place%29%2C_an_Illinois_Central_employee_jacks_up_a_gondola_to_swap_out_a_truck_during_November%2C_1942._Jack_Delano_photo.jpg/1280px-On_the_%27RIP%27_tracks_%28Repair_In_Place%29%2C_an_Illinois_Central_employee_jacks_up_a_gondola_to_swap_out_a_truck_during_November%2C_1942._Jack_Delano_photo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/On_the_%27RIP%27_tracks_%28Repair_In_Place%29%2C_an_Illinois_Central_employee_jacks_up_a_gondola_to_swap_out_a_truck_during_November%2C_1942._Jack_Delano_photo.jpg/1280px-On_the_%27RIP%27_tracks_%28Repair_In_Place%29%2C_an_Illinois_Central_employee_jacks_up_a_gondola_to_swap_out_a_truck_during_November%2C_1942._Jack_Delano_photo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "source": "wikimedia",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:On_the_%27RIP%27_tracks_(Repair_In_Place),_an_Illinois_Central_employee_jacks_up_a_gondola_to_swap_out_a_truck_during_November,_1942._Jack_Delano_photo.jpg",
-          "credit": "Wikimedia Commons · Public domain",
-          "commentary": "1942년 11월, 일리노이 센트럴 철도의 현장 수리 선로(RIP tracks)에서 한 직원이 무개화차를 들어 올려 대차를 교체하는 장면입니다. 전시 수송의 흐름을 멈추지 않기 위해 그 자리에서 차량을 고치던 노동의 구체적인 공정이 캡션과 함께 생생히 남았습니다. 거대한 차체와 한 사람의 노동자가 이루는 대비가 델라노 철도 연작의 정수를 보여줍니다.",
-          "tr": {
-            "en": {
-              "commentary": "November 1942: on the Illinois Central's RIP (Repair In Place) tracks, an employee jacks up a gondola car to swap out a truck. The concrete process of labor — repairing cars on the spot so wartime transport would never stop — survives vividly along with its caption. The contrast between the massive car body and a single worker captures the essence of Delano's railroad series."
-            },
-            "ja": {
-              "commentary": "1942年11月、イリノイ・セントラル鉄道の現場修理線(RIPトラック)で、従業員が無蓋車をジャッキで持ち上げ、台車を交換する場面です。戦時輸送の流れを止めないため、その場で車両を修理した労働の具体的な工程が、キャプションとともに生々しく残されました。巨大な車体とひとりの労働者が成す対比に、デラーノの鉄道連作の真髄が表れています。"
-            }
-          }
-        },
-        {
           "id": "wikimedia-11164522",
           "title": "Jack Delano, Federal housing, Yauco, Puerto Rico, 1942",
           "year": "1942",
@@ -2752,6 +2732,26 @@
             },
             "ja": {
               "commentary": "1942年、プエルトリコのヤウコにある連邦住宅を記録した写真です。デラーノは1941年にFSAの任務で初めてプエルトリコを訪れて以来この島に深く魅了され、のちに移住して生涯を過ごしました。住宅政策の現場を収めたこの記録は、彼とプエルトリコの長い縁が始まった頃の貴重な場面です。"
+            }
+          }
+        },
+        {
+          "id": "wikimedia-126292843",
+          "title": "On the 'RIP' tracks (Repair In Place), an Illinois Central employee jacks up a gondola to swap out a truck during November, 1942. Jack Delano photo",
+          "year": "1942",
+          "medium": null,
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/On_the_%27RIP%27_tracks_%28Repair_In_Place%29%2C_an_Illinois_Central_employee_jacks_up_a_gondola_to_swap_out_a_truck_during_November%2C_1942._Jack_Delano_photo.jpg/1280px-On_the_%27RIP%27_tracks_%28Repair_In_Place%29%2C_an_Illinois_Central_employee_jacks_up_a_gondola_to_swap_out_a_truck_during_November%2C_1942._Jack_Delano_photo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/On_the_%27RIP%27_tracks_%28Repair_In_Place%29%2C_an_Illinois_Central_employee_jacks_up_a_gondola_to_swap_out_a_truck_during_November%2C_1942._Jack_Delano_photo.jpg/1280px-On_the_%27RIP%27_tracks_%28Repair_In_Place%29%2C_an_Illinois_Central_employee_jacks_up_a_gondola_to_swap_out_a_truck_during_November%2C_1942._Jack_Delano_photo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source": "wikimedia",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:On_the_%27RIP%27_tracks_(Repair_In_Place),_an_Illinois_Central_employee_jacks_up_a_gondola_to_swap_out_a_truck_during_November,_1942._Jack_Delano_photo.jpg",
+          "credit": "Wikimedia Commons · Public domain",
+          "commentary": "1942년 11월, 일리노이 센트럴 철도의 현장 수리 선로(RIP tracks)에서 한 직원이 무개화차를 들어 올려 대차를 교체하는 장면입니다. 전시 수송의 흐름을 멈추지 않기 위해 그 자리에서 차량을 고치던 노동의 구체적인 공정이 캡션과 함께 생생히 남았습니다. 거대한 차체와 한 사람의 노동자가 이루는 대비가 델라노 철도 연작의 정수를 보여줍니다.",
+          "tr": {
+            "en": {
+              "commentary": "November 1942: on the Illinois Central's RIP (Repair In Place) tracks, an employee jacks up a gondola car to swap out a truck. The concrete process of labor — repairing cars on the spot so wartime transport would never stop — survives vividly along with its caption. The contrast between the massive car body and a single worker captures the essence of Delano's railroad series."
+            },
+            "ja": {
+              "commentary": "1942年11月、イリノイ・セントラル鉄道の現場修理線(RIPトラック)で、従業員が無蓋車をジャッキで持ち上げ、台車を交換する場面です。戦時輸送の流れを止めないため、その場で車両を修理した労働の具体的な工程が、キャプションとともに生々しく残されました。巨大な車体とひとりの労働者が成す対比に、デラーノの鉄道連作の真髄が表れています。"
             }
           }
         },
@@ -2816,14 +2816,14 @@
           }
         },
         {
-          "id": "wikimedia-3259987",
-          "title": "Locomotives-Roundhouse2",
-          "year": "1942",
+          "id": "wikimedia-12692289",
+          "title": "Jack Delano - Santa Fe R.R. near Melrose, New Mexico",
+          "year": "1943",
           "medium": null,
-          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Locomotives-Roundhouse2.jpg/1280px-Locomotives-Roundhouse2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Locomotives-Roundhouse2.jpg/1280px-Locomotives-Roundhouse2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Jack_Delano_-_Santa_Fe_R.R._near_Melrose%2C_New_Mexico.jpg/1280px-Jack_Delano_-_Santa_Fe_R.R._near_Melrose%2C_New_Mexico.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Jack_Delano_-_Santa_Fe_R.R._near_Melrose%2C_New_Mexico.jpg/1280px-Jack_Delano_-_Santa_Fe_R.R._near_Melrose%2C_New_Mexico.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
           "source": "wikimedia",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Locomotives-Roundhouse2.jpg",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jack_Delano_-_Santa_Fe_R.R._near_Melrose,_New_Mexico.jpg",
           "credit": "Wikimedia Commons · Public domain",
           "commentary": "",
           "tr": {
@@ -3104,6 +3104,26 @@
           }
         },
         {
+          "id": "wikimedia-6372258",
+          "title": "Paddington Station by Toni Frissell 1951",
+          "year": "1951",
+          "medium": null,
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Paddington_Station_by_Toni_Frissell_1951.jpg/1280px-Paddington_Station_by_Toni_Frissell_1951.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Paddington_Station_by_Toni_Frissell_1951.jpg/1280px-Paddington_Station_by_Toni_Frissell_1951.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source": "wikimedia",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paddington_Station_by_Toni_Frissell_1951.jpg",
+          "credit": "Wikimedia Commons · Public domain",
+          "commentary": "1951년 런던 패딩턴역을 담은 사진입니다. 거대한 철골 아치 아래로 스며드는 빛과 오가는 사람들의 움직임이 기차역 특유의 극장 같은 공간감을 만들어내며, 전후 런던의 공기를 한 장에 응축합니다.",
+          "tr": {
+            "en": {
+              "commentary": "A photograph of London's Paddington Station in 1951. Light filtering down beneath the great iron arches and the movement of passing travelers create the theatrical sense of space peculiar to railway stations, condensing the air of postwar London into a single frame."
+            },
+            "ja": {
+              "commentary": "1951年、ロンドンのパディントン駅をとらえた写真です。巨大な鉄骨アーチの下に差し込む光と行き交う人々の動きが、鉄道駅特有の劇場のような空間感をつくり出し、戦後ロンドンの空気を一枚に凝縮しています。"
+            }
+          }
+        },
+        {
           "id": "wikimedia-8385746",
           "title": "Toni Frissell Berlin Wall",
           "year": "1961",
@@ -3144,34 +3164,14 @@
           }
         },
         {
-          "id": "wikimedia-6372258",
-          "title": "Paddington Station by Toni Frissell 1951",
-          "year": "1951",
+          "id": "wikimedia-11163557",
+          "title": "Bocce players by Toni Frissell (1907-1988).",
+          "year": "1933",
           "medium": null,
-          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Paddington_Station_by_Toni_Frissell_1951.jpg/1280px-Paddington_Station_by_Toni_Frissell_1951.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Paddington_Station_by_Toni_Frissell_1951.jpg/1280px-Paddington_Station_by_Toni_Frissell_1951.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Toni_Frissell%2C_Bocce_players%2C_ca._1945.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Toni_Frissell%2C_Bocce_players%2C_ca._1945.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
           "source": "wikimedia",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paddington_Station_by_Toni_Frissell_1951.jpg",
-          "credit": "Wikimedia Commons · Public domain",
-          "commentary": "1951년 런던 패딩턴역을 담은 사진입니다. 거대한 철골 아치 아래로 스며드는 빛과 오가는 사람들의 움직임이 기차역 특유의 극장 같은 공간감을 만들어내며, 전후 런던의 공기를 한 장에 응축합니다.",
-          "tr": {
-            "en": {
-              "commentary": "A photograph of London's Paddington Station in 1951. Light filtering down beneath the great iron arches and the movement of passing travelers create the theatrical sense of space peculiar to railway stations, condensing the air of postwar London into a single frame."
-            },
-            "ja": {
-              "commentary": "1951年、ロンドンのパディントン駅をとらえた写真です。巨大な鉄骨アーチの下に差し込む光と行き交う人々の動きが、鉄道駅特有の劇場のような空間感をつくり出し、戦後ロンドンの空気を一枚に凝縮しています。"
-            }
-          }
-        },
-        {
-          "id": "wikimedia-11158801",
-          "title": "Liz Taylor, Liza Todd and family by Toni Frissell, 1957",
-          "year": "1957",
-          "medium": null,
-          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Liz_Taylor%2C_Liza_Todd_and_family_by_Toni_Frissell%2C_1957.jpg/1280px-Liz_Taylor%2C_Liza_Todd_and_family_by_Toni_Frissell%2C_1957.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Liz_Taylor%2C_Liza_Todd_and_family_by_Toni_Frissell%2C_1957.jpg/1280px-Liz_Taylor%2C_Liza_Todd_and_family_by_Toni_Frissell%2C_1957.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "source": "wikimedia",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Liz_Taylor,_Liza_Todd_and_family_by_Toni_Frissell,_1957.jpg",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toni_Frissell,_Bocce_players,_ca._1945.jpg",
           "credit": "Wikimedia Commons · Public domain",
           "commentary": "",
           "tr": {
@@ -3627,7 +3627,7 @@
       "deathYear": 1927,
       "tagline": "파리의 숨결을 담은 사진가",
       "bio": "외젠 앗제는 파리의 사라져가는 풍경과 사람들의 일상을 묵묵히 기록하며 도시의 기억을 붙잡았습니다. 그의 렌즈는 화려함보다는 소박함 속에 깃든 진실을 담아냈고, 이는 후대 사진가들에게 도시의 본질을 탐구하는 새로운 시각을 열어주었습니다. 앗제의 사진은 단순한 기록을 넘어, 시간의 흐름 속에서 변해가는 삶의 흔적들을 애정 어린 시선으로 보듬어 사진사의 중요한 한 페이지를 장식했습니다.",
-      "portraitUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Eug%C3%A8ne_Atget%2C_Joueur_de_Guitare%2C_1900.jpg/1280px-Eug%C3%A8ne_Atget%2C_Joueur_de_Guitare%2C_1900.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "portraitUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Eug%C3%A8ne_Atget%2C_Market_Porter_-_Getty_Museum.jpg/1280px-Eug%C3%A8ne_Atget%2C_Market_Porter_-_Getty_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "tr": {
         "en": {
           "tagline": "A Photographer Capturing the Breath of Paris",
@@ -4971,7 +4971,7 @@
       "deathYear": 1921,
       "tagline": "사회 다큐멘터리 사진의 개척자",
       "bio": "존 톰슨은 카메라를 들고 세계를 여행한 최초 세대의 사진가이자, 사회 다큐멘터리 사진의 기틀을 놓은 스코틀랜드 출신 선구자입니다. 1860~70년대 중국과 시암, 캄보디아를 두루 누비며 촬영한 사진들은 「중국과 그 사람들(Illustrations of China and Its People)」로 묶여 서구에 아시아의 모습을 생생히 전했습니다. 런던으로 돌아온 뒤에는 거리의 노동자와 빈민을 기록한 「런던의 거리 생활(Street Life in London)」을 펴내, 사진이 사회를 증언하는 도구가 될 수 있음을 보여주었습니다. 먼 곳을 향한 탐험가의 호기심과 가까운 곳의 약자를 향한 따뜻한 시선이 한 사람 안에 공존했던 다큐멘터리 사진의 출발점입니다.",
-      "portraitUrl": "https://upload.wikimedia.org/wikipedia/commons/5/55/Portrait_of_a_Gentleman_MET_APS6729.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "portraitUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Portrait_of_a_Lady_MET_APS6728.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
       "tr": {
         "en": {
           "tagline": "Pioneer of social documentary photography",
@@ -5279,7 +5279,7 @@
       "deathYear": 1943,
       "tagline": "대성당의 빛을 담은 거장",
       "bio": "프레더릭 H. 에번스는 19세기 말에서 20세기 초 영국 픽토리얼리즘을 대표하는 건축 사진의 거장입니다. 그는 영국과 프랑스의 대성당 내부를 순수한 플래티넘 프린트로 담아내며, 돌과 빛만으로 숭고한 공간의 깊이를 표현했습니다. 네거티브에 어떤 수정도 가하지 않는 '순수 사진'을 고집한 그의 태도는 이후 스트레이트 포토그래피의 정신적 토대가 되었습니다. 대표작 '바다 같은 계단(A Sea of Steps)'은 건축 사진의 역사에서 가장 아름다운 이미지 가운데 하나로 꼽힙니다.",
-      "portraitUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Grotesques_by_Aubrey_Beardsley._Facsimile_Platinum_Prints_by_Frederick_H._Evans_from_the_Twelve_Original_Drawings_in_His_Collection_with_a_Portrait_Frontispiece_MET_DP366708.jpg/1280px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "portraitUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Grotesques_by_Aubrey_Beardsley._Facsimile_Platinum_Prints_by_Frederick_H._Evans_from_the_Twelve_Original_Drawings_in_His_Collection_with_a_Portrait_Frontispiece_MET_DP366704.jpg/1280px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "tr": {
         "en": {
           "tagline": "Master of cathedral light",
@@ -5372,26 +5372,6 @@
           }
         },
         {
-          "id": "wikimedia-60497107",
-          "title": "Grotesques by Aubrey Beardsley. Facsimile Platinum Prints by Frederick H. Evans from the Twelve Original Drawings in His Collection with a Portrait Frontispiece MET DP366708",
-          "year": "1910",
-          "medium": null,
-          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Grotesques_by_Aubrey_Beardsley._Facsimile_Platinum_Prints_by_Frederick_H._Evans_from_the_Twelve_Original_Drawings_in_His_Collection_with_a_Portrait_Frontispiece_MET_DP366708.jpg/1280px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Grotesques_by_Aubrey_Beardsley._Facsimile_Platinum_Prints_by_Frederick_H._Evans_from_the_Twelve_Original_Drawings_in_His_Collection_with_a_Portrait_Frontispiece_MET_DP366708.jpg/1280px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "source": "wikimedia",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grotesques_by_Aubrey_Beardsley._Facsimile_Platinum_Prints_by_Frederick_H._Evans_from_the_Twelve_Original_Drawings_in_His_Collection_with_a_Portrait_Frontispiece_MET_DP366708.jpg",
-          "credit": "Wikimedia Commons · Public domain",
-          "commentary": "",
-          "tr": {
-            "en": {
-              "commentary": ""
-            },
-            "ja": {
-              "commentary": ""
-            }
-          }
-        },
-        {
           "id": "wikimedia-60497106",
           "title": "Grotesques by Aubrey Beardsley. Facsimile Platinum Prints by Frederick H. Evans from the Twelve Original Drawings in His Collection with a Portrait Frontispiece MET DP366704",
           "year": "1910",
@@ -5412,14 +5392,34 @@
           }
         },
         {
-          "id": "wikimedia-60497105",
-          "title": "Grotesques by Aubrey Beardsley. Facsimile Platinum Prints by Frederick H. Evans from the Twelve Original Drawings in His Collection with a Portrait Frontispiece MET DP366705",
+          "id": "wikimedia-60497107",
+          "title": "Grotesques by Aubrey Beardsley. Facsimile Platinum Prints by Frederick H. Evans from the Twelve Original Drawings in His Collection with a Portrait Frontispiece MET DP366708",
           "year": "1910",
           "medium": null,
-          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Grotesques_by_Aubrey_Beardsley._Facsimile_Platinum_Prints_by_Frederick_H._Evans_from_the_Twelve_Original_Drawings_in_His_Collection_with_a_Portrait_Frontispiece_MET_DP366705.jpg/1280px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Grotesques_by_Aubrey_Beardsley._Facsimile_Platinum_Prints_by_Frederick_H._Evans_from_the_Twelve_Original_Drawings_in_His_Collection_with_a_Portrait_Frontispiece_MET_DP366705.jpg/1280px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Grotesques_by_Aubrey_Beardsley._Facsimile_Platinum_Prints_by_Frederick_H._Evans_from_the_Twelve_Original_Drawings_in_His_Collection_with_a_Portrait_Frontispiece_MET_DP366708.jpg/1280px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Grotesques_by_Aubrey_Beardsley._Facsimile_Platinum_Prints_by_Frederick_H._Evans_from_the_Twelve_Original_Drawings_in_His_Collection_with_a_Portrait_Frontispiece_MET_DP366708.jpg/1280px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
           "source": "wikimedia",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grotesques_by_Aubrey_Beardsley._Facsimile_Platinum_Prints_by_Frederick_H._Evans_from_the_Twelve_Original_Drawings_in_His_Collection_with_a_Portrait_Frontispiece_MET_DP366705.jpg",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grotesques_by_Aubrey_Beardsley._Facsimile_Platinum_Prints_by_Frederick_H._Evans_from_the_Twelve_Original_Drawings_in_His_Collection_with_a_Portrait_Frontispiece_MET_DP366708.jpg",
+          "credit": "Wikimedia Commons · Public domain",
+          "commentary": "",
+          "tr": {
+            "en": {
+              "commentary": ""
+            },
+            "ja": {
+              "commentary": ""
+            }
+          }
+        },
+        {
+          "id": "wikimedia-60497103",
+          "title": "Grotesques by Aubrey Beardsley. Facsimile Platinum Prints by Frederick H. Evans from the Twelve Original Drawings in His Collection with a Portrait Frontispiece MET DP366707",
+          "year": "1910",
+          "medium": null,
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Grotesques_by_Aubrey_Beardsley._Facsimile_Platinum_Prints_by_Frederick_H._Evans_from_the_Twelve_Original_Drawings_in_His_Collection_with_a_Portrait_Frontispiece_MET_DP366707.jpg/1280px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Grotesques_by_Aubrey_Beardsley._Facsimile_Platinum_Prints_by_Frederick_H._Evans_from_the_Twelve_Original_Drawings_in_His_Collection_with_a_Portrait_Frontispiece_MET_DP366707.jpg/1280px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source": "wikimedia",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grotesques_by_Aubrey_Beardsley._Facsimile_Platinum_Prints_by_Frederick_H._Evans_from_the_Twelve_Original_Drawings_in_His_Collection_with_a_Portrait_Frontispiece_MET_DP366707.jpg",
           "credit": "Wikimedia Commons · Public domain",
           "commentary": "",
           "tr": {
@@ -5443,7 +5443,7 @@
       "deathYear": 1887,
       "tagline": "사진을 발명한 또 한 사람",
       "bio": "이폴리트 바야르는 다게르, 탤벗과 같은 시기에 독자적인 직접 양화 인화법을 고안한 사진의 '또 다른 발명가'입니다. 1839년 프랑스 정부가 다게르만을 공식 발명자로 인정하자, 그는 익사한 사람처럼 분장한 「익사자로서의 자화상」을 찍어 항의했고, 이는 사진사 최초의 연출 자화상으로 기록됩니다. 이후에도 종이 네거티브로 파리의 거리와 정원을 차분히 기록하며 초기 사진의 시적 가능성을 탐구했습니다. 발명가의 정밀함과 예술가의 위트를 함께 지닌, 사진 역사의 가장 매혹적인 기원 중 하나입니다.",
-      "portraitUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7c/1839_Hippolyte_Bayard_Self-portrait_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "portraitUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f1/1839_Hippolyte_Bayard_Self-portrait_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
       "tr": {
         "en": {
           "tagline": "The other inventor of photography",
@@ -5496,22 +5496,22 @@
           }
         },
         {
-          "id": "wikimedia-128860683",
-          "title": "1839 Hippolyte Bayard Self-portrait 1",
-          "year": "1839",
+          "id": "wikimedia-87383736",
+          "title": "Hippolyte Bayard, Self‐Portrait as a Drowned Man (Le Noyé), 1840",
+          "year": "1840",
           "medium": null,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f1/1839_Hippolyte_Bayard_Self-portrait_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-          "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f1/1839_Hippolyte_Bayard_Self-portrait_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/35/Hippolyte_Bayard%2C_Self%E2%80%90Portrait_as_a_Drowned_Man_%28Le_Noy%C3%A9%29%2C_1840.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/3/35/Hippolyte_Bayard%2C_Self%E2%80%90Portrait_as_a_Drowned_Man_%28Le_Noy%C3%A9%29%2C_1840.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
           "source": "wikimedia",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:1839_Hippolyte_Bayard_Self-portrait_1.jpg",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hippolyte_Bayard,_Self%E2%80%90Portrait_as_a_Drowned_Man_(Le_Noy%C3%A9),_1840.jpg",
           "credit": "Wikimedia Commons · Public domain",
-          "commentary": "1839년 이폴리트 바야르가 남긴 자화상으로, 사진술이 공표되던 바로 그 해에 발명가 자신이 피사체가 된 기록입니다. 직접 양화 방식을 고안한 그의 실험 정신이 자신을 향한 카메라에서도 드러나며, 초기 인물 사진의 긴 노출이 만들어내는 정적인 밀도가 인상적입니다. 사진의 탄생과 함께한 인물의 얼굴을 마주한다는 점에서 사진사적 의미가 각별한 작품입니다.",
+          "commentary": "1840년 이폴리트 바야르가 익사체로 분장하고 촬영한 '익사한 남자로서의 자화상'으로, 사진사 최초의 연출된 항의 이미지로 꼽힙니다. 다게르에게 밀려 자신의 발명이 외면당한 데 대한 항변을 한 장의 허구적 주검으로 표현한 발상이 놀랍습니다. 사진이 기록을 넘어 허구와 퍼포먼스의 매체가 될 수 있음을 탄생 직후에 증명한, 개념적으로도 선구적인 작품입니다.",
           "tr": {
             "en": {
-              "commentary": "This 1839 self-portrait by Hippolyte Bayard is a record in which the inventor became his own subject in the very year photography was announced to the world. The experimental spirit of the man who devised a direct-positive process shows even in the camera turned upon himself, and the still density produced by the long exposures of early portraiture is striking. To face the features of a figure present at photography's birth gives the work a special place in the history of the medium."
+              "commentary": "In 1840 Hippolyte Bayard posed as a drowned corpse for his 'Self-Portrait as a Drowned Man,' regarded as photography's first staged protest image. The idea of expressing his grievance—that his invention had been overlooked in favor of Daguerre—through a single fictional corpse is astonishing. Conceptually pioneering, the work proved almost at the medium's birth that photography could be a vehicle for fiction and performance, not just record."
             },
             "ja": {
-              "commentary": "1839年にイポリット・バヤールが残した自画像で、写真術が公表されたまさにその年に、発明家自身が被写体となった記録です。直接陽画方式を考案した彼の実験精神は、自らに向けられたカメラにも表れており、初期人物写真の長時間露光が生む静謐な密度が印象的です。写真の誕生に立ち会った人物の顔と向き合えるという点で、写真史的に格別な意味を持つ作品です。"
+              "commentary": "1840年、イポリット・バヤールが溺死体に扮して撮影した「溺死者としての自画像」で、写真史上初の演出された抗議イメージとされています。ダゲールに押されて自らの発明が顧みられなかったことへの抗弁を、一枚の虚構の亡骸として表現した発想は驚くべきものです。写真が記録を超えてフィクションとパフォーマンスのメディアになり得ることを、誕生直後に証明した概念的にも先駆的な作品です。"
             }
           }
         }
@@ -5788,46 +5788,6 @@
           }
         },
         {
-          "id": "wikimedia-17486925",
-          "title": "William Ivins by Gertrude Käsebier c1910",
-          "year": "1910",
-          "medium": null,
-          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/William_Ivins_by_Gertrude_K%C3%A4sebier_c1910.jpg/1280px-William_Ivins_by_Gertrude_K%C3%A4sebier_c1910.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/William_Ivins_by_Gertrude_K%C3%A4sebier_c1910.jpg/1280px-William_Ivins_by_Gertrude_K%C3%A4sebier_c1910.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "source": "wikimedia",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:William_Ivins_by_Gertrude_K%C3%A4sebier_c1910.jpg",
-          "credit": "Wikimedia Commons · Public domain",
-          "commentary": "",
-          "tr": {
-            "en": {
-              "commentary": ""
-            },
-            "ja": {
-              "commentary": ""
-            }
-          }
-        },
-        {
-          "id": "wikimedia-56021397",
-          "title": "Rose O'Neill by Gertrude Käsebier crop",
-          "year": "1907",
-          "medium": null,
-          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Rose_O%27Neill_by_Gertrude_K%C3%A4sebier_crop.jpg/1280px-Rose_O%27Neill_by_Gertrude_K%C3%A4sebier_crop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Rose_O%27Neill_by_Gertrude_K%C3%A4sebier_crop.jpg/1280px-Rose_O%27Neill_by_Gertrude_K%C3%A4sebier_crop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "source": "wikimedia",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rose_O%27Neill_by_Gertrude_K%C3%A4sebier_crop.jpg",
-          "credit": "Wikimedia Commons · Public domain",
-          "commentary": "",
-          "tr": {
-            "en": {
-              "commentary": ""
-            },
-            "ja": {
-              "commentary": ""
-            }
-          }
-        },
-        {
           "id": "wikimedia-29715366",
           "title": "The Bride",
           "year": "1902",
@@ -5848,14 +5808,54 @@
           }
         },
         {
-          "id": "wikimedia-67973381",
-          "title": "The foremost women photographers of America A series of beautiful photographs showing what American women have done with the camera. First- The work of Mrs. Gertrude Käsebier - - Edited by LCCN2013645939",
-          "year": "1901",
+          "id": "wikimedia-17486925",
+          "title": "William Ivins by Gertrude Käsebier c1910",
+          "year": "1910",
           "medium": null,
-          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/The_foremost_women_photographers_of_America_A_series_of_beautiful_photographs_showing_what_American_women_have_done_with_the_camera._First-_The_work_of_Mrs._Gertrude_K%C3%A4sebier_-_-_Edited_by_LCCN2013645939.jpg/1280px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/The_foremost_women_photographers_of_America_A_series_of_beautiful_photographs_showing_what_American_women_have_done_with_the_camera._First-_The_work_of_Mrs._Gertrude_K%C3%A4sebier_-_-_Edited_by_LCCN2013645939.jpg/1280px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/William_Ivins_by_Gertrude_K%C3%A4sebier_c1910.jpg/1280px-William_Ivins_by_Gertrude_K%C3%A4sebier_c1910.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/William_Ivins_by_Gertrude_K%C3%A4sebier_c1910.jpg/1280px-William_Ivins_by_Gertrude_K%C3%A4sebier_c1910.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
           "source": "wikimedia",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_foremost_women_photographers_of_America_A_series_of_beautiful_photographs_showing_what_American_women_have_done_with_the_camera._First-_The_work_of_Mrs._Gertrude_K%C3%A4sebier_-_-_Edited_by_LCCN2013645939.jpg",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:William_Ivins_by_Gertrude_K%C3%A4sebier_c1910.jpg",
+          "credit": "Wikimedia Commons · Public domain",
+          "commentary": "",
+          "tr": {
+            "en": {
+              "commentary": ""
+            },
+            "ja": {
+              "commentary": ""
+            }
+          }
+        },
+        {
+          "id": "wikimedia-12854640",
+          "title": "Joseph T. Keiley, photographed by Gertrude Käsebier, 1900",
+          "year": "1899",
+          "medium": null,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/59/Joseph_T._Keiley%2C_photographed_by_Gertrude_K%C3%A4sebier%2C_1900.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/5/59/Joseph_T._Keiley%2C_photographed_by_Gertrude_K%C3%A4sebier%2C_1900.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "source": "wikimedia",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Joseph_T._Keiley,_photographed_by_Gertrude_K%C3%A4sebier,_1900.jpg",
+          "credit": "Wikimedia Commons · Public domain",
+          "commentary": "",
+          "tr": {
+            "en": {
+              "commentary": ""
+            },
+            "ja": {
+              "commentary": ""
+            }
+          }
+        },
+        {
+          "id": "wikimedia-56021397",
+          "title": "Rose O'Neill by Gertrude Käsebier crop",
+          "year": "1907",
+          "medium": null,
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Rose_O%27Neill_by_Gertrude_K%C3%A4sebier_crop.jpg/1280px-Rose_O%27Neill_by_Gertrude_K%C3%A4sebier_crop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Rose_O%27Neill_by_Gertrude_K%C3%A4sebier_crop.jpg/1280px-Rose_O%27Neill_by_Gertrude_K%C3%A4sebier_crop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "source": "wikimedia",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rose_O%27Neill_by_Gertrude_K%C3%A4sebier_crop.jpg",
           "credit": "Wikimedia Commons · Public domain",
           "commentary": "",
           "tr": {
