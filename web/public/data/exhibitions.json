@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T06:35:38.858161+00:00",
+  "generated_at": "2026-12-02T15:11:14.319949+00:00",
   "exhibitions": [
     {
       "id": "aa1868e0dbbf",
@@ -102750,7 +102750,7 @@
       "price_max": null,
       "start_date": "2026-11-26",
       "end_date": "2026-12-01",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "a5eb554acccc",
@@ -104764,6 +104764,32 @@
             },
             "en": {
               "name": "Maekawa Kohei × Uzuki Risa Two-Person Exhibition"
+            }
+          }
+        },
+        {
+          "id": "ae93c110b3ed",
+          "name": "前川光平",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "마에카와 고헤이"
+            },
+            "en": {
+              "name": "Kohei Maekawa"
+            }
+          }
+        },
+        {
+          "id": "77226fffd10d",
+          "name": "卯月梨沙",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "묘월 리사"
+            },
+            "en": {
+              "name": "Uzuki Risa"
             }
           }
         }
@@ -114126,7 +114152,7 @@
       "price_max": null,
       "start_date": "2026-12-02",
       "end_date": "2026-12-26",
-      "status": "upcoming",
+      "status": "ongoing",
       "open_hours": null,
       "venue": {
         "id": "b3002506ba4c",
@@ -118737,7 +118763,7 @@
       "price_max": null,
       "start_date": "2026-12-02",
       "end_date": "2026-12-13",
-      "status": "upcoming",
+      "status": "ongoing",
       "open_hours": null,
       "venue": {
         "id": "2a62e9ca0c7d",
@@ -122223,7 +122249,7 @@
       "price_max": null,
       "start_date": "2026-12-02",
       "end_date": "2026-12-13",
-      "status": "upcoming",
+      "status": "ongoing",
       "open_hours": null,
       "venue": {
         "id": "018b6124fde6",
@@ -122532,7 +122558,7 @@
       "price_max": null,
       "start_date": "2026-12-02",
       "end_date": "2026-12-07",
-      "status": "upcoming",
+      "status": "ongoing",
       "open_hours": null,
       "venue": {
         "id": "838c559a265c",
@@ -122597,7 +122623,7 @@
       "price_max": null,
       "start_date": "2026-12-01",
       "end_date": "2026-12-01",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "838c559a265c",
@@ -125087,7 +125113,7 @@
           "description": "慰めが必要な私たち\nイ・スンファ個展\n2026.12.02(水)~12.07(月)\n11:00 -18:00\nギャラリーインデックス\nソウル市鍾路区仁寺洞ギル45, 3階"
         }
       },
-      "poster_image_url": "https://storage.googleapis.com/cr-resource/image/ed49522b808e2b35b83a8975a3dad0f7/galleryindex/650/8a6b0461133e30fc48f8ced7f622d037.jpg?_1796112985",
+      "poster_image_url": "https://storage.googleapis.com/cr-resource/image/ed49522b808e2b35b83a8975a3dad0f7/galleryindex/650/8a6b0461133e30fc48f8ced7f622d037.jpg?_1796223475",
       "description": "위로가 필요한 우리들이승화 개인전 2026.12.02(수)~12.07(월)11:00 -18:00갤러리 인덱스서울시 종로구 인사동길45, 3층",
       "medium": "photo",
       "exhibition_type": "solo",
@@ -125097,7 +125123,7 @@
       "price_max": null,
       "start_date": "2026-12-02",
       "end_date": "2026-12-07",
-      "status": "upcoming",
+      "status": "ongoing",
       "open_hours": null,
       "venue": {
         "id": "0f3240e0adb4",
@@ -125136,7 +125162,7 @@
           "description": "ソン・ヒョソプ個展\n固有名詞のための備忘録 1章\n2026.12.09(水)~12.14(月)\n11:00 -18:00\nopening 12.09 pm5\nギャラリーインデックス\nソウル市鍾路区仁寺洞ギル45, 3階"
         }
       },
-      "poster_image_url": "https://storage.googleapis.com/cr-resource/image/ed49522b808e2b35b83a8975a3dad0f7/galleryindex/650/8a6b0461133e30fc48f8ced7f622d037.jpg?_1796112987",
+      "poster_image_url": "https://storage.googleapis.com/cr-resource/image/ed49522b808e2b35b83a8975a3dad0f7/galleryindex/650/8a6b0461133e30fc48f8ced7f622d037.jpg?_1796223477",
       "description": "송효섭 개인전고유명사를 위한 비망록 1장2026.12.09(수)~12.14(월)11:00 -18:00opening 12.09 pm5갤러리 인덱스서울시 종로구 인사동길45, 3층",
       "medium": "photo",
       "exhibition_type": "curated",
@@ -125193,7 +125219,7 @@
       "price_max": null,
       "start_date": "2026-12-02",
       "end_date": "2026-12-07",
-      "status": "upcoming",
+      "status": "ongoing",
       "open_hours": null,
       "venue": {
         "id": "bcf24b2b7b2c",
@@ -126503,7 +126529,7 @@
       "price_max": null,
       "start_date": "2026-12-02",
       "end_date": "2026-12-13",
-      "status": "upcoming",
+      "status": "ongoing",
       "open_hours": null,
       "venue": {
         "id": "0e7b2d973d4e",
@@ -127124,7 +127150,7 @@
       "price_max": null,
       "start_date": "2026-12-02",
       "end_date": "2026-12-06",
-      "status": "upcoming",
+      "status": "ongoing",
       "open_hours": null,
       "venue": {
         "id": "993660bc4e6d",
@@ -127690,7 +127716,7 @@
       "price_max": null,
       "start_date": "2026-12-01",
       "end_date": "2026-12-01",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "073fbcdb83aa",
@@ -127903,6 +127929,533 @@
         }
       ],
       "source_url": "https://www.tokyoartbeat.com/events/-/Yoshino-Toshimitsus-Matsuri/kuma/2026-11-28",
+      "featured": false,
+      "popularity_score": null
+    },
+    {
+      "id": "737a3db6aa8f",
+      "source": "local_venues",
+      "title": "바니타스 사람 없는 거리의 정물",
+      "lang": "ko",
+      "tr": {
+        "en": {
+          "title": "Vanitas: Still Life of the Street Without People",
+          "description": "Previous Next\n\n<21st Century Vanitas: Still Life of the Street Without People>\n\nToday, Kwak Yoon-seop's Photography Clinic (hereafter \"Sacle\") 2026 photography exhibition, <21st Century Vanitas: Still Life of the Street Without People>, aims to sound an alarm against the confusion of image identity brought on by AI.\n\nWhat is it that AI cannot do? 21st-century vanitas exists only within photography.\n\nVanitas (derived from the Latin vanitas, meaning \"futility\") is a genre of still-life painting that reached its peak in the Netherlands in the early 17th century. Vanitas paintings bring together objects that symbolize the inevitability of death and the transience and emptiness of worldly achievements and pleasures, urging viewers to reflect on their own finitude.\n\nThis modern-day vanitas is re-enacted in street still-life photography. 21st-century still lifes of streets without people record the wreckage of consumption, the pressure of time, the light and shadow of the city, the emotion of absence, and fleeting moments through the objects and traces left on the streets.\n\nSacle's photography exhibition, <21st Century Vanitas: Still Life of the Street Without People>, summons the objects and subjects of the street that are disappearing and fading away. As seen in Oh Yeon-kyung's words, \"Entities that were used, transformed, and ultimately discarded according to human needs and purposes, yet within them exist those pursuing the world and dreams they desired...\", it shows things that humans have discarded, neglected, or forgotten.\n\nShowing what is perishing is the same reason why we do photography. Showing what has already disappeared or is disappearing connects to the existential awakening of \"How shall I live this very moment?\" Photography brings anthropology to mind in terms of directly observing on-site how people produce meaning and form relationships—or how those relationships are dismantled—within the contemporaneity of \"here and now.\" In an era where experience is becoming extinct, Sacle presents photography experienced firsthand with the eyes at the site. Through <21st Century Vanitas: Still Life of the Street Without People>, Sacle speaks of \"Memento Mori,\" which awakens life in the \"here and now.\"\n\nThe decisive difference between an AI-generated image and a photograph taken with a camera lies in whether or not the captured subject is destined to perish.\n\nEverything captured in a photograph is certain to vanish. Roland Barthes spoke of the indexicality of photography in <Camera Lucida>: \"Ça a été\" (That has been) (It has been).\n\n(Unlike paintings,) what is captured in a photograph is proof of existence that it was in front of the camera. Since everything that exists (related to humans) will eventually perish, it portends death and absence.\n\n(Just like paintings,) no matter how marvelously represented, AI-generated images can neither prove existence nor signal absence. This is because AI-generated images are things that never existed. No matter how real they look, they have never existed there. AI images merely flaunt the \"illusion of the nonexistent.\"\n\nArcadia is a pastoral utopia.\n\n\"Et in Arcadia Ego\" (And in Arcadia, [there am] I)\n\nIn Poussin's \"Et in Arcadia Ego\", one of the most famous figures-included vanitas works in (Western) art history, the \"I\" could be \"Death,\" the owner of the tomb, or the viewer looking at the painting. Schiller and Goethe put it this way: \"I too was in Arcadia (born)\" (\"Auch ich war in Arkadien (geboren)\").\n\nPREV Kim Ji-young Solo Exhibition\n\nNEXT Shin Jung-jae Solo Exhibition"
+        },
+        "ja": {
+          "title": "バニタス：人のいない街の静物",
+          "description": "Previous Next\n\n<21世紀バニタス：人のいない街の静物>\n\n本日、郭潤燮（クァク・ユンソプ）の写真クリニック（以下「サ클」）2026年写真展＜21世紀バニタス：人のいない街の静物＞は、AIがもたらしたイメージアイデンティティの混乱に警鐘を鳴らそうとするものである。\n\nAIにできないことは何だろうか？21世紀のバニタスは写真の中にのみ存在する。\n\nバニタス（ラテン語のvanitas、「虚しさ」に由来）は、17世紀初頭のオランダで全盛期を迎えた静物画の一ジャンルである。バニタス絵画には、死の不可避性や、世俗的な達成および快楽のはかなさと虚しさを象徴する物が集まっており、それは観覧者に自身の有限性を内省するよう促す。\n\n現代版バニタスは、街の静物写真において再現された。21世紀の人のいない街の静物写真は、街の対象と痕跡を通じて、消費の残骸、時間のプレッシャー、都市の光と影、不在の情緒、はかない瞬間を記録したものである。\n\nサ클の写真展＜21世紀バニタス：人のいない街の静物＞は、消えゆき遠ざかる街の物品や対象を呼び起こした。呉妍京（オ・ヨンギョン）の「人間の必要と目的に従って使用され、変形され、ついに捨てられたが、同時にその中には自分が望んだ世界と夢を追う存在…」に見るように、人間が捨てたり、放置したり、忘れたりした姿を見せる。\n私たちが写真をする理由は、消滅しつつあるものを見せる理由と同じである。すでに消え去ったもの、あるいは消えつつあるものを見せることは、「今、この瞬間をどう生きるか？」という実存的警戒心につながる。「今、ここ」という同時代性の中で、人々がどのような意味を生産し関係を結ぶのか、あるいはその関係がどのように解体されるのかを現場で直接観察するという側面から、写真は人類学を思い起こさせる。経験が絶滅しつつある時代の中で、サ클は現場で直接目で経験する写真を提示する。サ클は＜21世紀バニタス：人のいない街の静物＞を通じて、「今、ここ」の人生を目覚めさせる「メメント・モリ」（Memento Mori）を語る。\n\nAIが作ったイメージとカメラで撮った写真の決定的な違いは、撮られた対象が消滅するかどうかにある。\n\n写真に写ったものはすべて消え去るのが確実である。ロラン・バルトは『カメラ・ルシダ』（Camera Lucida）で写真の指示性を語った。「Ça a été」（それが存在した）（That has been）\n\n（絵画とは異なり）写真に写ったものは、カメラの前にあったという存在証明である。（人間に関連する）存在するすべてのものはいつか消滅するはずだから、死と不在を予告する。\n\n（絵画と同様に）いかに驚異的に再現したとしても、AIが作ったイメージは存在を証明することもできなければ、不在を知らせることもできない。AIが作ったイメージは存在しなかったものだからである。いくら本物そっくりでも、それはそこに存在したことがない。AIイメージは「存在しないものの幻影」を誇示しているにすぎない。\n\nアルカディアは牧歌的な理想郷である。\n\n「Et in Arcadia Ego」（アルカディアにも私はいる。And in Arcadia, [there am] I）\n\n（西洋の）美術史において人物が登場するバニタスの中で最も有名な作品の一つであるプッサンの「アルカディアにも私はいる」において、「私」は「死」であることもあり、墓の主であることもあり、絵を見る鑑賞者であることもある。シラー、ゲーテはこのように提示した。「私またアルカディアに（生まれた）」（「Auch ich war in Arkadien (geboren)」）\n\nPREV キム・ジヨン個展\n\nNEXT シン・ジョンジェ個展"
+        }
+      },
+      "poster_image_url": "https://www.galleryinsaart.com/wp-content/uploads/2026/11/3%E1%84%90%E1%85%B3%E1%86%A8-2.jpg",
+      "description": "Previous Next\n\n<21세기 바니타스, 사람 없는 거리의 정물>\n\n오늘, 곽윤섭의 사진클리닉(이하 사클) 2026년 사진전 <21세기 바니타스, 사람 없는 거리의 정물>은 AI가 몰고 온 이미지 정체성의 혼돈에 경종을 울리고자 한다.\n\nAI가 할 수 없는 것은 무엇일까? 21세기의 바니타스는 사진 속에서만 존재한다.\n\n바니타스(라틴어 vanitas, ‘헛됨’에서 유래)는 17세기 초 네덜란드에서 전성기를 맞이한 정물화의 한 장르이다. 바니타스 회화에는 죽음의 불가피성과 세속적인 성취 및 쾌락의 덧없음과 허무 함을 상징하는 사물들이 모여 있으며, 이는 관람객에게 자신의 유한함을 성찰하도록 촉구한다.\n\n현대판 바니타스는 거리의 정물 사진에서 재현되었다. 21세기 사람 없는 거리의 정물 사진은 거리의 대상과 흔적을 통해 소비의 잔해, 시간의 압박, 도시의 빛과 그늘, 부재의 정서, 덧없는 순간을 기록한 것이다.\n\n사클 사진전 <21세기 바니타스, 사람 없는 거리의 정물>은 사라져가고 멀어져가는 거리의 물건과 대상들을 소환했다. 오연경의 “인간의 필요와 목적에 따라 사용되고, 변형되고, 끝내 버려졌지만 동시에 그 안에는 자신이 원하던 세계와 꿈을 좇는 존재….”에서 보듯이 인간이 버렸거나 방치하거나 잊어버린 것들을 보여준다.\n\n소멸하고 있는 것을 보여주는 이유는 우리가 사진을 하는 이유와 같다. 이미 사라졌거나 사라 지고 있는 것을 보여주는 것은 “지금, 이 순간을 어떻게 살 것인가?”라는 실존적 경각심으로 연결된다. “지금, 여기”라는 동시대성 속에서 사람들이 어떤 의미를 생산하고 관계를 맺는지, 혹은 그 관계가 어떻게 해체되는지를 현장에서 직접 관찰한다는 측면에서 사진은 인류학을 떠올리게 한다. 경험이 멸종되고 있는 시대 속에서 사클은 현장에서 직접 눈으로 경험하는 사진을 제시한다. 사클은 <21세기 바니타스, 사람 없는 거리의 정물>을 통해 “지금, 여기”의 삶을 일깨우는 “메멘토 모리”(Memento Mori)를 말한다.\n\nAI가 만든 이미지와 카메라로 찍은 사진의 결정적인 차이는 찍힌 대상이 소멸할 것인지 아닌 지에 있다.\n\n사진에 찍힌 모든 것은 사라질 것이 분명하다. 롤랑 바르트는 <Camera Lucida>에서 사진의 지시성을 말했다. “Ça a été”(That has been)(그것은 존재했다)\n\n(그림과 달리) 사진에 찍힌 것은 카메라 앞에 있었다는 존재 증명이다. (인간과 관련된) 존재 하는 모든 것은 언젠가 소멸할 터이니 죽음과 부재를 예고한다.\n\n(그림과 마찬가지로) 제아무리 경이롭게 재현한다고 하더라도 AI가 만든 이미지는 존재를 증명하지도 못하고 부재를 알려줄 수도 없다. AI가 만든 이미지는 존재하지 않았던 것이기 때문이다. 아무리 진짜 같아도, 그것은 거기에 존재한 적이 없다. AI 이미지는 ‘존재하지 않는 것의 환영’을 과시할 뿐이다.\n\n아카디아는 목가적인 이상향이다.\n\n“Et in Arcadia Ego” (아카디아에도 나는 있다. And in Arcadia, [there am] I)\n\n(서양의) 미술사에서 인물이 들어있는 바니타스 가운데 가장 유명한 작품 중 하나인 푸생의 “아카디아에도 나는 있다”에서 ‘나’는 ‘죽음’일 수도 있고, 무덤의 주인일 수도 있고 그림을 보는 감상자일 수도 있다. 쉴러, 괴테가 이렇게 제시했다. “나 역시 아카디아에서 (태어났다)”(“Auch ich war in Arkadien (geboren)”)\n\nPREV김지영 개인전\n\nNEXT신정재 개인전",
+      "medium": "photo",
+      "exhibition_type": "curated",
+      "genre_tags": [],
+      "fee_type": "free",
+      "price_min": null,
+      "price_max": null,
+      "start_date": "2026-12-02",
+      "end_date": "2026-12-07",
+      "status": "ongoing",
+      "open_hours": null,
+      "venue": {
+        "id": "c4e7c49876da",
+        "name": "갤러리 인사아트",
+        "lang": "ko",
+        "tr": {
+          "en": {
+            "name": "Gallery Insa Art"
+          },
+          "ja": {
+            "name": "ギャラリー・インサアート"
+          }
+        },
+        "region": "서울",
+        "district": null,
+        "lat": 37.5749957158603,
+        "lng": 126.983938993876
+      },
+      "artists": [],
+      "source_url": "https://www.galleryinsaart.com/exhibition/%eb%b0%94%eb%8b%88%ed%83%80%ec%8a%a4/",
+      "featured": false,
+      "popularity_score": null
+    },
+    {
+      "id": "9fd7deec2b5c",
+      "source": "sema",
+      "title": "서울시립 서서울미술관 뉴미디어 국제전 《셰자드 다우드: 미래의 기억》",
+      "lang": "ko",
+      "tr": {
+        "en": {
+          "title": "Seoul Museum of Art, Seosomun Museum of New Media International Exhibition 《Shezad Dawood: Memories of the Future》",
+          "description": "The solo exhibition by Shezad Dawood, 《Memories of the Future》, is a proposal to collectively explore the possibilities of a world that has not yet arrived, as well as the Seoul Museum of Art's first new media international exhibition, foreshadowing the artistic experiments that will newly unfold in this space moving forward. Time flows at a constant speed, but we perceive it differently at every moment. You may have imagined this before: the unusually tense day before an exam in childhood, or right before trying something for the very first time. You might have thought that this very moment is a time traveler returning from the distant future to relive the past. Thinking that everything will eventually pass can also make one feel quite stoic. The mere thought that my future self has returned to the present as the past makes the time right before my eyes feel different. This exhibition expands this shift in the perspective of time beyond an individual's lifespan.\n\nThe Earth's long 'deep time' spanning billions of years—far surpassing the time an individual can experience—is an important concept for understanding the exhibition as a whole. Set against deserts that still bear traces of being oceans some 500 million years ago, or vast expanses of the sea, Shezad Dawood focuses on human lives and events that are fleeting compared to the Earth's long duration. In particular, the sea appears in many works of this exhibition as a place that makes us fathom the Earth's deep time and as a space where different histories and lives intersect. The artist uses this place as a stage to guide us in examining intricately intertwined issues such as marine ecosystems and climate change, colonialism and migration, and mental health.\n\nWhile the artist's perspective toward the world is clear, he does not stop at a single conclusion or narrow his vision. Rather, he has broadly constructed his own world by weaving together different knowledge and perspectives through multidisciplinary research. To create works that can resonate with the world by inviting other voices, he collaborates with researchers from various fields, including marine engineers, oceanographers, paleoecologists, and virologists. This work of connecting different knowledge and voices broadens our gaze to the relationships formed between human and non-human beings. Although the duration and the forms and depths of experiences lived by individuals vary, the events we experience occur within these relationships. The history of humankind, repeated in different eras and ways somewhere on the Earth, is simultaneously a memory of the past and a story of a future yet to come. 《Memories of the Future》 is an exhibition that reads the signs of the future within such memories of the past, and re-examines the present through an imagined future.\n\nBorn in London to a Pakistani mother and an Indian father, Shezad Dawood grew up in an environment where diverse cultures and religions coexisted from an early age. This upbringing led to an interest in the points where different histories, cultures, and identities intersect, serving as an important foundation for his overall work. While incorporating the cultures and experiences he has encountered into his work, Dawood avoids directly aligning specific events with his art, leaving room for viewers to think and connect them to their own lives. He also pays attention to microhistories and individual narratives marginalized in mainstream history. By following the artist's gaze toward the world, we can ponder the questions he raises together.\n\nThis exhibition consists of two chapters: 'Intertwined and Overlapping Stories' and 'Worlds in the Making'. 'Intertwined and Overlapping Stories' connects events that have repeated or appeared in different aspects across different eras and places, viewing recorded history from a new perspective. 'Worlds in the Making' examines how humanity facing the climate crisis can coexist and live with diverse life forms. The perspective of reading the signs of the future from past memories and looking back at the present from a yet-to-arrive future runs through both chapters."
+        },
+        "ja": {
+          "title": "ソウル市立西大門美術館 ニューメディア国際展 《シェザド・ダウッド：未来の記憶》",
+          "description": "シェザド・ダウッド個展《未来の記憶》は、まだ到来していない世界の可能性を共に模索する提案であり、ソウル市立西大門美術館の最初のニューメディア国際展として、今後この空間で新しく展開される芸術的実験を予告する展覧会である。時間は同じ速度で流れるが、私たちは毎瞬間異なる感覚を抱く。幼少期にやけに緊張した試験の前日や、初めて何かに挑戦する直前、このような想像をしたことがあるだろう。今この瞬間は、遠い未来からタイムマシンに乗って戻ってきて、すでに過ぎ去った時間をもう一度生き直しているのだと。すべては結局過ぎ去るのだと考えれば、かなり達観した気持ちになることもある。未来の自分が現在である過去に戻ってきたという思いだけでも、目の前の時間は違って感じられる。この展覧会は、このような時間の視点の移動を個人の生涯を越えて拡張する。\n\n個人が経験可能な時間を遥かに超越した数十億年にわたる地球の長い「ディープタイム（deep time）」は、展覧会全般を理解する上で重要な概念である。シェザド・ダウッドは約5億年前に海であった痕跡が残る砂漠や広大な海を背景に、地球の長い時間に比べれば刹那に近い人間の営みや出来事に着目する。特に海は、地球の長い時間に思いを馳せる場所であり、異なる歴史と人生が交差する空間として、本展の多くの作品に登場する。作家はここを舞台に、海洋生態系と気候変動、植民地主義と移住、精神保健のように複雑に絡み合った問題を共に考察するように導く。\n\n世界に対する作家の視点は明確であるが、彼は一つの結論にとどまったり視野を狭めたりはしない。むしろ学際的研究を通じて異なる知識と視点を紡ぎ合わせ、自身の世界を幅広く構築してきた。異なる声を招き入れて世界と共鳴できる作品を作るため、海洋工学者、海洋学者、古生態学者、ウイルス研究者など、様々な分野の研究者と協働している。このように異なる知識と声を繋ぐ作業は、人間と非人間の存在が結ぶ関係へと視線を広げる。個人が生きる時間や経験の形、深さは異なるが、私たちが経験する出来事はこのような関係性の中で発生する。地球のどこかで異なる時代と方法で繰り返されてきた人類の歴史は、過去の記憶であると同時に、まだ来たるべき未来の物語である。《未来の記憶》は、このように過去の記憶の中から未来の兆候を読み取り、想像された未来を通じて現在をもう一度見つめ直す展覧会である。\n\nロンドンでパキスタン出身の母とインド出身の父の間に生まれたシェザド・ダウッドは、幼少期から多様な文化と宗教が共存する環境で育った。こうした成育歴は、異なる歴史や文化、アイデンティティが交差する地点への関心へと繋がり、作品全般の重要な土台となった。ダウッドは自らが接した文化や経験を作品に込めながらも、特定の出来事と作品を直接的に対応させず、観覧者がそれぞれの人生と結びつけて考える余地を残している。また、主流の歴史から疎外されたミクロストーリア（微視史）や個別的ナラティブにも注目している。私たちは世界に向けた作家の視線を追いかけながら、彼が投げかける問いを共に考えることができる。\n\n本展は、「絡み合い重なり合う物語たち」と「共に成る世界」という2つの章で構成されている。「絡み合い重なり合う物語たち」では、異なる時代や場所で繰り返されたり異なる様相で現れたりした出来事を繋ぎ合わせ、記録された歴史を新たな視点で見つめる。「共に成る世界」では、気候危機に直面した人類が多様な生命とどのように共生して生きることができるのかを探る。過去の記憶から未来の兆候を読み取り、まだ来ない未来から現在を振り返る視線は、両章を貫いている。"
+        }
+      },
+      "poster_image_url": "https://sema.seoul.go.kr/common/imgFileView?FILE_ID=1037169",
+      "description": "셰자드 다우드 개인전 《미래의 기억》은 아직 도래하지 않은 세계의 가능성을 함께 모색하는 제안이자 서울시립 서서울미술관의 첫 번째 뉴미디어 국제전으로 앞으로 이 공간에서 새롭게 펼쳐질 예술적 실험을 예고하는 전시이다. 시간은 같은 속도로 흐르지만 우리는 매 순간 다르게 감각한다. 유년기에 유난히 긴장되던 시험 전날이나 처음 무언가에 도전하기 직전 이런 상상을 해 본 적이 있을 것이다. 지금 이 순간은 먼 미래에서 타임머신을 타고 돌아와 이미 지난 시간을 다시 살아 보는 것이라고. 모든 것은 결국 지나갈 것이라 생각하면 꽤 덤덤해지기도 한다. 미래의 내가 현재인 과거로 돌아왔다는 생각만으로도 눈앞의 시간은 다르게 느껴진다. 이 전시는 이러한 시간의 시점 이동을 개인의 생애 너머로 확장한다.\n\n개인이 경험 가능한 시간을 훨씬 뛰어넘는 수십억 년에 걸친 지구의 긴 ‘딥타임(deep time)’은 전시 전반을 이해하는 중요한 개념이다. 셰자드 다우드는 약 5억 년 전 바다였던 흔적이 남아 있는 사막이나 광활한 바다를 배경으로 지구의 긴 시간에 비하면 찰나에 가까운 인간의 삶과 사건들에 주목한다. 특히 바다는 지구의 긴 시간을 헤아리게 하는 장소이자 서로 다른 역사와 삶이 교차하는 공간으로 이번 전시의 여러 작품에 등장한다. 작가는 이곳을 무대로 해양생태계와 기후변화, 식민주의와 이주, 정신건강처럼 복잡하게 얽힌 문제를 함께 살펴보도록 이끈다.\n\n세상을 향한 작가의 관점은 분명하지만 그는 하나의 결론에 멈추거나 시야를 좁히지 않는다. 오히려 다학제적 연구를 통해 서로 다른 지식과 관점을 엮어 자신의 세계를 폭넓게 구축해 왔다. 다른 목소리를 초대해 세상과 공명할 수 있는 작업을 만들기 위해 해양공학자, 해양학자, 고생태학자, 바이러스 연구자 등 여러 분야의 연구자와 협업한다. 이처럼 서로 다른 지식과 목소리를 연결하는 작업은 인간과 비인간 존재가 맺는 관계로 시선을 넓힌다. 개인이 살아가는 시간과 경험의 형태, 깊이는 다르지만 우리가 겪는 사건은 이러한 관계 속에서 발생한다. 지구 어딘가에서 서로 다른 시대와 방식으로 반복된 인류의 역사는 과거의 기억인 동시에 아직 오지 않은 미래의 이야기이다. 《미래의 기억》은 이처럼 과거의 기억 속에서 미래의 징후를 읽고, 상상한 미래를 통해 현재를 다시 바라보는 전시이다.\n\n런던에서 파키스탄 출신 어머니와 인도 출신 아버지 사이에서 태어난 셰자드 다우드는 어린 시절부터 다양한 문화와 종교가 공존하는 환경에서 성장했다. 이러한 성장 배경은 서로 다른 역사와 문화, 정체성이 교차하는 지점에 대한 관심으로 이어져 작업 전반의 중요한 바탕이 됐다. 다우드는 자신이 접한 문화와 경험을 작업에 담으면서도 특정 사건과 작업을 직접 대응시키지 않고, 관람객이 각자의 삶과 연결해 생각할 여지를 열어 둔다. 또한 주류의 역사에서 소외된 미시사와 개별 서사에도 주목한다. 우리는 세상을 향한 작가의 시선을 따라가며 그가 던지는 질문을 함께 고민해 볼 수 있다.\n\n이번 전시는 ‘얽히고 겹쳐진 이야기들’과 ‘함께 되어 가는 세계’라는 두 개의 장으로 구성된다. ‘얽히고 겹쳐진 이야기들’에서는 서로 다른 시대와 장소에서 반복되거나 다른 양상으로 나타난 사건들을 연결하며, 기록된 역사를 새로운 관점으로 바라본다. ‘함께 되어 가는 세계’에서는 기후위기에 직면한 인류가 다양한 생명과 어떻게 공존하며 살아갈 수 있을지 살핀다. 과거의 기억에서 미래의 징후를 읽고, 아직 오지 않은 미래에서 현재를 돌아보는 시선은 두 장을 관통한다.",
+      "medium": "video",
+      "exhibition_type": "curated",
+      "genre_tags": [],
+      "fee_type": "free",
+      "price_min": null,
+      "price_max": null,
+      "start_date": "2026-12-03",
+      "end_date": "2027-02-28",
+      "status": "upcoming",
+      "open_hours": null,
+      "venue": {
+        "id": "abf8db56d88b",
+        "name": "서울시립 서서울미술관",
+        "lang": "ko",
+        "tr": {
+          "en": {
+            "name": "Seoul Metropolitan Seoseoul Museum of Art"
+          },
+          "ja": {
+            "name": "ソウル市立ソソウル美術館"
+          }
+        },
+        "region": "서울",
+        "district": null,
+        "lat": 37.45774583773384,
+        "lng": 126.89553915985154
+      },
+      "artists": [],
+      "source_url": "https://sema.seoul.go.kr/kr/whatson/exhibition/detail?exNo=1611868",
+      "featured": false,
+      "popularity_score": null
+    },
+    {
+      "id": "41b9dc9c15a6",
+      "source": "tokyo_art_beat",
+      "title": "「日本大学芸術学部写真学科 教員作品展 SKY IX」",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "title": "\"니혼대학 예술학부 사진학과 교원 작품전 SKY IX\"",
+          "description": "니혼대학 예술학부 사진학과 전임 교원들의 사진전이자 제9회째를 맞이하는 「SKY Ⅸ」를 개최하게 되었습니다. 사진학과에서의 교육을 주축으로 삼으면서도, 작품 발표를 염두에 두고 사진 제작을 지속하고 있는 제작계 교원 4명의 작품을 소개합니다. 이곳에 출품한 교원은 니혼대학 예술학부 사진학과에서 선배 스승들로부터 엄격하게 기초 기술을 배우고, 이를 바탕으로 자기 표현을 펼치기 위해 사진 표현을 연구하며 실천하고 있습니다. 또한 날마다 수많은 학생과 마주하고 대화하며 폭넓은 사진의 세계를 접하고, 시행착오를 거치며 작품 제작에 임하고 있습니다.\n\n핫토리 가즈히토는 작년에 이어 5번째 참여입니다. 재학 시절부터 일본 국내는 물론 세계를 여행해 왔으며, 이번에는 세계 각지에서 만난 사람들의 주변 환경까지 담아낸 인물 사진을 전시합니다. 영상이나 디지털 작업도 다루지만, 이번에는 파인 프린트에 집중하여 필름으로 촬영하고 직접 암실에서 프린트하여 대형으로 인화한 흑백 및 컬러 작품으로 구성했습니다. 일상을 떠난 이국의 땅에서, 현지에 직접 찾아갔기에 비로소 만날 수 있었던 감동을 바탕으로 제작된, 작가의 원점이라 할 수 있는 작품군입니다.\n\n아키모토 기미코는 3년 만에 4번째 참여입니다. 이 세상을 형성하는 땅·물·불·바람·하늘의 5대 요소를 염두에 두고 세계를 관찰하며, 자연·도시·인간이라는 존재의 연결고리와 눈에 보이는 것 이상의 세계를 계속해서 표현해 오고 있습니다. 높은 프린트 기술을 지니고 있으면서도, 감히 현실과는 다른 자신만의 이미지를 중시한 프린트 표현을 추구하고 있습니다. 이번에는 달을 상징적으로 배치하고, 일본 대열도의 남과 북의 바다를 중심으로 그 땅에 살아 숨 쉬는 기척을 떠올리게 합니다.\n\n고이케 유노는 작년에 이어 2번째 참여입니다. 인간과 지역의 관계를 응시하는 다큐멘터리를 주제로 여러 프로젝트를 동시에 진행하며 오랜 시간에 걸쳐 제작을 이어오고 있습니다. 이번에는 학생 시절부터 15년 이상 촬영을 계속해 왔고 지금까지도 여러 차례 발표해 온 나가사키·이케시마 탄광의 작품입니다. 2001년 폐산 이후 인구가 감소하고 탄광 시설을 둘러싼 관광 사업마저 2027년 3월 말 종료 예정인 이케시마. 그 현재와 과거의 모습을 아울러 섬에 흐른 시간을 부각시킵니다.\n\n사이토 다이치로는 올해부터 사진학과에 부임한 교원입니다. 광고 업계의 최전선에서 활약하면서 주로 '식(食)'을 주제로 식재료와 생산자를 취재한 작품을 발표해 왔습니다. 이번에는 두 곳에 거주하는 생활을 하는 나가사키의 거리를 무대로, 거리를 걷는 소녀를 주인공으로 한 스토리를 100장이 넘는 사진에 의한 영상 작품으로 제작했습니다. 여고생을 하늘에서 지켜보는 할머니의 시선으로 포착하여, 현대 나가사키를 배경으로 원폭을 맞은 역사까지 엮어내어 표현하고 있습니다.\n\n사진은 그 장소에 가지 않으면 촬영할 수 없는 것이며, 또한 한 순간을 포착한다는 특성을 지닙니다. 그러나 사진작가로서 주제를 가지고 제작하는 작품은 여러 장으로 구성하고 오랜 시간에 걸쳐 완성하는 경우가 적지 않습니다. 게다가 촬영으로부터 시간이 흐름으로써 사진이 무르익어 실제 시간의 경과와는 다른 깊이를 띠기도 합니다. 여기에 전시된 작품들은 교육이라는 주축 업무를 맡으면서도 묵묵히 창작 활동을 이어온 4명이 최종 마감까지 공들인 오리지널 프린트 및 영상입니다. 전시 방식까지 포함한 4인의 표현 세계를 감상하시고, 각자의 개성과 표현, 그리고 오랜 시간에 걸쳐 무르익은 작품의 매력을 느끼실 수 있기를 바랍니다."
+        },
+        "en": {
+          "title": "\"Nihon University College of Art Department of Photography Faculty Exhibition SKY IX\"",
+          "description": "We are delighted to announce our 9th photography exhibition, \"SKY Ⅸ\", featuring full-time faculty members from the Department of Photography at the College of Art, Nihon University. Centering on education within the department while keeping public presentation in mind, this exhibition introduces the works of four production-oriented faculty members who continue to create photography. The participating faculty have rigorously learned foundational techniques from their predecessors at the Nihon University College of Art, and upon that foundation, research and practice photographic expression to develop their self-expression. Furthermore, through daily interactions and conversations with numerous students, they engage with the broad world of photography and pursue art-making through trial and error.\n\nHattori Kazuhito makes his fifth appearance, following last year. Having traveled extensively both within Japan and around the world since his student days, he exhibits portraits this time that capture even the environment of the people he encountered across the globe. Although he also works with video and digital media, he focused heavily on fine prints for this exhibition, comprising black-and-white and color works shot on film, darkroom-printed by himself, and enlarged to large formats. Rooted in the emotional impact of traveling to foreign lands away from everyday life and experiencing places firsthand, these works represent the very starting point of the artist's career.\n\nAkimoto Kimiko returns for her fourth appearance after a three-year hiatus. Observing the world with the five foundational elements that form it—earth, water, fire, wind, and sky—in mind, she continuously expresses the connections among existence in nature, cities, and humans, as well as a world beyond what is visible. Despite possessing advanced printing skills, she intentionally pursues print expression that emphasizes her own imagery, distinct from reality. This exhibition places the moon symbolically, centering on the seas of the northern and southern Japanese archipelago, to evoke the lingering presence breathing in those lands.\n\nKoike Yuno participates for the second consecutive year. Working over extended periods, he simultaneously pursues multiple projects centered on documentaries that observe the relationship between humans and local regions. This time, he presents works from the Ikeshima Coal Mine in Nagasaki, which he has photographed for over 15 years since his student days and exhibited multiple times. With its population declining since the mine's closure in 2001, tourism centered around the mining facilities in Ikeshima is also scheduled to end in late March 2027. Combining its present and past appearances, the work brings to light the passage of time on the island.\n\nSaito Koichiro is a faculty member who joined the Department of Photography this academic year. While active on the front lines of the advertising industry, he has primarily presented works focusing on food, covering ingredients and producers. Set in the city of Nagasaki where he maintains a dual-residence lifestyle, he has created a video work consisting of over 100 photographs telling a story starring a young girl walking through the streets. Captured through the gaze of a grandmother watching over a high school girl from the heavens, the piece expresses contemporary Nagasaki while weaving in its history of the atomic bombing.\n\nPhotography is something that cannot be captured without going to the scene, and it possesses the characteristic of capturing a single fleeting moment. However, works created by photographers with a specific theme are often composed of multiple images and brought to fruition over a long period. Moreover, as time passes since the shutter is clicked, photographs mature and acquire a depth different from the actual passage of time. The works exhibited here are original prints and videos—meticulously crafted down to the final finish—by four individuals who steadily continue their creative pursuits while shouldering their primary duties in education. We hope you will closely examine the expressive worlds of these four artists, including their presentation methods, and feel the charm of their respective personalities, expressions, and works matured over time."
+        }
+      },
+      "poster_image_url": "https://cdn.prod.tabdev.net/asset_files/uploaded/2026-12/42fe3edb/f0f8308e-22e0-4e4a-935e-67d167ca58c4.png",
+      "description": "第9回となる日本大学芸術学部写真学科専任教員による写真展「SKY Ⅸ」を開催する運びとなりました。写真学科での教育を主軸としながら、作品発表を念頭におき写真制作を継続している制作系教員4名の作品を紹介いたします。ここに出展した教員は、日本大学芸術学部写真学科で先達の師より厳しく基礎技術を学び、それを踏まえた上で自己表現を展開すべく写真表現を研究し、実践しております。また日々、多くの学生と向き合い、語り合う中で幅広い写真の世界に接し、試行錯誤をとおして作品制作に取り組んでいます。\n\n服部一人は、昨年に引き続き5回目の登場です。在学時より日本国内はもちろん世界を旅しており、今回は世界各地で出会った人々の環境まで写し込んだポートレートを展示します。動画やデジタル作品も手がけますが、今回はファインプリントにこだわり、フィルムで撮影し、自ら暗室でプリントして大判に引き伸ばした白黒とカラーの作品で構成しました。日常から離れた異国の地で、現地へ赴いてこそ出会えた感動をもとに制作された、作者の原点ともいえる作品群です。\n\n秋元貴美子は、3年ぶり4回目の登場です。この世界を形成する地・水・火・風・空の五大要素を念頭に世界を観察し、自然・都市・人間という存在のつながりや、目に見えるもの以上の世界を表現し続けています。高いプリント技術を有しながら、あえて現実とは異なる自己のイメージを重視したプリント表現を追求しています。今回は月を象徴的に配し、日本列島の南と北の海を中心に、その地に息づく気配を浮かび上がらせます。\n\n小池雄之は、昨年に続き2回目の登場です。人間と地域との関わりを見つめたドキュメンタリーをテーマに複数のプロジェクトを同時進行させ、長い時間をかけて制作を行っています。今回は学生時代から15年以上にわたり撮影を続け、これまでも発表を重ねてきた長崎・池島炭鉱の作品です。2001年の閉山から人口が減少し、炭鉱施設を巡る観光事業も2027年3月末に終了予定の池島。その現在と過去の姿をあわせ、島に流れた時間を浮かび上がらせます。\n\n齋藤巧一郎は、今年度より写真学科に着任した教員です。広告業界の第一線で活躍しながら、主に食をテーマに食材や生産者を取材した作品を発表してきました。今回は2拠点生活を送る長崎の街を舞台に、街を歩く少女を主人公としたストーリーを100枚以上の写真による映像作品として制作しました。女子高生を天から見守る祖母の視線でとらえ、現代の長崎を舞台に原爆を受けた歴史をも織り込んで表現しています。\n\n写真はその場に行かねば撮影できないものであり、また一瞬を捉えるという特性を有します。しかし写真家としてテーマをもって制作する作品は、複数枚で構成し、長い時間をかけて形にすることが少なくありません。さらに撮影から時が流れることで写真が熟成し、実際の時間の経過とは異なる深みを帯びることもあります。ここに展示した作品は、教育という主軸の仕事を担いながら地道に創作活動を継続している4人が、最終仕上げにまでこだわったオリジナルプリントおよび映像です。展示方法までを含めた4人の表現世界をご高覧いただき、それぞれの個性や表現、そして時をかけて熟成された作品の魅力を感じていただければ幸いでございます。",
+      "medium": "mixed",
+      "exhibition_type": "group",
+      "genre_tags": [],
+      "fee_type": "free",
+      "price_min": null,
+      "price_max": null,
+      "start_date": "2026-12-04",
+      "end_date": "2026-12-10",
+      "status": "upcoming",
+      "open_hours": null,
+      "venue": {
+        "id": "fa66fa67ffb6",
+        "name": "ソニーイメージングギャラリー 銀座",
+        "lang": "ja",
+        "tr": {
+          "ko": {
+            "name": "소니 이미징 갤러리 긴자"
+          },
+          "en": {
+            "name": "Sony Imaging Gallery Ginza"
+          }
+        },
+        "region": "銀座、丸の内",
+        "district": null,
+        "lat": 35.67081410702651,
+        "lng": 139.76495499698825
+      },
+      "artists": [
+        {
+          "id": "f3e23a219698",
+          "name": "齋藤巧一郎",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "사이토 고이치로"
+            },
+            "en": {
+              "name": "Koichiro Saito"
+            }
+          }
+        },
+        {
+          "id": "7df6e3e9a17e",
+          "name": "服部一人",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "하토리 가즈토"
+            },
+            "en": {
+              "name": "Kazuto Hattori"
+            }
+          }
+        },
+        {
+          "id": "b1340d9f8375",
+          "name": "秋元貴美子",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "아키모토 키미코"
+            },
+            "en": {
+              "name": "Kimiko Akimoto"
+            }
+          }
+        },
+        {
+          "id": "b6857ee24c56",
+          "name": "小池雄之",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "코이케 유시"
+            },
+            "en": {
+              "name": "Yushi Koike"
+            }
+          }
+        }
+      ],
+      "source_url": "https://www.tokyoartbeat.com/events/-/Faculty-Department-of-Photography-College-of-Art-Nihon-University-Photo-Exhibition-Sky-IX/61-AB7373/2026-12-04",
+      "featured": false,
+      "popularity_score": null
+    },
+    {
+      "id": "d8300131eee4",
+      "source": "tokyo_art_beat",
+      "title": "「Trax Selection 2026」",
+      "lang": "en",
+      "tr": {
+        "ko": {
+          "title": "「Trax Selection 2026」"
+        },
+        "ja": {
+          "title": "「Trax Selection 2026」"
+        }
+      },
+      "poster_image_url": "https://cdn.prod.tabdev.net/asset_files/uploaded/2026-12/d3f485f6/6aa078ee-4171-4ad0-b561-f6f2ea8f3bd4.png",
+      "description": null,
+      "medium": "mixed",
+      "exhibition_type": "group",
+      "genre_tags": [],
+      "fee_type": "free",
+      "price_min": null,
+      "price_max": null,
+      "start_date": "2026-12-05",
+      "end_date": "2027-01-31",
+      "status": "upcoming",
+      "open_hours": null,
+      "venue": {
+        "id": "25c597775aef",
+        "name": "Gallery TRAX",
+        "lang": "en",
+        "tr": {
+          "ko": {
+            "name": "갤러리 트랙스"
+          },
+          "ja": {
+            "name": "Gallery TRAX"
+          }
+        },
+        "region": "山梨県",
+        "district": null,
+        "lat": 35.83681929221345,
+        "lng": 138.3958472271991
+      },
+      "artists": [
+        {
+          "id": "bd12758cec14",
+          "name": "フェイイ・ウェン",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "페이이 웬"
+            },
+            "en": {
+              "name": "Feii Wen"
+            }
+          }
+        },
+        {
+          "id": "fae95fdd0e3b",
+          "name": "高須咲恵",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "타카스 사키에"
+            },
+            "en": {
+              "name": "Sakie Takasu"
+            }
+          }
+        },
+        {
+          "id": "b82b74fab580",
+          "name": "壺田太郎",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "츠보타 타로"
+            },
+            "en": {
+              "name": "Taro Tsubota"
+            }
+          }
+        }
+      ],
+      "source_url": "https://www.tokyoartbeat.com/events/-/Trax-Selection-2026/AA9-FEF21/2026-12-05",
+      "featured": false,
+      "popularity_score": null
+    },
+    {
+      "id": "bfcf36c0f471",
+      "source": "tokyo_art_beat",
+      "title": "田島美加 「Doppelgänger（ドッペルゲンガー）」",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "title": "타지마 미카 「Doppelgänger(도플갱어)」",
+          "description": "12월 5일부터 TARO NASU는 타지마 미카의 신작 개인전 「Doppelgänger(도플갱어)」를 개최합니다. 이번 전시는 터치 센서와 촉각 기술을 사용한 신작 조각 《Mirror》와 일본에서 처음 공개되는 신작 시리즈 《24 Hour Cosmos》를 선보입니다. 본전은 이러한 신작들을 통해 현대 사회에서의 자아의 모습과 우리를 둘러싼 환경 속에서 인간이 지닌 주체성에 대해 타지마가 지금까지 지속해서 다뤄온 탐구의 현주소를 보여주는 것입니다. 이번 전시에서 타지마는 '통제와 자유'라는 관계에 대한 고찰 외에도 인간 감정의 깊은 심저를 탐구하고 테크놀로지와 얽힌 복잡한 양상도 드러내고자 시도합니다.\n\n신작 《Mirror》는 감상자의 접촉으로 발생하는 신호를 바이오피드백을 이용해 감상자의 내면을 비추는 진동으로 변환하여 응답합니다. 작품은 감상자의 숨겨진 내면을 드러냄으로써 인공지능을 포함한 테크놀로지의 보이지 않는 작동 방식을 연상시킵니다. 한편 감상자는 단순히 작품을 보는 것을 넘어 작품의 일부가 되는 동시에 외부에 표출된 자신의 내면세계를 어떻게 해석할 것인가라는 주체성의 질문에도 직면하게 됩니다. 그러나 돌이 지닌 알고리즘은 촉각을 신호로 변환할 수는 있지만 그에 대한 가치 부여나 진정한 감정을 만들어낼 수는 없습니다. 감상자 또한 그 해석이 자신의 주관적 시점에서 완전히 자유로울 수는 없습니다. 이 양자의 불완전함은 통제와 자유의 관계를 부각시킵니다.\n\n신작 시리즈 《24 Hour Cosmos》는 타지마가 2021년 다자이후 텐만구에서 발표한 조각 작품 《Sense Object》의 개념을 발전시킨 것입니다. 타지마는 《24 Hour Cosmos》를 제작하면서 기술자 및 엔지니어들과 협업하여 광자공학, 광전자공학, 기계학습, 그리고 독자적으로 구축된 데이터 분석 시스템을 사용했습니다. 이 신작 시리즈에서 각 작품은 특정 하루의 뉴스 데이터를 집약하고 부호화하여 프리즘처럼 반짝이는 빛으로 시각화한 평면으로 발현됩니다. 신기루처럼 흔들리며 나타나는 그것들은 어느 날의 세계의 초상이라고도 할 수 있는 존재이며, 부호화된 개별 데이터는 각 작품을 구성하는 수만 개의 데이터 포인트 중 아주 작은 하나의 픽셀로 표현될 뿐입니다.\n\n타지마는 '통제와 자유'라는 관계가 사회에 편입된 개인이 자신에 대해 얼마나 주도권을 가지는가 하는 문제와 깊이 연관되어 있는 것으로 파악하고 있습니다. 본전은 감상자가 스스로가 인간 존재와 그 양상을 투영하는 촉매로서 작용하여, 모든 인간이 '데이터'라는 존재로 환원될 수 있는 현대 사회에서 우리가 자신을 어떻게 바라보고 이해하며 해석할 것인가에 대한 가능성을 보여주는 것입니다. 전시장에서는 위와 같은 신작과 함께 타지마의 대표적인 시리즈인 《Art d’Ameublement》, 《Negative Entropy》, 《Pranayama》 등 회화 및 조각 작품, 그리고 처음 선보이는 사진 작품도 전시할 예정입니다."
+        },
+        "en": {
+          "title": "Mika Tajima \"Doppelgänger\"",
+          "description": "Starting December 5, TARO NASU is pleased to present a new solo exhibition by Mika Tajima, \"Doppelgänger\". The exhibition features the new sculpture 《Mirror》, which utilizes touch sensors and haptic technology, and the new series 《24 Hour Cosmos》, being shown in Japan for the first time. Through these new works, this exhibition presents the current state of Tajima's ongoing exploration into the nature of the self in contemporary times and human agency within the environments that surround us. In this exhibition, Tajima attempts not only to examine the relationship between \"control and freedom,\" but also to explore the depths of human emotion and reveal the complex entanglements with technology.\n\nThe new work 《Mirror》 responds by using biofeedback to convert signals generated by the viewer's touch into vibrations that reflect the viewer's interiority. By revealing the viewer's hidden interior, the work evokes the invisible operations of technology, including artificial intelligence. At the same time, viewers do not merely look at the work; they become part of it while also being confronted with the question of agency—how to interpret their own inner world made manifest externally. However, while the stone's algorithm can convert the sense of touch into signals, it cannot assign value to them or generate genuine emotion. Nor can the viewer's interpretation be entirely free from their own subjective viewpoint. The imperfection between these two elements highlights the relationship between control and freedom.\n\nThe new series 《24 Hour Cosmos》 builds upon the concept of the sculpture 《Sense Object》, which Tajima presented at Dazaifu Tenmangu in 2021. In creating 《24 Hour Cosmos》, Tajima collaborated with technicians and engineers, employing photonics, optoelectronics, machine learning, and a custom-built data analysis system. In this new series, each work is manifested as a flat surface that aggregates and encodes news data from a specific day, visualized as prismatic, shimmering light. Appearing to waver like a mirage, they exist almost as a portrait of the world on a given day, with each piece of encoded data represented as merely a tiny single pixel among the tens of thousands of data points comprising each work.\n\nTajima views the relationship of \"control and freedom\" as deeply connected to the question of how much agency an individual integrated into society retains over themselves. This exhibition serves as a catalyst for viewers to project human existence and its modes of being, demonstrating possibilities for how we perceive, understand, and interpret ourselves in a contemporary era where all humans risk being reduced to mere \"data.\" Alongside these new works, the exhibition will also feature paintings and sculptures from Tajima's representative series such as 《Art d’Ameublement》, 《Negative Entropy》, and 《Pranayama》, as well as photographic works being shown for the first time."
+        }
+      },
+      "poster_image_url": "https://cdn.prod.tabdev.net/asset_files/uploaded/2026-12/31acbe0e/5a0b11f2-2fa1-4c54-828e-ab33eb8c459a.jpg",
+      "description": "12月5日より、TARO NASUは、田島美加の新作個展「Doppelgänger（ドッペルゲンガー）」を開催いたします。今回の展示では、タッチセンサーと触覚技術を用いた新作彫刻《Mirror》と、日本初公開となる新シリーズ《24 Hour Cosmos》を発表します。本展は、これらの新作を通して、現代における自己のあり方や、私たちを取り巻く環境の中で人間が持つ主体性について、これまでも田島が継続して取り組んできた探究の現在地を示すものです。本展において田島は、「コントロールと自由」という関係の考察にくわえ、人間の感情の深層を探りテクノロジーとの複雑な絡み合いをも露わにすることを試みています。\n\n新作《Mirror》は鑑賞者の接触によって生じる信号を、バイオフィードバックを用いて鑑賞者の内面を映し出す振動へと変換し応答します。作品は鑑賞者の隠された内部を明らかにすることで、人工知能を含むテクノロジーの不可視の動作を想起させます。一方、鑑賞者は単に作品を見るのではなく、作品の一部になると同時に、外部に表出させられた自身の内面世界をどのように解釈するのか、という主体性の問いにも迫られます。しかしながら、石の持つアルゴリズムは触覚を信号にこそ変換するものの、その価値づけや真正の感情を生み出すことはできません。鑑賞者もまた、その解釈は自身の主観的視点から完全に自由になることはできません。この両者の不完全性はコントロールと自由の関係を浮かび上がらせます。\n\n新シリーズ《24 Hour Cosmos》は、田島が2021年に太宰府天満宮で発表した彫刻作品《Sense Object》のコンセプトを発展させたものです。田島は《24 Hour Cosmos》の制作にあたり、技術者やエンジニアと協働し、光子工学、光電子工学、機械学習、そして独自に構築されたデータ分析システムを用いました。この新シリーズにおいて各作品は、特定の1日のニュースデータを集約、符号化し、プリズムのようにきらめく光として可視化した平面として顕現します。蜃気楼のように揺らぎながら現出するそれらは、ある日の世界の肖像とでもいうべき存在であり、符号化された個々のデータは、各作品を構成する数万ものデータポイントのうちの、ほんの小さなひとつのピクセルとして表現されるにすぎません。\n\n田島は、「コントロールと自由」という関係は社会に組み込まれた個人が、自身に対してどれほど主導権を持つかという問題に深く関わっているものとして捉えています。本展は、鑑賞者が自らが人間存在やその在り方を投影する触媒として働き、全ての人間が「データ」という存在に回収されかねない現代において、私たちが自分自身をどの様に捉え、理解し解釈するのかについての可能性を示すものなのです。展覧会では上記の新作とあわせて、田島の代表的なシリーズである《Art d’Ameublement》《Negative Entropy》《Pranayama》など、絵画や彫刻作品、また初出となる写真作品も展示する予定です。",
+      "medium": "photo",
+      "exhibition_type": "solo",
+      "genre_tags": [],
+      "fee_type": "free",
+      "price_min": null,
+      "price_max": null,
+      "start_date": "2026-12-05",
+      "end_date": "2027-01-23",
+      "status": "upcoming",
+      "open_hours": null,
+      "venue": {
+        "id": "6e3525336260",
+        "name": "TARO NASU",
+        "lang": "en",
+        "tr": {
+          "ko": {
+            "name": "타로 나스"
+          },
+          "ja": {
+            "name": "TARO NASU"
+          }
+        },
+        "region": "六本木、乃木坂",
+        "district": null,
+        "lat": 35.661997320897406,
+        "lng": 139.73146235555808
+      },
+      "artists": [
+        {
+          "id": "d46212099dd1",
+          "name": "田島美加",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "타지마 미카"
+            },
+            "en": {
+              "name": "Mika Tajima"
+            }
+          }
+        }
+      ],
+      "source_url": "https://www.tokyoartbeat.com/events/-/Mika-Tajima-Doppelganger/83-FBBC7-D/2026-12-05",
+      "featured": false,
+      "popularity_score": null
+    },
+    {
+      "id": "fec26e2dbcf8",
+      "source": "tokyo_art_beat",
+      "title": "「アザー・プレイス・アート・フェア 京都 2026」",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "title": "「다른 장소 아트 페어 교토 2026」",
+          "description": "로스앤젤레스의 Other Places와 교토의 soda는 공동으로 전혀 새로운 아트 페어 「오파프 교토 2026(다른 장소 아트 페어 교토 2026)」을 12월에 교토의 TAKI/타키에서 개최합니다. 미국과 일본에서 11개의 기존 틀에 얽매이지 않는 프로젝트 스페이스가 TAKI/타키에 집결합니다. 작품은 구매 가능하며, TAKI/타키에서 식음료가 제공됩니다. 오파프 교토는 Other Places, soda, TAKI/타키가 중심이 되어 2년에 걸쳐 이어온 태평양을 건넌 대화와 네트워크 구축의 집대성입니다. 누구나 참여할 수 있는 열린 아트 페어 「오파프 교토」에서 만나요."
+        },
+        "en": {
+          "title": "\"Other Places Art Fair Kyoto 2026\"",
+          "description": "Los Angeles-based Other Places and Kyoto-based soda will jointly hold a brand-new art fair, \"OPAF Kyoto 2026 (Other Places Art Fair Kyoto 2026),\" this December at TAKI in Kyoto. Eleven unconventional project spaces from Japan and the US will gather at TAKI. Works will be available for purchase, and food and drinks will be provided by TAKI. OPAF Kyoto is the culmination of two years of trans-Pacific dialogue and networking centered around Other Places, soda, and TAKI. We look forward to seeing you at OPAF Kyoto, an open art fair accessible to everyone."
+        }
+      },
+      "poster_image_url": "https://cdn.prod.tabdev.net/asset_files/uploaded/2026-12/0835ad51/82aa2622-09f3-4768-b020-ba197317f57a.jpg",
+      "description": "ロサンゼルスのOther Placesと京都のsodaは共同で全く新しいアートフェア「オパフ京都 2026（アザー・プレイス・アート・フェア 京都 2026）」を12月に京都のTAKI/焚で開催します。日米から11の既存の枠組みにとらわれないプロジェクトスペースがTAKI/焚に集結。作品は購入可能。TAKI/焚からは飲食が提供されます。オパフ京都は、Other PlacesとsodaとTAKI/焚が中心となり、2年間にわたって続けられた太平洋を越えた対話、ネットワークづくりの集大成です。誰もが参加できる開かれたアートフェア「オパフ京都」でお会いしましょう。",
+      "medium": "mixed",
+      "exhibition_type": "curated",
+      "genre_tags": [],
+      "fee_type": "free",
+      "price_min": null,
+      "price_max": null,
+      "start_date": "2026-12-04",
+      "end_date": "2026-12-06",
+      "status": "upcoming",
+      "open_hours": null,
+      "venue": {
+        "id": "41248cbfb51c",
+        "name": "TAKI/焚",
+        "lang": "ja",
+        "tr": {
+          "ko": {
+            "name": "타키/분"
+          },
+          "en": {
+            "name": "TAKI/Fumi"
+          }
+        },
+        "region": "京都府",
+        "district": null,
+        "lat": 35.0070153,
+        "lng": 135.7450538
+      },
+      "artists": [],
+      "source_url": "https://www.tokyoartbeat.com/events/-/OPAF-Kyoto-2026/Taki/2026-12-04",
+      "featured": false,
+      "popularity_score": null
+    },
+    {
+      "id": "884005ca459b",
+      "source": "tokyo_art_beat",
+      "title": "「春と云々」",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "title": "\"봄과 이러저러\"",
+          "description": "제목은 오래된 한문을 패러디하여 새로운 계절의 도래를 경쾌하고 유머러스하게 읊은 마쓰오 바쇼의 구절에서 비롯되었습니다. 이번 전시는 이 구절처럼 이미 존재하는 것들이나 기술을 사용하여 다른 방식이나 새로운 사고방식을 찾아내는 작가들을 소개합니다. 전시장에서는 삶과 사회를 세심하게 바라보는 패기 있는 작가들이 신작을 펼쳐 보이며, 공간을 대담하게 활용한 설치 미술 작품을 선보입니다. 참여 작가는 Barrack(후루하타 다이키+곤도 가나코), 오구리 사미코, 미쓰오카 고이치, 야마가타 잇세이, 하나오카 노부히로, 사이고노 슈단 등 6개 팀이 예정되어 있습니다."
+        },
+        "en": {
+          "title": "\"Spring and So On\"",
+          "description": "The title comes from a haiku by Matsuo Basho, which playfully and humorously evokes the arrival of the new season by parodying classical Chinese writing. Like this verse, the exhibition introduces artists who use existing materials and technologies to discover alternative methods and fresh perspectives. At the venue, up-and-coming artists who keenly observe daily life and society will present new works, featuring installations that make bold use of the space. The participating artists are expected to be six groups: Barrack (Daiki Furuhata + Kanako Kondo), Samiko Oguri, Koichi Mitsuoka, Issei Yamagata, Nobuhiro Hanaoka, and Saigo no Shudan."
+        }
+      },
+      "poster_image_url": null,
+      "description": "タイトルは、古い漢文をもじって新しい季節の訪れを軽やかに、ユーモラスに詠んだ松尾芭蕉の句からきています。この展覧会ではこの句のように、すでにあるものや技術を使い、別のやり方や新しい考え方を見つける作家たちを紹介します。会場では、生活や社会を細やかに見つめる気鋭の作家が新作を展開し、空間を大胆に使ったインスタレーション作品をご覧いただきます。出展作家は、Barrack(古畑大気+近藤佳那子)、小栗沙弥子、光岡幸一、山形一生、花岡伸宏、最後の手段の6組を予定しています。",
+      "medium": "mixed",
+      "exhibition_type": "group",
+      "genre_tags": [],
+      "fee_type": "free",
+      "price_min": null,
+      "price_max": null,
+      "start_date": "2027-02-27",
+      "end_date": "2027-05-30",
+      "status": "upcoming",
+      "open_hours": null,
+      "venue": {
+        "id": "ac123be1379d",
+        "name": "豊田市美術館",
+        "lang": "ja",
+        "tr": {
+          "ko": {
+            "name": "도요타시 미술관"
+          },
+          "en": {
+            "name": "Toyota Municipal Museum of Art"
+          }
+        },
+        "region": "愛知県",
+        "district": null,
+        "lat": 35.08029747994738,
+        "lng": 137.1517913802775
+      },
+      "artists": [
+        {
+          "id": "9412864b022a",
+          "name": "Barrack（古畑大気+近藤佳那子）",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "Barrack（후루하타 다이키+콘도 가나코）"
+            },
+            "en": {
+              "name": "Barrack (Daiki Furuhata + Kanako Kondo)"
+            }
+          }
+        },
+        {
+          "id": "50834372ce01",
+          "name": "小栗沙弥子",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "오구리 사마코"
+            },
+            "en": {
+              "name": "Samiko Oguri"
+            }
+          }
+        },
+        {
+          "id": "04644a4f51f2",
+          "name": "光岡幸一",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "미쓰오카 고이치"
+            },
+            "en": {
+              "name": "Koichi Mitsuoka"
+            }
+          }
+        },
+        {
+          "id": "c7d3e2f41c2f",
+          "name": "山形一生",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "야마가타 잇세이"
+            },
+            "en": {
+              "name": "Issei Yamagata"
+            }
+          }
+        },
+        {
+          "id": "79c3430f90f2",
+          "name": "花岡伸宏",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "하나오카 노부히로"
+            },
+            "en": {
+              "name": "Nobuhiro Hanaoka"
+            }
+          }
+        },
+        {
+          "id": "8f0f152eef97",
+          "name": "最後の手段",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "최후의 수단"
+            },
+            "en": {
+              "name": "The Last Resort"
+            }
+          }
+        }
+      ],
+      "source_url": "https://www.tokyoartbeat.com/events/-/Haru-to-Un-nun-Spring-Into-Vagueness/4152-D332/2027-02-27",
       "featured": false,
       "popularity_score": null
     }
@@ -141598,6 +142151,90 @@
       "country": "JP",
       "lat": 35.00950313949086,
       "lng": 135.73693066997527,
+      "website": null
+    },
+    {
+      "id": "c4e7c49876da",
+      "name": "갤러리 인사아트",
+      "lang": "ko",
+      "tr": {
+        "en": {
+          "name": "Gallery Insa Art"
+        },
+        "ja": {
+          "name": "ギャラリー・インサアート"
+        }
+      },
+      "venue_type": "gallery",
+      "region": "서울",
+      "district": null,
+      "address": "서울특별시 종로구 인사동길 56",
+      "country": "KR",
+      "lat": 37.5749957158603,
+      "lng": 126.983938993876,
+      "website": null
+    },
+    {
+      "id": "25c597775aef",
+      "name": "Gallery TRAX",
+      "lang": "en",
+      "tr": {
+        "ko": {
+          "name": "갤러리 트랙스"
+        },
+        "ja": {
+          "name": "Gallery TRAX"
+        }
+      },
+      "venue_type": "gallery",
+      "region": "山梨県",
+      "district": null,
+      "address": null,
+      "country": "JP",
+      "lat": 35.83681929221345,
+      "lng": 138.3958472271991,
+      "website": null
+    },
+    {
+      "id": "41248cbfb51c",
+      "name": "TAKI/焚",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "타키/분"
+        },
+        "en": {
+          "name": "TAKI/Fumi"
+        }
+      },
+      "venue_type": "other",
+      "region": "京都府",
+      "district": null,
+      "address": null,
+      "country": "JP",
+      "lat": 35.0070153,
+      "lng": 135.7450538,
+      "website": null
+    },
+    {
+      "id": "ac123be1379d",
+      "name": "豊田市美術館",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "도요타시 미술관"
+        },
+        "en": {
+          "name": "Toyota Municipal Museum of Art"
+        }
+      },
+      "venue_type": "other",
+      "region": "愛知県",
+      "district": null,
+      "address": null,
+      "country": "JP",
+      "lat": 35.08029747994738,
+      "lng": 137.1517913802775,
       "website": null
     }
   ],
@@ -179793,6 +180430,188 @@
         },
         "en": {
           "name": "Toshimitsu Yoshino"
+        }
+      }
+    },
+    {
+      "id": "ae93c110b3ed",
+      "name": "前川光平",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "마에카와 고헤이"
+        },
+        "en": {
+          "name": "Kohei Maekawa"
+        }
+      }
+    },
+    {
+      "id": "f3e23a219698",
+      "name": "齋藤巧一郎",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "사이토 고이치로"
+        },
+        "en": {
+          "name": "Koichiro Saito"
+        }
+      }
+    },
+    {
+      "id": "7df6e3e9a17e",
+      "name": "服部一人",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "하토리 가즈토"
+        },
+        "en": {
+          "name": "Kazuto Hattori"
+        }
+      }
+    },
+    {
+      "id": "b1340d9f8375",
+      "name": "秋元貴美子",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "아키모토 키미코"
+        },
+        "en": {
+          "name": "Kimiko Akimoto"
+        }
+      }
+    },
+    {
+      "id": "b6857ee24c56",
+      "name": "小池雄之",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "코이케 유시"
+        },
+        "en": {
+          "name": "Yushi Koike"
+        }
+      }
+    },
+    {
+      "id": "fae95fdd0e3b",
+      "name": "高須咲恵",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "타카스 사키에"
+        },
+        "en": {
+          "name": "Sakie Takasu"
+        }
+      }
+    },
+    {
+      "id": "b82b74fab580",
+      "name": "壺田太郎",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "츠보타 타로"
+        },
+        "en": {
+          "name": "Taro Tsubota"
+        }
+      }
+    },
+    {
+      "id": "d46212099dd1",
+      "name": "田島美加",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "타지마 미카"
+        },
+        "en": {
+          "name": "Mika Tajima"
+        }
+      }
+    },
+    {
+      "id": "9412864b022a",
+      "name": "Barrack（古畑大気+近藤佳那子）",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "Barrack（후루하타 다이키+콘도 가나코）"
+        },
+        "en": {
+          "name": "Barrack (Daiki Furuhata + Kanako Kondo)"
+        }
+      }
+    },
+    {
+      "id": "50834372ce01",
+      "name": "小栗沙弥子",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "오구리 사마코"
+        },
+        "en": {
+          "name": "Samiko Oguri"
+        }
+      }
+    },
+    {
+      "id": "04644a4f51f2",
+      "name": "光岡幸一",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "미쓰오카 고이치"
+        },
+        "en": {
+          "name": "Koichi Mitsuoka"
+        }
+      }
+    },
+    {
+      "id": "c7d3e2f41c2f",
+      "name": "山形一生",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "야마가타 잇세이"
+        },
+        "en": {
+          "name": "Issei Yamagata"
+        }
+      }
+    },
+    {
+      "id": "79c3430f90f2",
+      "name": "花岡伸宏",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "하나오카 노부히로"
+        },
+        "en": {
+          "name": "Nobuhiro Hanaoka"
+        }
+      }
+    },
+    {
+      "id": "8f0f152eef97",
+      "name": "最後の手段",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "최후의 수단"
+        },
+        "en": {
+          "name": "The Last Resort"
         }
       }
     }
