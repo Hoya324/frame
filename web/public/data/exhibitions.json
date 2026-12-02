@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T08:31:11.888869+00:00",
+  "generated_at": "2026-12-02T03:14:21.009373+00:00",
   "exhibitions": [
     {
       "id": "aa1868e0dbbf",
@@ -127314,8 +127314,15 @@
         {
           "id": "8b557fd09fc4",
           "name": "大槻英世",
-          "lang": null,
-          "tr": {}
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "오츠키 히데오"
+            },
+            "en": {
+              "name": "Hideyo Otsuki"
+            }
+          }
         },
         {
           "id": "75527f69dff1",
@@ -127333,26 +127340,54 @@
         {
           "id": "b8bac385d29e",
           "name": "okamura yoruko",
-          "lang": null,
-          "tr": {}
+          "lang": "en",
+          "tr": {
+            "ko": {
+              "name": "오카무라 요루코"
+            },
+            "ja": {
+              "name": "岡村よるこ"
+            }
+          }
         },
         {
           "id": "89d09e7e5b40",
           "name": "おかもとかおり",
-          "lang": null,
-          "tr": {}
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "오카모토 가오리"
+            },
+            "en": {
+              "name": "Kaori Okamoto"
+            }
+          }
         },
         {
           "id": "0a635630a319",
           "name": "小畑亮平",
-          "lang": null,
-          "tr": {}
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "오바타 료헤이"
+            },
+            "en": {
+              "name": "Ryohei Obata"
+            }
+          }
         },
         {
           "id": "ea1b9daae35c",
           "name": "カニエナハ",
-          "lang": null,
-          "tr": {}
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "카니에 나하"
+            },
+            "en": {
+              "name": "Kanie Naha"
+            }
+          }
         },
         {
           "id": "43b6c6622b69",
@@ -127370,14 +127405,28 @@
         {
           "id": "0098e3ad4834",
           "name": "椛田有理",
-          "lang": null,
-          "tr": {}
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "가바다 유리"
+            },
+            "en": {
+              "name": "Yuri Kabata"
+            }
+          }
         },
         {
           "id": "90be54e6a937",
           "name": "キム・ソクファン",
-          "lang": null,
-          "tr": {}
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "김석환"
+            },
+            "en": {
+              "name": "Kim Seok-hwan"
+            }
+          }
         },
         {
           "id": "9f9393ea745f",
@@ -127395,14 +127444,28 @@
         {
           "id": "acc45b47b225",
           "name": "コイズミアヤ",
-          "lang": null,
-          "tr": {}
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "고이즈미 아야"
+            },
+            "en": {
+              "name": "Aya Koizumi"
+            }
+          }
         },
         {
           "id": "c03db467edc2",
           "name": "シーユン・イェオ",
-          "lang": null,
-          "tr": {}
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "시윤 여"
+            },
+            "en": {
+              "name": "Seoyoon Yeo"
+            }
+          }
         },
         {
           "id": "8d336a8593e8",
@@ -127420,14 +127483,28 @@
         {
           "id": "03500e3d906d",
           "name": "田中宏美",
-          "lang": null,
-          "tr": {}
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "다나카 히로미"
+            },
+            "en": {
+              "name": "Hiromi Tanaka"
+            }
+          }
         },
         {
           "id": "771bf5899b9d",
           "name": "チェン・レンペイ",
-          "lang": null,
-          "tr": {}
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "천 런페이"
+            },
+            "en": {
+              "name": "Chen Renpei"
+            }
+          }
         },
         {
           "id": "bfdf5de97dc5",
@@ -127445,8 +127522,15 @@
         {
           "id": "5c595c36d1f5",
           "name": "新山千尋",
-          "lang": null,
-          "tr": {}
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "니이야마 치히로"
+            },
+            "en": {
+              "name": "Chihiro Niiyama"
+            }
+          }
         },
         {
           "id": "f7eb3e56ee4e",
@@ -127464,14 +127548,28 @@
         {
           "id": "562441b788e2",
           "name": "ヒグラシユウイチ",
-          "lang": null,
-          "tr": {}
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "히구라시 유이치"
+            },
+            "en": {
+              "name": "Yuichi Higurashi"
+            }
+          }
         },
         {
           "id": "36eadc5b98ea",
           "name": "堀池倫太朗",
-          "lang": null,
-          "tr": {}
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "호리이케 린타로"
+            },
+            "en": {
+              "name": "Rintaro Horiike"
+            }
+          }
         },
         {
           "id": "8e1dac6f7f45",
@@ -127515,26 +127613,54 @@
         {
           "id": "bc0a7ba2bf26",
           "name": "山本一弥",
-          "lang": null,
-          "tr": {}
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "야마모토 가즈야"
+            },
+            "en": {
+              "name": "Kazuya Yamamoto"
+            }
+          }
         },
         {
           "id": "f7e778d750d9",
           "name": "ユーリック・ラウ",
-          "lang": null,
-          "tr": {}
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "율릭 라우"
+            },
+            "en": {
+              "name": "Uric Lau"
+            }
+          }
         },
         {
           "id": "3c88b74ea40c",
           "name": "吉永晴彦",
-          "lang": null,
-          "tr": {}
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "요시나가 하루히코"
+            },
+            "en": {
+              "name": "Haruhiko Yoshinaga"
+            }
+          }
         },
         {
           "id": "58281bd63342",
           "name": "渡邉碧",
-          "lang": null,
-          "tr": {}
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "와타나베 아오이"
+            },
+            "en": {
+              "name": "Aoi Watanabe"
+            }
+          }
         }
       ],
       "source_url": "https://www.tokyoartbeat.com/events/-/Greatly-Gathering-Joining/youkobo-art-base-camp/2026-12-05",
@@ -127587,8 +127713,15 @@
         {
           "id": "b94743c8a01a",
           "name": "Andrew",
-          "lang": null,
-          "tr": {}
+          "lang": "en",
+          "tr": {
+            "ko": {
+              "name": "앤드루"
+            },
+            "ja": {
+              "name": "アンドリュー"
+            }
+          }
         },
         {
           "id": "1fe49c45d5be",
@@ -127606,20 +127739,41 @@
         {
           "id": "1788cc001ce4",
           "name": "M. Sayil Khan",
-          "lang": null,
-          "tr": {}
+          "lang": "en",
+          "tr": {
+            "ko": {
+              "name": "M. 사일 칸"
+            },
+            "ja": {
+              "name": "M・サイル・칸"
+            }
+          }
         },
         {
           "id": "f34ebfaf9aee",
           "name": "Sangshiniao",
-          "lang": null,
-          "tr": {}
+          "lang": "en",
+          "tr": {
+            "ko": {
+              "name": "상신니아오"
+            },
+            "ja": {
+              "name": "Sangshiniao"
+            }
+          }
         },
         {
           "id": "ce4dacdfc843",
           "name": "Peizhi Liang",
-          "lang": null,
-          "tr": {}
+          "lang": "en",
+          "tr": {
+            "ko": {
+              "name": "량페이즈"
+            },
+            "ja": {
+              "name": "Peizhi Liang"
+            }
+          }
         }
       ],
       "source_url": "https://www.tokyoartbeat.com/events/-/In-Between-Impermanence/C50-F944-C/2026-12-01",
@@ -127674,8 +127828,15 @@
         {
           "id": "3ad23a7b078f",
           "name": "ヤン・ヴラノフスキー",
-          "lang": null,
-          "tr": {}
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "얀 브라노프스키"
+            },
+            "en": {
+              "name": "Jan Vranovský"
+            }
+          }
         }
       ],
       "source_url": "https://www.tokyoartbeat.com/events/-/Jan-Vranovsky-Parallel-World/17-C8-DE57/2026-12-05",
@@ -127730,8 +127891,15 @@
         {
           "id": "80a21389d815",
           "name": "吉野敏充",
-          "lang": null,
-          "tr": {}
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "요시노 토시미츠"
+            },
+            "en": {
+              "name": "Toshimitsu Yoshino"
+            }
+          }
         }
       ],
       "source_url": "https://www.tokyoartbeat.com/events/-/Yoshino-Toshimitsus-Matsuri/kuma/2026-11-28",
@@ -179319,146 +179487,314 @@
     {
       "id": "8b557fd09fc4",
       "name": "大槻英世",
-      "lang": null,
-      "tr": {}
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "오츠키 히데오"
+        },
+        "en": {
+          "name": "Hideyo Otsuki"
+        }
+      }
     },
     {
       "id": "b8bac385d29e",
       "name": "okamura yoruko",
-      "lang": null,
-      "tr": {}
+      "lang": "en",
+      "tr": {
+        "ko": {
+          "name": "오카무라 요루코"
+        },
+        "ja": {
+          "name": "岡村よるこ"
+        }
+      }
     },
     {
       "id": "89d09e7e5b40",
       "name": "おかもとかおり",
-      "lang": null,
-      "tr": {}
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "오카모토 가오리"
+        },
+        "en": {
+          "name": "Kaori Okamoto"
+        }
+      }
     },
     {
       "id": "0a635630a319",
       "name": "小畑亮平",
-      "lang": null,
-      "tr": {}
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "오바타 료헤이"
+        },
+        "en": {
+          "name": "Ryohei Obata"
+        }
+      }
     },
     {
       "id": "ea1b9daae35c",
       "name": "カニエナハ",
-      "lang": null,
-      "tr": {}
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "카니에 나하"
+        },
+        "en": {
+          "name": "Kanie Naha"
+        }
+      }
     },
     {
       "id": "0098e3ad4834",
       "name": "椛田有理",
-      "lang": null,
-      "tr": {}
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "가바다 유리"
+        },
+        "en": {
+          "name": "Yuri Kabata"
+        }
+      }
     },
     {
       "id": "90be54e6a937",
       "name": "キム・ソクファン",
-      "lang": null,
-      "tr": {}
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "김석환"
+        },
+        "en": {
+          "name": "Kim Seok-hwan"
+        }
+      }
     },
     {
       "id": "acc45b47b225",
       "name": "コイズミアヤ",
-      "lang": null,
-      "tr": {}
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "고이즈미 아야"
+        },
+        "en": {
+          "name": "Aya Koizumi"
+        }
+      }
     },
     {
       "id": "c03db467edc2",
       "name": "シーユン・イェオ",
-      "lang": null,
-      "tr": {}
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "시윤 여"
+        },
+        "en": {
+          "name": "Seoyoon Yeo"
+        }
+      }
     },
     {
       "id": "03500e3d906d",
       "name": "田中宏美",
-      "lang": null,
-      "tr": {}
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "다나카 히로미"
+        },
+        "en": {
+          "name": "Hiromi Tanaka"
+        }
+      }
     },
     {
       "id": "771bf5899b9d",
       "name": "チェン・レンペイ",
-      "lang": null,
-      "tr": {}
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "천 런페이"
+        },
+        "en": {
+          "name": "Chen Renpei"
+        }
+      }
     },
     {
       "id": "5c595c36d1f5",
       "name": "新山千尋",
-      "lang": null,
-      "tr": {}
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "니이야마 치히로"
+        },
+        "en": {
+          "name": "Chihiro Niiyama"
+        }
+      }
     },
     {
       "id": "562441b788e2",
       "name": "ヒグラシユウイチ",
-      "lang": null,
-      "tr": {}
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "히구라시 유이치"
+        },
+        "en": {
+          "name": "Yuichi Higurashi"
+        }
+      }
     },
     {
       "id": "36eadc5b98ea",
       "name": "堀池倫太朗",
-      "lang": null,
-      "tr": {}
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "호리이케 린타로"
+        },
+        "en": {
+          "name": "Rintaro Horiike"
+        }
+      }
     },
     {
       "id": "bc0a7ba2bf26",
       "name": "山本一弥",
-      "lang": null,
-      "tr": {}
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "야마모토 가즈야"
+        },
+        "en": {
+          "name": "Kazuya Yamamoto"
+        }
+      }
     },
     {
       "id": "f7e778d750d9",
       "name": "ユーリック・ラウ",
-      "lang": null,
-      "tr": {}
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "율릭 라우"
+        },
+        "en": {
+          "name": "Uric Lau"
+        }
+      }
     },
     {
       "id": "3c88b74ea40c",
       "name": "吉永晴彦",
-      "lang": null,
-      "tr": {}
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "요시나가 하루히코"
+        },
+        "en": {
+          "name": "Haruhiko Yoshinaga"
+        }
+      }
     },
     {
       "id": "58281bd63342",
       "name": "渡邉碧",
-      "lang": null,
-      "tr": {}
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "와타나베 아오이"
+        },
+        "en": {
+          "name": "Aoi Watanabe"
+        }
+      }
     },
     {
       "id": "b94743c8a01a",
       "name": "Andrew",
-      "lang": null,
-      "tr": {}
+      "lang": "en",
+      "tr": {
+        "ko": {
+          "name": "앤드루"
+        },
+        "ja": {
+          "name": "アンドリュー"
+        }
+      }
     },
     {
       "id": "1788cc001ce4",
       "name": "M. Sayil Khan",
-      "lang": null,
-      "tr": {}
+      "lang": "en",
+      "tr": {
+        "ko": {
+          "name": "M. 사일 칸"
+        },
+        "ja": {
+          "name": "M・サイル・칸"
+        }
+      }
     },
     {
       "id": "f34ebfaf9aee",
       "name": "Sangshiniao",
-      "lang": null,
-      "tr": {}
+      "lang": "en",
+      "tr": {
+        "ko": {
+          "name": "상신니아오"
+        },
+        "ja": {
+          "name": "Sangshiniao"
+        }
+      }
     },
     {
       "id": "ce4dacdfc843",
       "name": "Peizhi Liang",
-      "lang": null,
-      "tr": {}
+      "lang": "en",
+      "tr": {
+        "ko": {
+          "name": "량페이즈"
+        },
+        "ja": {
+          "name": "Peizhi Liang"
+        }
+      }
     },
     {
       "id": "3ad23a7b078f",
       "name": "ヤン・ヴラノフスキー",
-      "lang": null,
-      "tr": {}
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "얀 브라노프스키"
+        },
+        "en": {
+          "name": "Jan Vranovský"
+        }
+      }
     },
     {
       "id": "80a21389d815",
       "name": "吉野敏充",
-      "lang": null,
-      "tr": {}
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "요시노 토시미츠"
+        },
+        "en": {
+          "name": "Toshimitsu Yoshino"
+        }
+      }
     }
   ]
 }
