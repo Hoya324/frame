@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T11:01:29.321061+00:00",
+  "generated_at": "2026-12-03T19:36:13.486670+00:00",
   "exhibitions": [
     {
       "id": "aa1868e0dbbf",
@@ -114809,7 +114809,7 @@
       "price_max": null,
       "start_date": "2026-11-21",
       "end_date": "2026-12-02",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "22e771cfe3df",
@@ -125113,7 +125113,7 @@
           "description": "慰めが必要な私たち\nイ・スンファ個展\n2026.12.02(水)~12.07(月)\n11:00 -18:00\nギャラリーインデックス\nソウル市鍾路区仁寺洞ギル45, 3階"
         }
       },
-      "poster_image_url": "https://storage.googleapis.com/cr-resource/image/ed49522b808e2b35b83a8975a3dad0f7/galleryindex/650/8a6b0461133e30fc48f8ced7f622d037.jpg?_1796223475",
+      "poster_image_url": "https://storage.googleapis.com/cr-resource/image/ed49522b808e2b35b83a8975a3dad0f7/galleryindex/650/8a6b0461133e30fc48f8ced7f622d037.jpg?_1796325737",
       "description": "위로가 필요한 우리들이승화 개인전 2026.12.02(수)~12.07(월)11:00 -18:00갤러리 인덱스서울시 종로구 인사동길45, 3층",
       "medium": "photo",
       "exhibition_type": "solo",
@@ -125162,7 +125162,7 @@
           "description": "ソン・ヒョソプ個展\n固有名詞のための備忘録 1章\n2026.12.09(水)~12.14(月)\n11:00 -18:00\nopening 12.09 pm5\nギャラリーインデックス\nソウル市鍾路区仁寺洞ギル45, 3階"
         }
       },
-      "poster_image_url": "https://storage.googleapis.com/cr-resource/image/ed49522b808e2b35b83a8975a3dad0f7/galleryindex/650/8a6b0461133e30fc48f8ced7f622d037.jpg?_1796223477",
+      "poster_image_url": "https://storage.googleapis.com/cr-resource/image/ed49522b808e2b35b83a8975a3dad0f7/galleryindex/650/8a6b0461133e30fc48f8ced7f622d037.jpg?_1796325739",
       "description": "송효섭 개인전고유명사를 위한 비망록 1장2026.12.09(수)~12.14(월)11:00 -18:00opening 12.09 pm5갤러리 인덱스서울시 종로구 인사동길45, 3층",
       "medium": "photo",
       "exhibition_type": "curated",
@@ -125266,7 +125266,7 @@
       "price_max": null,
       "start_date": "2026-12-03",
       "end_date": "2026-12-07",
-      "status": "upcoming",
+      "status": "ongoing",
       "open_hours": null,
       "venue": {
         "id": "bcf24b2b7b2c",
@@ -126851,7 +126851,7 @@
       "price_max": null,
       "start_date": "2026-12-03",
       "end_date": "2026-12-14",
-      "status": "upcoming",
+      "status": "ongoing",
       "open_hours": null,
       "venue": {
         "id": "4636db3d7de8",
@@ -128006,7 +128006,7 @@
       "price_max": null,
       "start_date": "2026-12-03",
       "end_date": "2027-02-28",
-      "status": "upcoming",
+      "status": "ongoing",
       "open_hours": null,
       "venue": {
         "id": "abf8db56d88b",
@@ -128456,6 +128456,1342 @@
         }
       ],
       "source_url": "https://www.tokyoartbeat.com/events/-/Haru-to-Un-nun-Spring-Into-Vagueness/4152-D332/2027-02-27",
+      "featured": false,
+      "popularity_score": null
+    },
+    {
+      "id": "fdb8ac2a0416",
+      "source": "fujifilm_square",
+      "title": "VR PHOTO COMPETITION 2026",
+      "lang": "en",
+      "tr": {
+        "ko": {
+          "title": "VR PHOTO COMPETITION 2026",
+          "description": "후지필름 이미징 시스템즈 주식회사는 메타버스 공간에서 촬영 활동을 하는 VR 포토그래퍼를 대상으로 한 사진 콘테스트 \"VR PHOTO COMPETITION 2026\"을 2026년 12월 4일(금)부터 12월 17일(목)까지 후지필름 스퀘어에서 개최합니다. 이번 전시는 \"2026, 나의 한 장.\"을 주제로 공모한 \"VR PHOTO\" 작품을 모두 전시합니다. 관람 시 마음에 드는 작품 3점에 투표할 수 있으며, 득표수가 많은 작품은 추후 시상합니다."
+        },
+        "ja": {
+          "title": "VR PHOTO COMPETITION 2026"
+        },
+        "en": {
+          "description": "Fujifilm Imaging Systems Co., Ltd. will hold a photography contest, \"VR PHOTO COMPETITION 2026,\" for VR photographers engaging in shooting activities within metaverse spaces from Friday, December 4 to Thursday, December 17, 2026, at Fujifilm Square. This exhibition will feature all \"VR PHOTO\" entries collected under the theme \"2026, My Best Shot.\" Visitors can vote for their three favorite works upon visiting, and the works with the most votes will be awarded at a later date."
+        }
+      },
+      "poster_image_url": "https://fujifilmsquare.jp/assets/img/photo_event_261204_03_mv.jpg",
+      "description": "富士フイルムイメージングシステムズ株式会社は、メタバース空間内で撮影活動を行うVR Photographerを対象にした写真コンテスト「VR PHOTO COMPETITION 2026」を、2026年12月4日（金） から12月17日（木）まで、フジフイルム スクエアで開催いたします。 本展では「2026、わたしの一枚。」をテーマに募集した「VR PHOTO」作品をすべて展示いたします。ご来場の際に気に入った作品3点に投票することができ、得票数の多い作品は後日表彰いたします。",
+      "medium": "photo",
+      "exhibition_type": "curated",
+      "genre_tags": [],
+      "fee_type": "free",
+      "price_min": null,
+      "price_max": null,
+      "start_date": "2026-12-04",
+      "end_date": "2026-12-17",
+      "status": "upcoming",
+      "open_hours": "10:00－19:00（最終日は16:00まで、入館は終了10分前まで） 会期中無休",
+      "venue": {
+        "id": "d8d9c7e67b31",
+        "name": "フジフイルム スクエア",
+        "lang": "ja",
+        "tr": {
+          "ko": {
+            "name": "후지필름 스퀘어"
+          },
+          "en": {
+            "name": "Fujifilm Square"
+          }
+        },
+        "region": "東京",
+        "district": null,
+        "lat": 35.665607,
+        "lng": 139.7304444
+      },
+      "artists": [],
+      "source_url": "https://fujifilmsquare.jp/exhibition/261204_03.html",
+      "featured": false,
+      "popularity_score": null
+    },
+    {
+      "id": "f223b5bf456f",
+      "source": "mcst_culture",
+      "title": "2026 공주 올해의 사진작가전 김미경展",
+      "lang": "ko",
+      "tr": {
+        "en": {
+          "title": "2026 Gongju Photographer of the Year Exhibition: Kim Mikyung"
+        },
+        "ja": {
+          "title": "2026年 公州今年の写真家展 キム・ミギョン展"
+        }
+      },
+      "poster_image_url": "https://www.mcst.go.kr/attachFiles/cultureInfoCourt/monthServ/1796278599823.jpg",
+      "description": null,
+      "medium": "photo",
+      "exhibition_type": "curated",
+      "genre_tags": [],
+      "fee_type": "free",
+      "price_min": null,
+      "price_max": null,
+      "start_date": "2026-11-26",
+      "end_date": "2026-12-06",
+      "status": "ongoing",
+      "open_hours": "화-일 10:00-18:00 / 월요일 휴관",
+      "venue": {
+        "id": "26661f64e0a9",
+        "name": "아트센터 고마",
+        "lang": "ko",
+        "tr": {
+          "en": {
+            "name": "Art Center Goma"
+          },
+          "ja": {
+            "name": "アートセンター ゴマ"
+          }
+        },
+        "region": "충남",
+        "district": null,
+        "lat": 36.4665898889423,
+        "lng": 127.107571617433
+      },
+      "artists": [],
+      "source_url": "https://www.mcst.go.kr/site/s_culture/culture/cultureView.jsp?pSeq=79251",
+      "featured": false,
+      "popularity_score": null
+    },
+    {
+      "id": "883a79d191a2",
+      "source": "mcst_culture",
+      "title": "[사상아트갤러리] 국제기획전 『사상(沙上,寫像,思想)』",
+      "lang": "ko",
+      "tr": {
+        "en": {
+          "title": "[Sasang Art Gallery] International Curated Exhibition 『Sasang (Sasang, Sasang, Sasang)』",
+          "description": "『Sasang』 is the first international media art exchange exhibition featuring artists from the Academy of Media Arts Cologne (KHM) in Germany and young artists from universities such as Dongseo University. The exhibition title 'Sasang' simultaneously refers to the land where the exhibition is held <Sasang (沙上)>, the contemplation of the artists <Sasang (寫像)>, and the images formed by light on the screen <Sasang (思想)>. While young Korean artists captured the external aspects of the city such as industrial complexes, rivers, and mountains in the Sasang area, the German KHM artists expressed the internal aspects of the city such as memory, dreams, and anxiety through video."
+        },
+        "ja": {
+          "title": "[ササン（沙上）アートギャラリー] 国際企画展 『ササン（沙上、写像、思想）』",
+          "description": "『ササン』は、ドイツ・ケルンメディア芸術大学（KHM）の作家たちと東西大学などの若手作家たちが共に参加する初の国際メディアアート交流展である。展覧会名の「ササン」は、展覧会が開催される土地〈沙上〉、作家たちの思索〈写像〉、そしてスクリーンに光で結ばれたイメージ〈思想〉を同時に意味する。韓国の若手作家たちがササン地域の工業団地・川・山など都市の外側を捉えたとすれば、ドイツKHMの作家たちは記憶・夢・不安など都市の内面を映像で表現した。"
+        }
+      },
+      "poster_image_url": "https://www.mcst.go.kr/attachFiles/cultureInfoCourt/monthServ/1796274571817.jpg",
+      "description": "『사상』은 독일 쾰른 미디어예술대학(KHM) 작가들과 동서대 등 청년 작가들이 함께하는 첫 국제미디어 아트 교류전이다. 전시명 '사상'은 전시가 열리는 땅 <사상(沙上)>, 작가들의 사유 <사상(寫像)>, 그리고 스크린에 빛으로 맺힌 이미지 <사상(思想)>을 동시에 뜻한다. 한국 청년 작가들이 사상 지역의 공단˙강˙산 등 도시의 외면을 포착했다면, 독일 KHM 작가들은 기억˙꿈˙불안 등 도시의 내면을 영상으로 풀어냈다.",
+      "medium": "video",
+      "exhibition_type": "curated",
+      "genre_tags": [],
+      "fee_type": "free",
+      "price_min": null,
+      "price_max": null,
+      "start_date": "2026-11-30",
+      "end_date": "2027-01-10",
+      "status": "ongoing",
+      "open_hours": "09:00 ~ 18:00",
+      "venue": {
+        "id": "887dd95c5fd1",
+        "name": "사상문화원",
+        "lang": "ko",
+        "tr": {
+          "en": {
+            "name": "Sasang Cultural Center"
+          },
+          "ja": {
+            "name": "사상문화원"
+          }
+        },
+        "region": "부산",
+        "district": null,
+        "lat": 35.1472944498152,
+        "lng": 128.994905256961
+      },
+      "artists": [],
+      "source_url": "https://www.mcst.go.kr/site/s_culture/culture/cultureView.jsp?pSeq=79245",
+      "featured": false,
+      "popularity_score": null
+    },
+    {
+      "id": "4042171e07bc",
+      "source": "tokyo_art_beat",
+      "title": "「どんどん、うどん天国」",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "title": "「돈돈, 우동 천국」",
+          "description": "당신의 \"우동의 추억\"이 다카마쓰와 이어진다. 우동을 좋아한다. 우동을 먹는 시간을 좋아한다. 그리고 우동에 얽힌 추억이 있다. 그러한 한 사람 한 사람의 \"우동 사랑\"을 모아 도쿄의 갤러리에 전시하는 \"우동의 추억 공모전\"을 개최합니다. 이 기획은 가가와현 다카마쓰시와 도쿄를 잇는 온라인 커뮤니티 \"YOKKE 다카마쓰\"의 활동입니다. 도쿄의 갤러리에 모이는 것은 우동 그 자체의 사진만이 아닙니다. 가족과 함께 먹은 한 그릇, 여행지에서 만난 한 그릇, 학창 시절의 추억, 늘 가던 가게의 풍경 등 한 사람 한 사람의 \"우동의 기억\"입니다. 행사장에서는 사진을 감상하며 우동을 좋아하는 사람들끼리 추억을 이야기하거나, 몰랐던 다카마쓰의 매력을 발견하거나. \"우동이 좋다\"에서 시작하여 \"다카마쓰에 가보고 싶다\", \"다카마쓰에 대해 더 알고 싶다\" 그런 마음이 싹트는 공간을 만듭니다. 당신에게 우동은 어떤 존재인가요? 모쪼록 당신의 \"우동의 추억\"을 사진이나 글로 보내주세요."
+        },
+        "en": {
+          "title": "\"Don don, Udon Tenkoku\"",
+          "description": "Your \"Udon Memories\" Connect You to Takamatsu. You love udon. You love the time spent eating udon. And you have memories tied to udon. Gathering these individual expressions of \"udon love\" from one person after another, we are holding the \"Udon Memories Open Call Exhibition\" to display them at a gallery in Tokyo. This project is an initiative by \"YOKKE Takamatsu,\" an online community connecting Takamatsu City in Kagawa Prefecture with Tokyo. What gathers at the Tokyo gallery is not just photographs of udon itself. They are each person's \"udon memories\"—a bowl shared with family, a bowl encountered on a journey, memories from student days, the scenery of a familiar shop. At the venue, while gazing at the photographs, people who love udon can talk about their memories with one another and discover unknown charms of Takamatsu. Starting from \"I love udon,\" it creates a space where feelings like \"I want to visit Takamatsu\" and \"I want to know more about Takamatsu\" are born. What kind of presence does udon have for you? Please send us your \"udon memories\" in photographs and words."
+        }
+      },
+      "poster_image_url": "https://cdn.prod.tabdev.net/asset_files/uploaded/2026-11/cff4f22f/7ea76755-72a2-4f0a-969f-c76f3a7a9534.jpg",
+      "description": "あなたの「うどんの思い出」が、高松とつながる。うどんが好き。うどんを食べる時間が好き。そして、うどんにまつわる思い出がある。そんな一人ひとりの「うどん愛」を集めて、東京のギャラリーに展示する「うどんの思い出公募展」を開催します。この企画は、香川県高松市と東京をつなぐオンラインコミュニティ「YOKKE高松」の取り組みです。東京のギャラリーに集まるのは、うどんそのものの写真だけではありません。家族と食べた一杯、旅先で出会った一杯、学生時代の思い出、いつもの店の風景など、一人ひとりの「うどんの記憶」です。会場では、写真を眺めながら、うどんが好きな人同士で思い出を語ったり、知らなかった高松の魅力に出会ったり。「うどんが好き」から始まって、「高松に行ってみたい」「高松のことをもっと知りたい」そんな気持ちが生まれる場をつくります。あなたにとって、うどんはどんな存在ですか?ぜひ、あなたの「うどんの思い出」を写真や言葉にしてお寄せください。",
+      "medium": "photo",
+      "exhibition_type": "curated",
+      "genre_tags": [],
+      "fee_type": "free",
+      "price_min": null,
+      "price_max": null,
+      "start_date": "2026-12-16",
+      "end_date": "2026-12-20",
+      "status": "upcoming",
+      "open_hours": null,
+      "venue": {
+        "id": "018b6124fde6",
+        "name": "ルーニィ 247 ファインアーツ",
+        "lang": "ja",
+        "tr": {
+          "ko": {
+            "name": "루니 247 파인아츠"
+          },
+          "en": {
+            "name": "Rooney 247 Fine Arts"
+          }
+        },
+        "region": "浅草橋、馬喰町",
+        "district": null,
+        "lat": 35.692819870905694,
+        "lng": 139.77994191009685
+      },
+      "artists": [],
+      "source_url": "https://www.tokyoartbeat.com/events/-/Udon-Heaven/6694-D683/2026-12-16",
+      "featured": false,
+      "popularity_score": null
+    },
+    {
+      "id": "98b40916bb80",
+      "source": "tokyo_art_beat",
+      "title": "浜田惟寛 「妻と金木犀」",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "title": "하마다 유이칸 「아내와 목서」",
+          "description": "고등학교 1학년 때부터 첫사랑인 현재의 아내를 계속 촬영해 온 사진작가 하마다 유이칸의 사진전 \"아내와 목서\". 프러포즈할 때 그동안 촬영해 온 사진을 한 권으로 엮어 그녀에게 선물했습니다. 그 한 권을 바탕으로 첫사랑이 아내가 되기까지의 두 사람의 나날을 사진과 글로 엮은 사진집 『아내와 목서』를 제작. 2026년 10월 22일에 포엠피스에서 간행되었습니다. 본작은 사진출판상 특별심사위원상을 수상하였으며, 띠지는 레이와 로망의 다카히라 쿠루마 씨가 글을 보탰습니다. 기노쇼쿠텐 신주쿠 본점에서의 패널전을 거쳐 도쿄 고엔지의 Gallery Rustico에서 사진전을 개최합니다."
+        },
+        "en": {
+          "title": "Yukan Hamada, \"Wife and Osmanthus Fragrans\"",
+          "description": "High school photography exhibition \"Wife and Osmanthus Fragrans\" by Yukan Hamada, who has been photographing his first love and current wife since his first year of high school. At the time of his proposal, he compiled the photographs he had taken up until then into a single book and gave it to her. Based on that book, he produced the photobook \"Wife and Osmanthus Fragrans,\" which chronicles the days of the two of them through photos and words from the time she was his first love until she became his wife. It was published by Poempeace on October 22, 2026. This work received the Special Jury Prize at the Photography Publishing Award, with a band blurb contributed by Kuruma Takahira of Reiwa Roman. Following a panel exhibition at Kinokuniya Bookstore Shinjuku Main Store, the photography exhibition will be held at Gallery Rustico in Koenji, Tokyo."
+        }
+      },
+      "poster_image_url": "https://cdn.prod.tabdev.net/asset_files/uploaded/2026-12/90652f80/b7d6f665-13d5-4166-aac1-136bd5755cb4.jpeg",
+      "description": "高校一年生の頃から、初恋の人である現在の妻を撮り続けている写真家・浜田惟寛の写真展「妻と金木犀」。プロポーズの際に、それまで撮り続けてきた写真を一冊にまとめ、彼女に贈りました。その一冊をもとに、初恋の人が妻になるまでの二人の日々を写真と言葉で綴った写真集『妻と金木犀』を制作。2026年10月22日にポエムピースより刊行されました。本作は写真出版賞の特別審査員賞を受賞し、帯文は令和ロマンの髙比良くるまさんが寄せています。紀伊國屋書店新宿本店でのパネル展を経て、東京・高円寺のGallery Rusticoにて写真展を開催します。",
+      "medium": "photo",
+      "exhibition_type": "solo",
+      "genre_tags": [],
+      "fee_type": "free",
+      "price_min": null,
+      "price_max": null,
+      "start_date": "2026-12-15",
+      "end_date": "2026-12-20",
+      "status": "upcoming",
+      "open_hours": null,
+      "venue": {
+        "id": "ada5bf81cae5",
+        "name": "ギャラリー・ルスティコ",
+        "lang": "ja",
+        "tr": {
+          "ko": {
+            "name": "갤러리 루스티코"
+          },
+          "en": {
+            "name": "Gallery Rustico"
+          }
+        },
+        "region": "武蔵野、多摩",
+        "district": null,
+        "lat": 35.70542365624913,
+        "lng": 139.64848591031398
+      },
+      "artists": [
+        {
+          "id": "bd76ca8d9e1a",
+          "name": "浜田惟寛",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "하마다 유이칸"
+            },
+            "en": {
+              "name": "Yuikan Hamada"
+            }
+          }
+        }
+      ],
+      "source_url": "https://www.tokyoartbeat.com/events/-/Nobuhiro-Hamada-Tsuma-to-Kinmokusei/gallery-rustico/2026-12-15",
+      "featured": false,
+      "popularity_score": null
+    },
+    {
+      "id": "393e3a33a786",
+      "source": "tokyo_art_beat",
+      "title": "「世界遺産の歩き方展」",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "title": "「세계유산 걷는 법 전」",
+          "description": "본전은 방송 30주년을 맞이한 TBS 『세계유산』과 해외여행의 바이블 『지구의 걷는 법』이 처음으로 손을 잡고, 세계유산의 매력과 여행하는 즐거움을 체험할 수 있는 대규모 전람회입니다.\n\n전시장에서는 하늘에서 세계유산을 둘러보는 영상 체험이나, 『지구의 걷는 법』의 세계로 들어가 세계유산의 지식과 잡학을 배우는 전시, 이국의 문화와 생활을 접할 수 있는 구역, 고해상도의 압도적 영상을 통해 세계유산의 장대한 스케일과 현지의 공기를 체감할 수 있는 몰입형 시어터 등 다채로운 콘텐츠를 전개합니다. 또한 세계를 취재해 온 프로그램 제작 스태프나 가이드북 편집자들의 숨겨진 뒷모습에도 다가갑니다. 전시장을 나설 때쯤이면 분명 여러분도 \"다음으로 가고 싶은 세계유산\"을 찾게 될 것입니다.\n\n평소의 여행에서는 만날 수 없는 \"지구의 깊이\"에 닿는, 일찍이 없었던 \"세계유산을 체감하는\" 전람회. 자, 하루 만에 세계유산을 둘러보는 여행으로 출발합시다!"
+        },
+        "en": {
+          "title": "\"How to Walk World Heritage Exhibition\"",
+          "description": "This exhibition is a large-scale event where TBS's \"World Heritage,\" celebrating its 30th broadcast anniversary, and the overseas travel bible \"Rough Guide / Walking the Earth\" (Chikyu no Arukikata) team up for the first time, allowing visitors to experience the charm of World Heritage sites and the joy of traveling.\n\nThe venue features a variety of content, including a video experience touring World Heritage sites from the sky, exhibits where visitors can step into the world of \"Walking the Earth\" to learn knowledge and trivia about World Heritage sites, an area to touch upon foreign cultures and lifestyles, and an immersive theater where visitors can experience the grand scale and local atmosphere of World Heritage sites through high-definition, powerful imagery. It also delves into the untold behind-the-scenes stories of program production staff and guidebook editors who have covered the world. By the time you leave the venue, you will surely find \"the next World Heritage site you want to visit.\"\n\nAn unprecedented exhibition to \"experience World Heritage\" that touches the \"depth of the Earth\" which you cannot encounter on ordinary journeys. Now, let's set off on a journey to tour World Heritage sites in a single day!"
+        }
+      },
+      "poster_image_url": null,
+      "description": "本展は、放送30周年を迎えたTBS『世界遺産』と、海外旅行のバイブル『地球の歩き方』が初めてタッグを組み、世界遺産の魅力と旅する楽しさを体験できる大型展覧会です。\n\n会場では、空から世界遺産を巡る映像体験や、『地球の歩き方』の世界に入り込んで世界遺産の知識や雑学を学ぶ展示、異国の文化や暮らしに触れられるエリア、高精細な大迫力の映像を通して世界遺産の壮大なスケールと現地の空気感を体感できる没入型シアターなど、多彩なコンテンツを展開。また、世界を取材してきた番組制作スタッフやガイドブック編集者たちの知られざる舞台裏にも迫ります。会場を出る頃には、きっとあなたにも“次に行きたい世界遺産”が見つかるはずです。\n\nいつもの旅では出会えない「地球の奥行き」に触れる、かつてない“世界遺産を体感する”展覧会。さあ、一日で世界遺産を巡る旅へ出発しましょう！",
+      "medium": "video",
+      "exhibition_type": "curated",
+      "genre_tags": [],
+      "fee_type": "free",
+      "price_min": null,
+      "price_max": null,
+      "start_date": "2027-03-06",
+      "end_date": "2027-05-16",
+      "status": "upcoming",
+      "open_hours": null,
+      "venue": {
+        "id": "ac7b7daf2602",
+        "name": "寺田倉庫G1ビル",
+        "lang": "ja",
+        "tr": {
+          "ko": {
+            "name": "테라다 소코 G1 빌딩"
+          },
+          "en": {
+            "name": "Terada Warehouse G1 Building"
+          }
+        },
+        "region": "天王洲、品川",
+        "district": null,
+        "lat": 35.62070515128009,
+        "lng": 139.7482417688824
+      },
+      "artists": [],
+      "source_url": "https://www.tokyoartbeat.com/events/-/Arukikata-of-The-World-Heritage/1-F677-B0-B/2027-03-06",
+      "featured": false,
+      "popularity_score": null
+    },
+    {
+      "id": "5929f1ce3782",
+      "source": "tokyo_art_beat",
+      "title": "「Cyg15周年企画展 北の十字星」",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "title": "\"Cyg 15주년 기획전 북쪽의 십자가\"",
+          "description": "2011년 12월에 Cyg art gallery는 오픈하여 올해 15주년을 맞이합니다. 기념비적인 15주년 기획전은 \"북쪽의 십자가\". \"Cyg\"라는 네이밍은 도호쿠의 아트가 교차하는 장소 중 하나가 되고 싶다는 의미를 담아, 북쪽의 십자가라고도 불리는 백조자리 Cygnus의 약칭을 따서 지어졌습니다. 원점 회귀라고도 할 수 있는 이번 기획전의 테마는 \"동창회\". 그동안 신세를 진 아티스트 여러분의 작품을 한자리에 모읍니다. Cyg의 어제와 오늘에 대해 생각을 펼칠 수 있는, 과거에서 현재 그리고 미래를 여행하는 전시입니다. Cyg는 산지 직송을 내걸고 아티스트끼리, 관람객끼리, 그리고 아티스트 여러분과 관람객끼리 교류하는 장소를 목표로 이 지역에서 갤러리를 계속해 왔습니다. 앞으로도 아티스트 여러분, 응원해 주시는 여러분과의 교차로로 남을 수 있다면 좋겠습니다. 앞으로도 잘 부탁드립니다. 아티스트 여러분과 응원해 주시는 여러분이 만나는 장소로서 예전에도, 앞으로도, 이곳에서 기다리겠습니다."
+        },
+        "en": {
+          "title": "\"Cyg 15th Anniversary Exhibition Northern Cross\"",
+          "description": "Cyg art gallery opened in December 2011 and is celebrating its 15th anniversary this year. The commemorative 15th-anniversary exhibition is \"Northern Cross\". The name \"Cyg\" was chosen as an abbreviation for Cygnus, the constellation also known as the Northern Cross, with the hope of becoming a place where art from the Tohoku region intersects. Describable as a return to origins, the theme of this exhibition is \"Class Reunion\". We are gathering works by the artists who have supported us over the years. This is an exhibition that takes you on a journey from the past through the present to the future, allowing you to reflect on Cyg's past and future. Under our banner of \"direct from the source,\" we have continued to operate our gallery in this location with the aim of creating a place where artists interact with each other, visitors interact with each other, and artists and visitors connect. We hope to continue being an intersection for all the artists and everyone who supports us. We look forward to your continued support. As a place where artists and supporters can meet, we have been and will always be waiting for you here."
+        }
+      },
+      "poster_image_url": "https://cdn.prod.tabdev.net/asset_files/uploaded/2026-12/2f5011bb/0acfdeb8-a029-4a95-8660-71feac8330d0.jpg",
+      "description": "2011年12月にCyg art galleryはオープンし、今年15周年を迎えます。記念すべき15周年の企画展は「北の十字星」。「Cyg」というネーミングは、東北のアートがクロスする場の一つになりたいという意味をこめて、北の十字星とも言われる白鳥座のCygnusの略語をとって付けられました。原点回帰ともいえるような今回の企画展のテーマは「同窓会」。これまでお世話になったアーティストのみなさまの作品を一堂に集めます。Cygのこれまでとこれからに想いを巡らせてもらえるような、過去から現在、そして未来を旅する展示です。Cygは産地直送を掲げ、アーティスト同士、お客さま同士、そしてアーティストのみなさまとお客さま同士が交わる場所を目指してこの地でギャラリーを続けてまいりました。これからもアーティストのみなさま、応援してくださるみなさまとの交差点でいられたら幸いです。今後ともどうぞよろしくお願いします。アーティストの皆さまと、応援してくださる皆さまが出会える場所として、今までも、これからも、ここでお待ちしています。",
+      "medium": "mixed",
+      "exhibition_type": "group",
+      "genre_tags": [],
+      "fee_type": "free",
+      "price_min": null,
+      "price_max": null,
+      "start_date": "2026-12-05",
+      "end_date": "2027-01-11",
+      "status": "upcoming",
+      "open_hours": null,
+      "venue": {
+        "id": "a534fd8924ca",
+        "name": "Cyg art gallery（シグアートギャラリー）",
+        "lang": "ja",
+        "tr": {
+          "ko": {
+            "name": "Cyg art gallery (시그 아트 갤러리)"
+          },
+          "en": {
+            "name": "Cyg art gallery"
+          }
+        },
+        "region": "岩手県",
+        "district": null,
+        "lat": 39.70039,
+        "lng": 141.1477
+      },
+      "artists": [
+        {
+          "id": "551ea51bb526",
+          "name": "浅野友理子",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "아사노 유리코"
+            },
+            "en": {
+              "name": "Yuriko Asano"
+            }
+          }
+        },
+        {
+          "id": "374bcb378891",
+          "name": "伊山桂",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "이야마 게이"
+            },
+            "en": {
+              "name": "Kei Iyama"
+            }
+          }
+        },
+        {
+          "id": "50f467eee284",
+          "name": "岩渕俊彦",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "이와부치 도시히코"
+            },
+            "en": {
+              "name": "Toshihiko Iwabuchi"
+            }
+          }
+        },
+        {
+          "id": "c52931c587fc",
+          "name": "oyasmur",
+          "lang": "en",
+          "tr": {
+            "ko": {
+              "name": "오야스무르"
+            },
+            "ja": {
+              "name": "oyasmur"
+            }
+          }
+        },
+        {
+          "id": "a3d109517771",
+          "name": "辛遊理",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "신 유리"
+            },
+            "en": {
+              "name": "Yuri Shin"
+            }
+          }
+        },
+        {
+          "id": "9162f4637100",
+          "name": "菅野麻衣子",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "간노 마이코"
+            },
+            "en": {
+              "name": "Maiko Kanno"
+            }
+          }
+        },
+        {
+          "id": "8387109f9dba",
+          "name": "草彅裕",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "쿠사나기 유"
+            },
+            "en": {
+              "name": "Yutaka Kusanagi"
+            }
+          }
+        },
+        {
+          "id": "3644ff6fd5c9",
+          "name": "小林知世",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "고바야시 토모요"
+            },
+            "en": {
+              "name": "Tomoyo Kobayashi"
+            }
+          }
+        },
+        {
+          "id": "642c8a950d98",
+          "name": "是恒さくら",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "고레츠네 사쿠라"
+            },
+            "en": {
+              "name": "Sakura Koretsune"
+            }
+          }
+        },
+        {
+          "id": "c52c120ad639",
+          "name": "佐竹真紀子",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "사타케 마키코"
+            },
+            "en": {
+              "name": "Makiko Satake"
+            }
+          }
+        },
+        {
+          "id": "6f3bf73e4860",
+          "name": "佐野美里",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "사노 미사토"
+            },
+            "en": {
+              "name": "Misato Sano"
+            }
+          }
+        },
+        {
+          "id": "7bca9a074f81",
+          "name": "鈴木研作",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "스즈키 겐사쿠"
+            },
+            "en": {
+              "name": "Kensaku Suzuki"
+            }
+          }
+        },
+        {
+          "id": "67e32e2d78eb",
+          "name": "髙田幸平",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "다카다 고헤이"
+            },
+            "en": {
+              "name": "Kohei Takada"
+            }
+          }
+        },
+        {
+          "id": "e4c4a2a3e60a",
+          "name": "髙橋克圭",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "다카하시 가쓰요시"
+            },
+            "en": {
+              "name": "Katsuyoshi Takahashi"
+            }
+          }
+        },
+        {
+          "id": "7d9ea8eda59d",
+          "name": "ちばさなえ",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "지바 사나에"
+            },
+            "en": {
+              "name": "Sanae Chiba"
+            }
+          }
+        },
+        {
+          "id": "a5e4706169f2",
+          "name": "千葉奈穂子",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "지요바 나호코"
+            },
+            "en": {
+              "name": "Nahoko Chiba"
+            }
+          }
+        },
+        {
+          "id": "70a41c2e7588",
+          "name": "出町隼人",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "데마치 하야토"
+            },
+            "en": {
+              "name": "Hayato Demachi"
+            }
+          }
+        },
+        {
+          "id": "62c591e8061c",
+          "name": "中嶋幸治",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "나카지마 고지"
+            },
+            "en": {
+              "name": "Koji Nakajima"
+            }
+          }
+        },
+        {
+          "id": "0e02884871e2",
+          "name": "ナガバサヨ",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "나가바 사요"
+            },
+            "en": {
+              "name": "Sayo Nagaba"
+            }
+          }
+        },
+        {
+          "id": "d7224c01c3ef",
+          "name": "根本裕子",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "네모토 유코"
+            },
+            "en": {
+              "name": "Yuko Nemoto"
+            }
+          }
+        },
+        {
+          "id": "facb52aa6449",
+          "name": "長谷川誠",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "하세가와 마코토"
+            },
+            "en": {
+              "name": "Makoto Hasegawa"
+            }
+          }
+        },
+        {
+          "id": "65e9e27868fd",
+          "name": "樋口佳絵",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "히구치 카에"
+            },
+            "en": {
+              "name": "Kae Higuchi"
+            }
+          }
+        },
+        {
+          "id": "bfb48d8758e0",
+          "name": "福田紗也佳",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "후쿠다 사야카"
+            },
+            "en": {
+              "name": "Sayaka Fukuda"
+            }
+          }
+        },
+        {
+          "id": "5b3140bd9bb7",
+          "name": "福田美里",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "후쿠다 미사토"
+            },
+            "en": {
+              "name": "Misato Fukuda"
+            }
+          }
+        },
+        {
+          "id": "6019be13b82f",
+          "name": "藤原美咲",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "후지와라 미사키"
+            },
+            "en": {
+              "name": "Misaki Fujiwara"
+            }
+          }
+        },
+        {
+          "id": "17a5aa8a0c9a",
+          "name": "ふるさかはるか",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "후루사카 하루카"
+            },
+            "en": {
+              "name": "Haruka Furusaka"
+            }
+          }
+        },
+        {
+          "id": "d15713291d73",
+          "name": "古田和子",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "후루타 가즈코"
+            },
+            "en": {
+              "name": "Kazuko Furuta"
+            }
+          }
+        },
+        {
+          "id": "4ca4b2f4883e",
+          "name": "増子博子",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "마시코 히로코"
+            },
+            "en": {
+              "name": "Hiroko Mashiko"
+            }
+          }
+        },
+        {
+          "id": "a7fc76591e1b",
+          "name": "松山隼",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "마쓰야마 하야토"
+            },
+            "en": {
+              "name": "Hayato Matsuyama"
+            }
+          }
+        },
+        {
+          "id": "6091369c23d7",
+          "name": "民佐穂",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "다미 사호"
+            },
+            "en": {
+              "name": "Saho Tami"
+            }
+          }
+        },
+        {
+          "id": "ecc0eec8b6e2",
+          "name": "森田梢",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "모리타 고즈에"
+            },
+            "en": {
+              "name": "Kozue Morita"
+            }
+          }
+        },
+        {
+          "id": "a4a6ef0ee59b",
+          "name": "森優",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "모리 유"
+            },
+            "en": {
+              "name": "Yu Mori"
+            }
+          }
+        },
+        {
+          "id": "ee9243ebb3d4",
+          "name": "吉田和夏",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "요시다 카즈카"
+            },
+            "en": {
+              "name": "Kazuka Yoshida"
+            }
+          }
+        }
+      ],
+      "source_url": "https://www.tokyoartbeat.com/events/-/Northern-Cross/cyg-art-gallery/2026-12-05",
+      "featured": false,
+      "popularity_score": null
+    },
+    {
+      "id": "8cd3e84acd58",
+      "source": "tokyo_art_beat",
+      "title": "「VISION 成果展」",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "title": "\"VISION 성과전\"",
+          "description": "올해부터 시작된 사진 교실 VISION의 성과전입니다. 7명 각자의 세계를 감상해 주시면 감사하겠습니다.\n\n[관련 이벤트]\n공개 평론회\n일시: 2026년 12월 6일 11:00~\n패널리스트: 참여 작가, 미키 마나부(미술 평론가)\n장소: HILL TOP GALLERY\n참가비: 무료 (사전 신청 불필요)\n※ 이벤트 자세한 내용은 공식 홈페이지에서 확인해 주세요."
+        },
+        "en": {
+          "title": "\"VISION Exhibition of Results\"",
+          "description": "An exhibition showcasing the results of the photography class VISION, which started this year. We hope you will enjoy the unique worlds of all seven participants.\n\n[Related Event]\nPublic Critique Session\nDate and Time: December 6, 2026, from 11:00\nPresenters: Participating artists, Manabu Miki (Art Critic)\nVenue: HILL TOP GALLERY\nAdmission: Free (Advance registration not required)\n* Please check the official website for event details."
+        }
+      },
+      "poster_image_url": "https://cdn.prod.tabdev.net/asset_files/uploaded/2026-12/5babec59/c3fa832e-6353-4dde-8e9b-165db22c17ee.jpg",
+      "description": "今年からスタートした写真教室VISIONの成果展。7人それぞれの世界をご覧いただけたら幸いです。\n\n[関連イベント]\n公開講評会\n日時: 2026年12月6日11:00〜\n登壇者: 参加作家、三木学（美術評論家）\n会場: HILL TOP GALLERY\n料金: 無料（事前申込み不要）\n※イベント詳細は公式ホームページよりご確認ください。",
+      "medium": "photo",
+      "exhibition_type": "group",
+      "genre_tags": [],
+      "fee_type": "free",
+      "price_min": null,
+      "price_max": null,
+      "start_date": "2026-12-05",
+      "end_date": "2026-12-13",
+      "status": "upcoming",
+      "open_hours": null,
+      "venue": {
+        "id": "f46b9eafe809",
+        "name": "HILL TOP GALLERY",
+        "lang": "en",
+        "tr": {
+          "ko": {
+            "name": "힐탑 갤러리"
+          },
+          "ja": {
+            "name": "ヒルトップギャラリー"
+          }
+        },
+        "region": "大阪府",
+        "district": null,
+        "lat": 34.67668176195835,
+        "lng": 135.50449119510654
+      },
+      "artists": [
+        {
+          "id": "328d619b20ec",
+          "name": "emiko",
+          "lang": "en",
+          "tr": {
+            "ko": {
+              "name": "에미코"
+            },
+            "ja": {
+              "name": "emiko"
+            }
+          }
+        },
+        {
+          "id": "20105206648a",
+          "name": "岡本涼子",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "오카모토 료코"
+            },
+            "en": {
+              "name": "Ryoko Okamoto"
+            }
+          }
+        },
+        {
+          "id": "29fc7c2ee75f",
+          "name": "Hiroe Konishi",
+          "lang": "en",
+          "tr": {
+            "ko": {
+              "name": "코니시 히로에"
+            },
+            "ja": {
+              "name": "Hiroe Konishi"
+            }
+          }
+        },
+        {
+          "id": "4cc72beaa9c1",
+          "name": "Yasunobu Suzuki",
+          "lang": "en",
+          "tr": {
+            "ko": {
+              "name": "스즈키 야스노부"
+            },
+            "ja": {
+              "name": "Yasunobu Suzuki"
+            }
+          }
+        },
+        {
+          "id": "230fbf07296d",
+          "name": "ミスミタクマ",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "미스미 타쿠마"
+            },
+            "en": {
+              "name": "Misumi Takuma"
+            }
+          }
+        }
+      ],
+      "source_url": "https://www.tokyoartbeat.com/events/-/Vision/hill-top-gallery/2026-12-05",
+      "featured": false,
+      "popularity_score": null
+    },
+    {
+      "id": "424c3d90cc5b",
+      "source": "tokyo_art_beat",
+      "title": "「観象 KANSHŌ ― 象の生成、象外への展開」",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "title": "\"관상 KANSHŌ ― 상의 생성, 상외로의 전개\"",
+          "description": "2016년에 상하이에서 개최된 \"관심\", 2026년 5주년에 교토에서 개최된 \"관조\". 그 사상적 계보를 잇는 \"관상\"은 동양 미학에서의 \"관(觀)\"을 둘러싼 10년간의 탐구의 최종장에 해당한다. 『반야심경』을 사상적 기반으로 삼아 자기의 내면을 바라보고 마음을 닦는 \"관심\". 자기와 세계의 관계를 다시 바라보는 \"관조\". 그리고 \"관상\"은 구체적인 사물을 기점으로 삼아 눈에 보이는 형태 저면에 있는 의미나 본질을 탐구한다. 본전에서는 서로 다른 문화적 배경을 가진 20명의 작가가 수묵, 서예, 회화, 사진, 조각, 도예, 설치 미술, 장신구 등 다양한 표현을 통해 물상과 정신, 형식과 본질, 가시와 불가시의 관계를 다시 묻는다. 개별 표현의 독자성을 존중하면서 서로 다른 문화와 예술관이 만나 서로 이해를 깊게 하고 자극을 받는 장을 연다. 전시 개시일인 12월 15일에는 작가에 의한 작품 해설과 아티스트 토크가 개최된다. 본전은 2027년에 교토시 교세라 미술관에서 개최 예정인 \"상외전 SHŌGAI ― 교토 국제 예술 교류展\"의 사상적 기점이 된다.\n\n[관련 이벤트]\n오프닝 아티스트 토크\n일시: 2026년 12월 15일 10:10~\n장소: 교토부립 문화예술회관 2층 전시실\n※ 이벤트 상세 및 신청 방법은 공식 홈페이지에서 확인해 주시기 바랍니다."
+        },
+        "en": {
+          "title": "\"KANSHŌ: The Generation of Form and Its Expansion Beyond Form\"",
+          "description": "Held in Shanghai in 2016, \"Kanshin (Contemplation of the Mind)\", and in Kyoto in May 2026, \"Kanshō (Contemplation)\". Carrying on this ideological lineage, \"Kansɦō (Contemplation of Form)\" marks the final chapter of a decade-long exploration into \"contemplation\" within Eastern aesthetics. Based ideologically on the *Heart Sutra*, \"Kanshin\" involves looking inward at oneself and cultivating the mind. \"Kanshō\" re-examines the relationship between the self and the world. Building upon these, \"Kansɦō\" starts from concrete objects to explore the meanings and essence lying beneath visible forms. In this exhibition, 20 artists from diverse cultural backgrounds re-examine the relationships between physical objects and spirit, form and essence, and the visible and invisible through various expressions such as ink wash painting, calligraphy, painting, photography, sculpture, ceramics, installation art, and accessories. While respecting the originality of each individual expression, the exhibition opens a space where different cultures and artistic views meet, deepen mutual understanding, and inspire one another. On December 15, the opening day of the exhibition, a gallery walk and artist talk by the participating artists will be held. This exhibition serves as the conceptual starting point for the \"SHŌGAI Exhibition: Kyoto International Art Exchange Exhibition\", scheduled to be held at the Kyoto City Kyocera Museum of Art in 2027.\n\n[Related Event]\nOpening Artist Talk\nDate and Time: December 15, 2026, from 10:10\nVenue: Kyoto Prefectural Culture and Arts Centre, 2nd Floor Exhibition Room\n* Please check the official website for event details and application methods."
+        }
+      },
+      "poster_image_url": "https://cdn.prod.tabdev.net/asset_files/uploaded/2026-12/03423f08/aebf9707-fdfd-4149-bdc8-70c88cb933bf.jpg",
+      "description": "2016年に上海で開催された「観心」、2026年5月に京都で開催された「観照」。その思想的系譜を継ぐ「観象」は、東洋美学における「観」をめぐる10年間の探究の最終章にあたる。『般若心経』を思想的基盤とし、自己の内面を見つめ、心を修める「観心」。自己と世界との関係を見つめ直す「観照」。そして「観象」は、具体的な事物を起点に、目に見える形の奥にある意味や本質を探究する。本展では、異なる文化的背景を持つ20名の作家が、水墨、書、絵画、写真、彫刻、陶芸、インスタレーション、装身具などの多様な表現を通して、物象と精神、形式と本質、可視と不可視の関係を問い直す。個々の表現の独自性を尊重しながら、異なる文化や芸術観が出会い、互いに理解を深め、刺激を受ける場をひらく。会期初日の12月15日には、作家による作品解説とアーティストトークを開催する。本展は、2027年に京都市京セラ美術館で開催予定の「象外展 SHŌGAI ― 京都国際芸術交流展」の思想的な起点となる。\n\n[関連イベント]\nオープニング・アーティストトーク\n日時: 2026年12月15日10:10〜\n会場: 京都府立文化芸術会館 2階展示室\n※イベント詳細・お申し込み方法は公式ホームページよりご確認ください。",
+      "medium": "photo",
+      "exhibition_type": "group",
+      "genre_tags": [],
+      "fee_type": "free",
+      "price_min": null,
+      "price_max": null,
+      "start_date": "2026-12-15",
+      "end_date": "2026-12-20",
+      "status": "upcoming",
+      "open_hours": null,
+      "venue": {
+        "id": "0cb797dc747f",
+        "name": "京都府立芸術文化会館",
+        "lang": "ja",
+        "tr": {
+          "ko": {
+            "name": "교토부립예술문화회관"
+          },
+          "en": {
+            "name": "Kyoto Prefectural Hall of Arts and Culture"
+          }
+        },
+        "region": "京都府",
+        "district": null,
+        "lat": 35.023240575842195,
+        "lng": 135.7687187754631
+      },
+      "artists": [
+        {
+          "id": "5c164a39b9b7",
+          "name": "上田普",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "우에다 아스시"
+            },
+            "en": {
+              "name": "Atsushi Ueda"
+            }
+          }
+        },
+        {
+          "id": "3e716e1f4685",
+          "name": "王純杰",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "왕춘제"
+            },
+            "en": {
+              "name": "Wang Chunjie"
+            }
+          }
+        },
+        {
+          "id": "2eb78544b59f",
+          "name": "王天徳",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "왕톈더"
+            },
+            "en": {
+              "name": "Wang Tiande"
+            }
+          }
+        },
+        {
+          "id": "7ceca933be63",
+          "name": "郝方圓",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "하오팡위안"
+            },
+            "en": {
+              "name": "Hao Fangyuan"
+            }
+          }
+        },
+        {
+          "id": "700606f9cdea",
+          "name": "Christine Flint Sato",
+          "lang": "en",
+          "tr": {
+            "ko": {
+              "name": "크리스틴 플린트 사토"
+            },
+            "ja": {
+              "name": "クリスティン・フリント・サトウ"
+            }
+          }
+        },
+        {
+          "id": "63bf3a567191",
+          "name": "黄欣",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "황신"
+            },
+            "en": {
+              "name": "Huang Xin"
+            }
+          }
+        },
+        {
+          "id": "e0172dabbb16",
+          "name": "栄利秋",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "에이리슈"
+            },
+            "en": {
+              "name": "Eiji Eitoku"
+            }
+          }
+        },
+        {
+          "id": "22566f46248a",
+          "name": "周潔",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "저우제"
+            },
+            "en": {
+              "name": "Zhou Jie"
+            }
+          }
+        },
+        {
+          "id": "266e549e2707",
+          "name": "張愛東",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "장아이동"
+            },
+            "en": {
+              "name": "Zhang Aidong"
+            }
+          }
+        },
+        {
+          "id": "d6ca9e75dc46",
+          "name": "陳小虎",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "천샤오후"
+            },
+            "en": {
+              "name": "Chen Xiaohu"
+            }
+          }
+        },
+        {
+          "id": "a8cfb04bb5df",
+          "name": "鄭宏瑋",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "정훙웨이"
+            },
+            "en": {
+              "name": "Zheng Hongwei"
+            }
+          }
+        },
+        {
+          "id": "c058314cde22",
+          "name": "翟建群",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "자이젠췬"
+            },
+            "en": {
+              "name": "Zhai Jianqun"
+            }
+          }
+        },
+        {
+          "id": "25143eb2fb1c",
+          "name": "中村七海",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "나카무라 나나미"
+            },
+            "en": {
+              "name": "Nanami Nakamura"
+            }
+          }
+        },
+        {
+          "id": "bfa49ef16e18",
+          "name": "東山千隼",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "히가시야마 치하야"
+            },
+            "en": {
+              "name": "Chihaya Higashiyama"
+            }
+          }
+        },
+        {
+          "id": "2642c021a90a",
+          "name": "武藝",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "무게이"
+            },
+            "en": {
+              "name": "Wuyi"
+            }
+          }
+        },
+        {
+          "id": "58c34d7babc8",
+          "name": "水谷哲野",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "미즈타니 테츠야"
+            },
+            "en": {
+              "name": "Tetsuya Mizutani"
+            }
+          }
+        },
+        {
+          "id": "0d1fdc5e31ed",
+          "name": "水本智久",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "미즈모토 토모히사"
+            },
+            "en": {
+              "name": "Tomohisa Mizumoto"
+            }
+          }
+        },
+        {
+          "id": "c018d9592bfe",
+          "name": "山田実",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "야마다 미노루"
+            },
+            "en": {
+              "name": "Minoru Yamada"
+            }
+          }
+        },
+        {
+          "id": "f7e076e9542c",
+          "name": "羅暁冬",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "라샤오둥"
+            },
+            "en": {
+              "name": "Xiaodong Luo"
+            }
+          }
+        },
+        {
+          "id": "132359c25a2f",
+          "name": "李津",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "리지"
+            },
+            "en": {
+              "name": "Jin Li"
+            }
+          }
+        }
+      ],
+      "source_url": "https://www.tokyoartbeat.com/events/-/Kansho/kyoto-prefectural-center-for-arts-and-culture/2026-12-15",
+      "featured": false,
+      "popularity_score": null
+    },
+    {
+      "id": "465ee9761d00",
+      "source": "tokyo_art_beat",
+      "title": "岸本絢 「Behind Motherhood」",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "title": "기시모토 아야 「Behind Motherhood」",
+          "description": "일본에서는 여성에게는 태어날 때부터 모성본능이 갖추어져 있다는 '모성신화'가 오랫동안 믿어져 왔다. 또한 고도경제성장기에는 어머니는 아이가 세 살이 될 때까지 가사·육아에 전념해야 한다는 '세 살 아이 신화'가 퍼져, 어머니의 자기희생과 아이에 대한 헌신이 미덕으로 칭송되어 왔다. 이러한 신화에는 과학적 근거가 없다고 여겨짐에도 불구하고, 자신을 희생하여 아이에게 헌신하는 어머니야말로 이상적이라는 규범은 사회 구조 속에 뿌리 깊게 남아있을 뿐만 아니라 어머니 자신의 의식에도 내면화되고 있다. 즉, 사회가 이상적인 어머니상을 여성에게 요구하는 한편, 어머니들 자신도 그 이상을 자신의 것으로 받아들이고 재생산하고 있는 것이다. 그리고 이 사회적 통념은 지금도 여성의 선택이나 신체, 커리어, 나아가 일상생활에까지 영향을 미치고 있다.\n빅토리아 시대, 영유아의 사진을 촬영할 때 어머니들은 시트나 커튼 그늘에 몸을 숨기고, 장시간 노출 동안 아이가 움직이지 않도록 지탱했다고 한다. 사진에 찍힌 아이의 등 뒤에는 모습을 감추면서도 분명히 거기에 존재하는 어머니의 모습이 있었다. 아이를 지탱하기 위해 불가결한 존재이면서도 사진 속에서는 자신의 존재를 지울 것을 요구받은 어머니들. 이 구도는 개인으로서의 자신을 '어머니'라는 역할 속에 매몰시키는 것을 기대받는 현대 어머니들의 모습과도 겹쳐진다.\n모성은 종종 자연스럽게 갖춰진 것, 혹은 스스로 선택한 정체성으로 여겨진다. 그러나 모성을 둘러싼 사회적 기대는 때로 여성의 선택지를 좁히고 그 삶의 방식을 규정한다. '어머니는 항상 아이를 최우선으로 해야 한다'는 사회 규범은 자기 자신을 최우선으로 하는 것을 이기적이고, 무책임하며, 혹은 어머니로서 부자연스러운 일처럼 느끼게 한다. 돌봄은 애정 표현인 동시에 사회에 의해 부과되는 의무가 될 수도 있는 것이다.\n본 작품에서는 사회가 '모성이란 어떠해야 하는가'를 계속 정의하는 가운데, 여성의 선택과 자기 인식, 그리고 이상적인 어머니상을 형성하는 '보이지 않는 구조'를 가시화하고자 시도한다. 시트 뒷면에 숨겨진 어머니들의 양가적인 감정에 주목하면서 사회 규범과 제도 속에서 구축되어 온 '모성'이라는 개념 그 자체에 질문을 던진다."
+        },
+        "en": {
+          "title": "Aya Kishimoto \"Behind Motherhood\"",
+          "description": "In Japan, the \"maternal myth\"—the belief that women are endowed with maternal instincts from birth—has long been believed. Furthermore, during the period of high economic growth, the \"three-year-old myth,\" which posited that mothers should dedicate themselves to housework and childcare until their children turn three, spread, and maternal self-sacrifice and devotion to children have been praised as virtues. Even though these myths are considered to have no scientific basis, the norm that an ideal mother is one who sacrifices herself and devotes herself to her children remains deeply rooted in social structures and continues to be internalized in the consciousness of mothers themselves. In other words, while society demands an ideal image of motherhood from women, mothers themselves accept and reproduce that ideal as their own. And this social conventional wisdom still influences women's choices, bodies, careers, and even daily lives.\nDuring the Victorian era, when photographing infants and toddlers, mothers reportedly hid behind sheets or curtains to support their children so they wouldn't move during long exposures. Behind the child in the photograph was the figure of the mother, hiding yet undeniably present there. Mothers who were essential to supporting the child, yet were asked to erase their own existence within the photograph. This composition overlaps with the image of modern mothers, who are expected to bury their individual selves within the role of the \"mother.\"\nMotherhood is often perceived as something natural or as a self-chosen identity. However, social expectations surrounding motherhood sometimes narrow women's choices and dictate their way of living. The social norm that \"mothers should always put their children first\" makes prioritizing oneself feel selfish, irresponsible, or unnatural as a mother. Care can be an expression of affection as well as an obligation imposed by society.\nIn this work, as society continues to define \"what motherhood should be,\" an attempt is made to visualize the \"invisible structures\" that shape women's choices, self-awareness, and the ideal image of a mother. While turning attention to the ambivalent emotions of mothers hidden behind the sheets, it poses questions about the very concept of \"motherhood\" constructed within social norms and systems."
+        }
+      },
+      "poster_image_url": "https://cdn.prod.tabdev.net/asset_files/uploaded/2026-12/e15e7319/fd0cd117-0b8e-46c2-b606-82840d07d0fb.png",
+      "description": "日本では、女性には生まれながらにして母性本能が備わっているとする「母性神話」が長く信じられてきた。また高度経済成長期には、母親は子どもが三歳になるまで家事・育児に専念すべきだとする「三歳児神話」が広まり、母の自己犠牲と子どもへの献身が美徳として称えられてきた。これらの神話には科学的根拠がないとされているにもかかわらず、自己を犠牲にして子どもに尽くす母親こそが理想的であるという規範は、社会構造の中に根強く残るだけでなく、母親自身の意識にも内面化され続けている。つまり、社会が理想の母親像を女性に求める一方で、母たち自身もまたその理想を自らのものとして受け入れ、再生産しているのだ。そして、この社会的な通念は今なお、女性の選択や身体、キャリア、さらには日々の暮らしにまで影響を及ぼしている。\nヴィクトリア朝時代、乳幼児の写真を撮影する際、母親たちはシーツやカーテンの陰に身を隠し、長時間露光の間、子どもが動かないよう支えていたという。写真に写る子どもの背後には、姿を隠しながらも確かにそこに存在する母親の姿があった。子どもを支えるために不可欠な存在でありながら、写真の中では自らの存在を消すことを求められた母たち。この構図は、個人としての自分を「母親」という役割の中に埋没させることを期待される、現代の母親たちの姿とも重なる。\n母性はしばしば、自然に備わったもの、あるいは自ら選び取ったアイデンティティとして捉えられる。しかし、母性を取り巻く社会的な期待は時に女性の選択肢を狭め、その生き方を規定する。「母親は常に子どもを最優先すべきだ」という社会規範は、自分自身を優先することを利己的、無責任、あるいは母親として不自然なことのように感じさせる。ケアは愛情表現であると同時に、社会によって課される義務にもなり得るのだ。\n本作品では、社会が「母性とはどうあるべきか」を定義し続ける中で、女性の選択や自己認識、そして理想の母親像を形づくる「見えない構造」を可視化しようと試みる。シーツの裏側に隠された母親たちのアンビバレントな感情に目を向けながら、社会規範や制度の中で構築されてきた「母性」という概念そのものに問いを投げかける。",
+      "medium": "photo",
+      "exhibition_type": "solo",
+      "genre_tags": [],
+      "fee_type": "free",
+      "price_min": null,
+      "price_max": null,
+      "start_date": "2026-12-11",
+      "end_date": "2026-12-24",
+      "status": "upcoming",
+      "open_hours": null,
+      "venue": {
+        "id": "fa66fa67ffb6",
+        "name": "ソニーイメージングギャラリー 銀座",
+        "lang": "ja",
+        "tr": {
+          "ko": {
+            "name": "소니 이미징 갤러리 긴자"
+          },
+          "en": {
+            "name": "Sony Imaging Gallery Ginza"
+          }
+        },
+        "region": "銀座、丸の内",
+        "district": null,
+        "lat": 35.67081410702651,
+        "lng": 139.76495499698825
+      },
+      "artists": [
+        {
+          "id": "38779dd73b0e",
+          "name": "岸本絢",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "기시모토 아야"
+            },
+            "en": {
+              "name": "Aya Kishimoto"
+            }
+          }
+        }
+      ],
+      "source_url": "https://www.tokyoartbeat.com/events/-/Aya-Kishimoto-Behind-Motherhood/61-AB7373/2026-12-11",
+      "featured": false,
+      "popularity_score": null
+    },
+    {
+      "id": "a3e111225b84",
+      "source": "tokyo_art_beat",
+      "title": "小池貴之 「誰そまたたき」",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "title": "고이케 다카유키 「누가 깜빡였나」"
+        },
+        "en": {
+          "title": "Takayuki Koike \"Who Blinks\""
+        }
+      },
+      "poster_image_url": "https://cdn.prod.tabdev.net/asset_files/uploaded/2026-12/4ee54518/29741461-683a-4754-ac2a-83575bda6631.jpg",
+      "description": null,
+      "medium": "mixed",
+      "exhibition_type": "solo",
+      "genre_tags": [],
+      "fee_type": "free",
+      "price_min": null,
+      "price_max": null,
+      "start_date": "2026-12-09",
+      "end_date": "2026-12-26",
+      "status": "upcoming",
+      "open_hours": null,
+      "venue": {
+        "id": "c22f91d83796",
+        "name": "S3 Gallery TOKYO",
+        "lang": "en",
+        "tr": {
+          "ko": {
+            "name": "S3 Gallery TOKYO"
+          },
+          "ja": {
+            "name": "S3 Gallery TOKYO"
+          }
+        },
+        "region": "東京：その他",
+        "district": null,
+        "lat": 35.72108244980195,
+        "lng": 139.7140683963299
+      },
+      "artists": [
+        {
+          "id": "768521ddef26",
+          "name": "小池貴之",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "고이케 다카유키"
+            },
+            "en": {
+              "name": "Takayuki Koike"
+            }
+          }
+        }
+      ],
+      "source_url": "https://www.tokyoartbeat.com/events/-/Kino-Koike-A-Nameless-Blink/s3-gallery-tokyo/2026-12-09",
       "featured": false,
       "popularity_score": null
     }
@@ -142235,6 +143571,69 @@
       "country": "JP",
       "lat": 35.08029747994738,
       "lng": 137.1517913802775,
+      "website": null
+    },
+    {
+      "id": "26661f64e0a9",
+      "name": "아트센터 고마",
+      "lang": "ko",
+      "tr": {
+        "en": {
+          "name": "Art Center Goma"
+        },
+        "ja": {
+          "name": "アートセンター ゴマ"
+        }
+      },
+      "venue_type": "convention",
+      "region": "충남",
+      "district": null,
+      "address": null,
+      "country": "KR",
+      "lat": 36.4665898889423,
+      "lng": 127.107571617433,
+      "website": null
+    },
+    {
+      "id": "887dd95c5fd1",
+      "name": "사상문화원",
+      "lang": "ko",
+      "tr": {
+        "en": {
+          "name": "Sasang Cultural Center"
+        },
+        "ja": {
+          "name": "사상문화원"
+        }
+      },
+      "venue_type": "other",
+      "region": "부산",
+      "district": null,
+      "address": null,
+      "country": "KR",
+      "lat": 35.1472944498152,
+      "lng": 128.994905256961,
+      "website": null
+    },
+    {
+      "id": "0cb797dc747f",
+      "name": "京都府立芸術文化会館",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "교토부립예술문화회관"
+        },
+        "en": {
+          "name": "Kyoto Prefectural Hall of Arts and Culture"
+        }
+      },
+      "venue_type": "other",
+      "region": "京都府",
+      "district": null,
+      "address": null,
+      "country": "JP",
+      "lat": 35.023240575842195,
+      "lng": 135.7687187754631,
       "website": null
     }
   ],
@@ -180612,6 +182011,760 @@
         },
         "en": {
           "name": "The Last Resort"
+        }
+      }
+    },
+    {
+      "id": "bd76ca8d9e1a",
+      "name": "浜田惟寛",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "하마다 유이칸"
+        },
+        "en": {
+          "name": "Yuikan Hamada"
+        }
+      }
+    },
+    {
+      "id": "551ea51bb526",
+      "name": "浅野友理子",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "아사노 유리코"
+        },
+        "en": {
+          "name": "Yuriko Asano"
+        }
+      }
+    },
+    {
+      "id": "374bcb378891",
+      "name": "伊山桂",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "이야마 게이"
+        },
+        "en": {
+          "name": "Kei Iyama"
+        }
+      }
+    },
+    {
+      "id": "50f467eee284",
+      "name": "岩渕俊彦",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "이와부치 도시히코"
+        },
+        "en": {
+          "name": "Toshihiko Iwabuchi"
+        }
+      }
+    },
+    {
+      "id": "c52931c587fc",
+      "name": "oyasmur",
+      "lang": "en",
+      "tr": {
+        "ko": {
+          "name": "오야스무르"
+        },
+        "ja": {
+          "name": "oyasmur"
+        }
+      }
+    },
+    {
+      "id": "a3d109517771",
+      "name": "辛遊理",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "신 유리"
+        },
+        "en": {
+          "name": "Yuri Shin"
+        }
+      }
+    },
+    {
+      "id": "9162f4637100",
+      "name": "菅野麻衣子",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "간노 마이코"
+        },
+        "en": {
+          "name": "Maiko Kanno"
+        }
+      }
+    },
+    {
+      "id": "8387109f9dba",
+      "name": "草彅裕",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "쿠사나기 유"
+        },
+        "en": {
+          "name": "Yutaka Kusanagi"
+        }
+      }
+    },
+    {
+      "id": "3644ff6fd5c9",
+      "name": "小林知世",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "고바야시 토모요"
+        },
+        "en": {
+          "name": "Tomoyo Kobayashi"
+        }
+      }
+    },
+    {
+      "id": "642c8a950d98",
+      "name": "是恒さくら",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "고레츠네 사쿠라"
+        },
+        "en": {
+          "name": "Sakura Koretsune"
+        }
+      }
+    },
+    {
+      "id": "c52c120ad639",
+      "name": "佐竹真紀子",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "사타케 마키코"
+        },
+        "en": {
+          "name": "Makiko Satake"
+        }
+      }
+    },
+    {
+      "id": "6f3bf73e4860",
+      "name": "佐野美里",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "사노 미사토"
+        },
+        "en": {
+          "name": "Misato Sano"
+        }
+      }
+    },
+    {
+      "id": "7bca9a074f81",
+      "name": "鈴木研作",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "스즈키 겐사쿠"
+        },
+        "en": {
+          "name": "Kensaku Suzuki"
+        }
+      }
+    },
+    {
+      "id": "67e32e2d78eb",
+      "name": "髙田幸平",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "다카다 고헤이"
+        },
+        "en": {
+          "name": "Kohei Takada"
+        }
+      }
+    },
+    {
+      "id": "e4c4a2a3e60a",
+      "name": "髙橋克圭",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "다카하시 가쓰요시"
+        },
+        "en": {
+          "name": "Katsuyoshi Takahashi"
+        }
+      }
+    },
+    {
+      "id": "7d9ea8eda59d",
+      "name": "ちばさなえ",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "지바 사나에"
+        },
+        "en": {
+          "name": "Sanae Chiba"
+        }
+      }
+    },
+    {
+      "id": "a5e4706169f2",
+      "name": "千葉奈穂子",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "지요바 나호코"
+        },
+        "en": {
+          "name": "Nahoko Chiba"
+        }
+      }
+    },
+    {
+      "id": "70a41c2e7588",
+      "name": "出町隼人",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "데마치 하야토"
+        },
+        "en": {
+          "name": "Hayato Demachi"
+        }
+      }
+    },
+    {
+      "id": "62c591e8061c",
+      "name": "中嶋幸治",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "나카지마 고지"
+        },
+        "en": {
+          "name": "Koji Nakajima"
+        }
+      }
+    },
+    {
+      "id": "0e02884871e2",
+      "name": "ナガバサヨ",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "나가바 사요"
+        },
+        "en": {
+          "name": "Sayo Nagaba"
+        }
+      }
+    },
+    {
+      "id": "d7224c01c3ef",
+      "name": "根本裕子",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "네모토 유코"
+        },
+        "en": {
+          "name": "Yuko Nemoto"
+        }
+      }
+    },
+    {
+      "id": "facb52aa6449",
+      "name": "長谷川誠",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "하세가와 마코토"
+        },
+        "en": {
+          "name": "Makoto Hasegawa"
+        }
+      }
+    },
+    {
+      "id": "65e9e27868fd",
+      "name": "樋口佳絵",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "히구치 카에"
+        },
+        "en": {
+          "name": "Kae Higuchi"
+        }
+      }
+    },
+    {
+      "id": "bfb48d8758e0",
+      "name": "福田紗也佳",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "후쿠다 사야카"
+        },
+        "en": {
+          "name": "Sayaka Fukuda"
+        }
+      }
+    },
+    {
+      "id": "5b3140bd9bb7",
+      "name": "福田美里",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "후쿠다 미사토"
+        },
+        "en": {
+          "name": "Misato Fukuda"
+        }
+      }
+    },
+    {
+      "id": "6019be13b82f",
+      "name": "藤原美咲",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "후지와라 미사키"
+        },
+        "en": {
+          "name": "Misaki Fujiwara"
+        }
+      }
+    },
+    {
+      "id": "17a5aa8a0c9a",
+      "name": "ふるさかはるか",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "후루사카 하루카"
+        },
+        "en": {
+          "name": "Haruka Furusaka"
+        }
+      }
+    },
+    {
+      "id": "d15713291d73",
+      "name": "古田和子",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "후루타 가즈코"
+        },
+        "en": {
+          "name": "Kazuko Furuta"
+        }
+      }
+    },
+    {
+      "id": "4ca4b2f4883e",
+      "name": "増子博子",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "마시코 히로코"
+        },
+        "en": {
+          "name": "Hiroko Mashiko"
+        }
+      }
+    },
+    {
+      "id": "a7fc76591e1b",
+      "name": "松山隼",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "마쓰야마 하야토"
+        },
+        "en": {
+          "name": "Hayato Matsuyama"
+        }
+      }
+    },
+    {
+      "id": "6091369c23d7",
+      "name": "民佐穂",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "다미 사호"
+        },
+        "en": {
+          "name": "Saho Tami"
+        }
+      }
+    },
+    {
+      "id": "ecc0eec8b6e2",
+      "name": "森田梢",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "모리타 고즈에"
+        },
+        "en": {
+          "name": "Kozue Morita"
+        }
+      }
+    },
+    {
+      "id": "a4a6ef0ee59b",
+      "name": "森優",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "모리 유"
+        },
+        "en": {
+          "name": "Yu Mori"
+        }
+      }
+    },
+    {
+      "id": "328d619b20ec",
+      "name": "emiko",
+      "lang": "en",
+      "tr": {
+        "ko": {
+          "name": "에미코"
+        },
+        "ja": {
+          "name": "emiko"
+        }
+      }
+    },
+    {
+      "id": "20105206648a",
+      "name": "岡本涼子",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "오카모토 료코"
+        },
+        "en": {
+          "name": "Ryoko Okamoto"
+        }
+      }
+    },
+    {
+      "id": "4cc72beaa9c1",
+      "name": "Yasunobu Suzuki",
+      "lang": "en",
+      "tr": {
+        "ko": {
+          "name": "스즈키 야스노부"
+        },
+        "ja": {
+          "name": "Yasunobu Suzuki"
+        }
+      }
+    },
+    {
+      "id": "5c164a39b9b7",
+      "name": "上田普",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "우에다 아스시"
+        },
+        "en": {
+          "name": "Atsushi Ueda"
+        }
+      }
+    },
+    {
+      "id": "3e716e1f4685",
+      "name": "王純杰",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "왕춘제"
+        },
+        "en": {
+          "name": "Wang Chunjie"
+        }
+      }
+    },
+    {
+      "id": "2eb78544b59f",
+      "name": "王天徳",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "왕톈더"
+        },
+        "en": {
+          "name": "Wang Tiande"
+        }
+      }
+    },
+    {
+      "id": "7ceca933be63",
+      "name": "郝方圓",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "하오팡위안"
+        },
+        "en": {
+          "name": "Hao Fangyuan"
+        }
+      }
+    },
+    {
+      "id": "700606f9cdea",
+      "name": "Christine Flint Sato",
+      "lang": "en",
+      "tr": {
+        "ko": {
+          "name": "크리스틴 플린트 사토"
+        },
+        "ja": {
+          "name": "クリスティン・フリント・サトウ"
+        }
+      }
+    },
+    {
+      "id": "63bf3a567191",
+      "name": "黄欣",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "황신"
+        },
+        "en": {
+          "name": "Huang Xin"
+        }
+      }
+    },
+    {
+      "id": "e0172dabbb16",
+      "name": "栄利秋",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "에이리슈"
+        },
+        "en": {
+          "name": "Eiji Eitoku"
+        }
+      }
+    },
+    {
+      "id": "22566f46248a",
+      "name": "周潔",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "저우제"
+        },
+        "en": {
+          "name": "Zhou Jie"
+        }
+      }
+    },
+    {
+      "id": "266e549e2707",
+      "name": "張愛東",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "장아이동"
+        },
+        "en": {
+          "name": "Zhang Aidong"
+        }
+      }
+    },
+    {
+      "id": "d6ca9e75dc46",
+      "name": "陳小虎",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "천샤오후"
+        },
+        "en": {
+          "name": "Chen Xiaohu"
+        }
+      }
+    },
+    {
+      "id": "a8cfb04bb5df",
+      "name": "鄭宏瑋",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "정훙웨이"
+        },
+        "en": {
+          "name": "Zheng Hongwei"
+        }
+      }
+    },
+    {
+      "id": "c058314cde22",
+      "name": "翟建群",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "자이젠췬"
+        },
+        "en": {
+          "name": "Zhai Jianqun"
+        }
+      }
+    },
+    {
+      "id": "25143eb2fb1c",
+      "name": "中村七海",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "나카무라 나나미"
+        },
+        "en": {
+          "name": "Nanami Nakamura"
+        }
+      }
+    },
+    {
+      "id": "bfa49ef16e18",
+      "name": "東山千隼",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "히가시야마 치하야"
+        },
+        "en": {
+          "name": "Chihaya Higashiyama"
+        }
+      }
+    },
+    {
+      "id": "2642c021a90a",
+      "name": "武藝",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "무게이"
+        },
+        "en": {
+          "name": "Wuyi"
+        }
+      }
+    },
+    {
+      "id": "58c34d7babc8",
+      "name": "水谷哲野",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "미즈타니 테츠야"
+        },
+        "en": {
+          "name": "Tetsuya Mizutani"
+        }
+      }
+    },
+    {
+      "id": "0d1fdc5e31ed",
+      "name": "水本智久",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "미즈모토 토모히사"
+        },
+        "en": {
+          "name": "Tomohisa Mizumoto"
+        }
+      }
+    },
+    {
+      "id": "c018d9592bfe",
+      "name": "山田実",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "야마다 미노루"
+        },
+        "en": {
+          "name": "Minoru Yamada"
+        }
+      }
+    },
+    {
+      "id": "f7e076e9542c",
+      "name": "羅暁冬",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "라샤오둥"
+        },
+        "en": {
+          "name": "Xiaodong Luo"
+        }
+      }
+    },
+    {
+      "id": "132359c25a2f",
+      "name": "李津",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "리지"
+        },
+        "en": {
+          "name": "Jin Li"
+        }
+      }
+    },
+    {
+      "id": "38779dd73b0e",
+      "name": "岸本絢",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "기시모토 아야"
+        },
+        "en": {
+          "name": "Aya Kishimoto"
+        }
+      }
+    },
+    {
+      "id": "768521ddef26",
+      "name": "小池貴之",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "고이케 다카유키"
+        },
+        "en": {
+          "name": "Takayuki Koike"
         }
       }
     }
