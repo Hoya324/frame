@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T22:40:48.838253+00:00",
+  "generated_at": "2026-12-05T00:50:46.907083+00:00",
   "exhibitions": [
     {
       "id": "aa1868e0dbbf",
@@ -77655,7 +77655,7 @@
       "price_max": null,
       "start_date": "2026-12-04",
       "end_date": "2027-03-28",
-      "status": "upcoming",
+      "status": "ongoing",
       "open_hours": null,
       "venue": {
         "id": "00f5a140d354",
@@ -84659,7 +84659,7 @@
       "price_max": null,
       "start_date": "2026-10-03",
       "end_date": "2026-12-03",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "1efd2fe0449e",
@@ -109764,7 +109764,7 @@
       "price_max": null,
       "start_date": "2026-10-30",
       "end_date": "2026-12-03",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": "10:00－19:00（最終日は16:00まで、入館は終了10分前まで） 会期中無休",
       "venue": {
         "id": "d8d9c7e67b31",
@@ -116841,7 +116841,7 @@
       "price_max": null,
       "start_date": "2026-12-04",
       "end_date": "2026-12-27",
-      "status": "upcoming",
+      "status": "ongoing",
       "open_hours": null,
       "venue": {
         "id": "76373e5b77c3",
@@ -119555,7 +119555,7 @@
       "price_max": null,
       "start_date": "2026-11-20",
       "end_date": "2026-12-03",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "fa66fa67ffb6",
@@ -121596,7 +121596,7 @@
       "price_max": null,
       "start_date": "2026-11-28",
       "end_date": "2026-12-03",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "7a6765269871",
@@ -121722,7 +121722,7 @@
       "price_max": null,
       "start_date": "2026-12-04",
       "end_date": "2027-01-30",
-      "status": "upcoming",
+      "status": "ongoing",
       "open_hours": null,
       "venue": {
         "id": "020ae6e78a04",
@@ -121785,7 +121785,7 @@
       "price_max": null,
       "start_date": "2026-12-04",
       "end_date": "2026-12-26",
-      "status": "upcoming",
+      "status": "ongoing",
       "open_hours": null,
       "venue": {
         "id": "37f737766ac5",
@@ -121848,7 +121848,7 @@
       "price_max": null,
       "start_date": "2026-12-04",
       "end_date": "2026-12-16",
-      "status": "upcoming",
+      "status": "ongoing",
       "open_hours": null,
       "venue": {
         "id": "23129cff8bfd",
@@ -123569,7 +123569,7 @@
       "price_max": null,
       "start_date": "2026-12-04",
       "end_date": "2026-12-08",
-      "status": "upcoming",
+      "status": "ongoing",
       "open_hours": null,
       "venue": {
         "id": "b5a0a1a747b1",
@@ -123812,7 +123812,7 @@
       "price_max": null,
       "start_date": "2026-12-04",
       "end_date": "2026-12-19",
-      "status": "upcoming",
+      "status": "ongoing",
       "open_hours": null,
       "venue": {
         "id": "7a9e0bddeca6",
@@ -123987,7 +123987,7 @@
       "price_max": null,
       "start_date": "2026-12-04",
       "end_date": "2026-12-20",
-      "status": "upcoming",
+      "status": "ongoing",
       "open_hours": null,
       "venue": {
         "id": "fbfa913029fd",
@@ -124050,7 +124050,7 @@
       "price_max": null,
       "start_date": "2026-12-05",
       "end_date": "2026-12-26",
-      "status": "upcoming",
+      "status": "ongoing",
       "open_hours": null,
       "venue": {
         "id": "be10beff4319",
@@ -124627,7 +124627,7 @@
       "price_max": null,
       "start_date": "2026-12-04",
       "end_date": "2026-12-08",
-      "status": "upcoming",
+      "status": "ongoing",
       "open_hours": null,
       "venue": {
         "id": "ac97d40fd2bb",
@@ -125002,7 +125002,7 @@
         }
       },
       "poster_image_url": "https://image.kr.canon/pds/support/1796089802983_m53RKRP58X.jpg",
-      "description": "2007년에 시작하여 올해로 19회를 맞이한 미래작가상은 지금까지 75명의 수상자를 선정하였습니다.\n\n해를 거듭하며 청년 작가들의 등용문으로 자리매김했으며, 다수의 작가들은 국내외에서 활발한 작품활동을 이어가고 있습니다.\n\n2022년부터는 매체의 다양성을 반영하여 영상부문을 신설하였으며,\n\n최종 선정된 4인의 수상자는 10개월간의 작업기간을 통해 성장한 작업을 전시와 작품집으로 발표합니다.\n\n참여 작가: 권민혁, 김윤서, 송창환, 정인환\n\n마스터 튜터: 오형근\n\n주최 · 주관: 캐논코리아 · 박건희문화재단\n\n후원: 소울프린트",
+      "description": "2007년에 시작하여 올해로 19회를 맞이한 미래작가상은 지금까지 75명의 수상자를 선정하였습니다.\n\n해를 거듭하며 청년 작가들의 등용문으로 자리매김했으며, 다수의 작가들은 국내외에서 활발한 작품활동을 이어가고 있습니다.\n\n2022년부터는 매체의 다양성을 반영하여 영상부문을 신설하였으며,\n\n최종 선정된 4인의 수상자는 10개월간의 작업기간을 통해 성장한 작업을 전시와 작품집으로 발표합니다.\n\n참여 작가: 권민혁, 김윤서, 송창환, 정인환\n\n마스터 튜터: 오형근\n\n주최 · 주관: 캐논코리아 · 박건희문화재단\n\n후원: 소울프린트\n\n캐논 갤러리 인스타그램\n\nhttps://www.instagram.com/canon_gallery/",
       "medium": "video",
       "exhibition_type": "curated",
       "genre_tags": [],
@@ -125011,7 +125011,7 @@
       "price_max": null,
       "start_date": "2026-12-04",
       "end_date": "2026-12-17",
-      "status": "upcoming",
+      "status": "ongoing",
       "open_hours": null,
       "venue": {
         "id": "8bc60f268986",
@@ -125113,7 +125113,7 @@
           "description": "慰めが必要な私たち\nイ・スンファ個展\n2026.12.02(水)~12.07(月)\n11:00 -18:00\nギャラリーインデックス\nソウル市鍾路区仁寺洞ギル45, 3階"
         }
       },
-      "poster_image_url": "https://storage.googleapis.com/cr-resource/image/ed49522b808e2b35b83a8975a3dad0f7/galleryindex/650/8a6b0461133e30fc48f8ced7f622d037.jpg?_1796325737",
+      "poster_image_url": "https://storage.googleapis.com/cr-resource/image/ed49522b808e2b35b83a8975a3dad0f7/galleryindex/650/8a6b0461133e30fc48f8ced7f622d037.jpg?_1796431027",
       "description": "위로가 필요한 우리들이승화 개인전 2026.12.02(수)~12.07(월)11:00 -18:00갤러리 인덱스서울시 종로구 인사동길45, 3층",
       "medium": "photo",
       "exhibition_type": "solo",
@@ -125162,7 +125162,7 @@
           "description": "ソン・ヒョソプ個展\n固有名詞のための備忘録 1章\n2026.12.09(水)~12.14(月)\n11:00 -18:00\nopening 12.09 pm5\nギャラリーインデックス\nソウル市鍾路区仁寺洞ギル45, 3階"
         }
       },
-      "poster_image_url": "https://storage.googleapis.com/cr-resource/image/ed49522b808e2b35b83a8975a3dad0f7/galleryindex/650/8a6b0461133e30fc48f8ced7f622d037.jpg?_1796325739",
+      "poster_image_url": "https://storage.googleapis.com/cr-resource/image/ed49522b808e2b35b83a8975a3dad0f7/galleryindex/650/8a6b0461133e30fc48f8ced7f622d037.jpg?_1796431029",
       "description": "송효섭 개인전고유명사를 위한 비망록 1장2026.12.09(수)~12.14(월)11:00 -18:00opening 12.09 pm5갤러리 인덱스서울시 종로구 인사동길45, 3층",
       "medium": "photo",
       "exhibition_type": "curated",
@@ -127278,7 +127278,7 @@
       "price_max": null,
       "start_date": "2026-12-05",
       "end_date": "2026-12-20",
-      "status": "upcoming",
+      "status": "ongoing",
       "open_hours": null,
       "venue": {
         "id": "6a78dddfa275",
@@ -127831,7 +127831,7 @@
       "price_max": null,
       "start_date": "2026-12-05",
       "end_date": "2026-12-13",
-      "status": "upcoming",
+      "status": "ongoing",
       "open_hours": null,
       "venue": {
         "id": "ef5b4b3f1515",
@@ -128055,7 +128055,7 @@
       "price_max": null,
       "start_date": "2026-12-04",
       "end_date": "2026-12-10",
-      "status": "upcoming",
+      "status": "ongoing",
       "open_hours": null,
       "venue": {
         "id": "fa66fa67ffb6",
@@ -128155,7 +128155,7 @@
       "price_max": null,
       "start_date": "2026-12-05",
       "end_date": "2027-01-31",
-      "status": "upcoming",
+      "status": "ongoing",
       "open_hours": null,
       "venue": {
         "id": "25c597775aef",
@@ -128244,7 +128244,7 @@
       "price_max": null,
       "start_date": "2026-12-05",
       "end_date": "2027-01-23",
-      "status": "upcoming",
+      "status": "ongoing",
       "open_hours": null,
       "venue": {
         "id": "6e3525336260",
@@ -128307,7 +128307,7 @@
       "price_max": null,
       "start_date": "2026-12-04",
       "end_date": "2026-12-06",
-      "status": "upcoming",
+      "status": "ongoing",
       "open_hours": null,
       "venue": {
         "id": "41248cbfb51c",
@@ -128486,7 +128486,7 @@
       "price_max": null,
       "start_date": "2026-12-04",
       "end_date": "2026-12-17",
-      "status": "upcoming",
+      "status": "ongoing",
       "open_hours": "10:00－19:00（最終日は16:00まで、入館は終了10分前まで） 会期中無休",
       "venue": {
         "id": "d8d9c7e67b31",
@@ -128792,7 +128792,7 @@
       "price_max": null,
       "start_date": "2026-12-05",
       "end_date": "2027-01-11",
-      "status": "upcoming",
+      "status": "ongoing",
       "open_hours": null,
       "venue": {
         "id": "a534fd8924ca",
@@ -129271,7 +129271,7 @@
       "price_max": null,
       "start_date": "2026-12-05",
       "end_date": "2026-12-13",
-      "status": "upcoming",
+      "status": "ongoing",
       "open_hours": null,
       "venue": {
         "id": "f46b9eafe809",
@@ -129792,6 +129792,207 @@
         }
       ],
       "source_url": "https://www.tokyoartbeat.com/events/-/Kino-Koike-A-Nameless-Blink/s3-gallery-tokyo/2026-12-09",
+      "featured": false,
+      "popularity_score": null
+    },
+    {
+      "id": "d6fdc587e2a4",
+      "source": "acc",
+      "title": "2026 ACC-지역 연계 프로그램 《동행: 마음으로 보는 풍경 》",
+      "lang": "ko",
+      "tr": {
+        "en": {
+          "title": "2026 ACC-Regional Network Program 《Companion: Landscapes Seen with the Heart》",
+          "description": "2026 ACC-Regional Network Program: Visually Impaired Photography Club 'Imagination Club' Exhibition, Companion: Landscapes Seen with the Heart. The photography club 'Imagination Club' is a group where visually impaired and sighted individuals record the world through photography, formed in 2015 following smartphone literacy training for individuals with disabilities by the Gwangju Association of the Visually Impaired. Members believe that photography is not merely an image captured by the eyes, but an art completed by adding various senses and imagination such as sound, smell, and touch, and they have captured the landscapes and daily lives they discovered together. This exhibition, 〈Companion (同行): Landscapes Seen with the Heart〉, is a precious occasion showcasing through photographs the stories of moments captured as visually impaired individuals and volunteers paired up and walked side by side. Through the exhibition, we hope you will rethink the meaning of 'seeing' and discover the values of 'coexistence'—living together—and 'hope' connecting one another through the companionship shared beyond differences. Participating Members: Kang Geum-ja, Kang Dong-hee, Kim Min-ho, Kim Jeong-rye, Kim Jun, Kim Ji-hoon, Kim Hyun-gyun, Nam Gi-jung, No Dong-ju, Park Rae-yoon, Park Sun-young, Park Soon-ae, Seo Ha-neul, Song Sang-hoon, Shin Jung-sook, Eo Jae-won, O Gyu-dong, Lee Jae-hwa, Lee Jong-nam, Jeong Byeong-yong, Jeong Jong-rye, Jo Seong-baek, Choi Seon-beom, Choi Se-myeong, Hwang Min-woo"
+        },
+        "ja": {
+          "title": "2026 ACC-地域連携プログラム 《同行：心で見つめる風景 》",
+          "description": "2026 ACC-地域連携プログラム 視覚障害者同好会「想像クラブ」写真展 同行：心で見つめる風景 写真同好会「想像クラブ」は、視覚障害者と健常者が写真で世界を記録する集まりで、2015年の光州視覚障害者連合会による障害者向けスマートフォン情報化教育をきっかけに結成されました。会員たちは、写真が目で捉えるだけのイメージではなく、音、匂い、触覚など多様な感覚と想像力が加わって完成する芸術であると信じ、自分たちがともに発見した風景や日常を収めてきました。今回の展覧会〈同行：心で見つめる風景〉は、視覚障害者とボランティアがペアを組んで並んで歩きながら捉えた瞬間たちの物語を写真で伝える貴重な場です。展覧会を通じて「見る」ということの意味を改めて考え直し、互いの違いを超えてともに歩む同行から、共に生きる「共生」と互いをつなぐ「希望」の価値を発見していただければ幸いです。 参加会員：姜今子、姜東希、金敏鎬、金正礼、金準、金智勳、金賢均、南基中、労東柱、朴来潤、朴善英、朴順愛、徐天空、宋相勲、申貞淑、魚在元、呉奎東、李在華、李鍾南、鄭炳用、鄭鍾礼、趙成白、崔善範、崔世銘、黄敏宇"
+        }
+      },
+      "poster_image_url": "https://www.acc.go.kr/resources/upload/2397/20261120150457_331544864.jpg",
+      "description": "2026 ACC-지역 연계 프로그램 시각장애인 동호회 '상상클럽' 사진전 동행: 마음으로 보는 풍경 사진동호회 '상상클럽'은 시각장애인과 비장애인이 사진으로 세상을 기록하는 모임으로, 2015년 광주시각장애인연합회의 장애인 대상 스마트폰 정보화 교육을 계기로 만들어졌습니다. 회원들은 사진이 눈으로만 담아내는 이미지가 아니라, 소리, 냄새, 촉각 등 다양한 감각과 상상력이 더해져 완성되는 예술이라고 믿으며, 이들이 함께 발견한 풍경과 일상을 담아왔습니다. 이번 전시 〈동행(同行): 마음으로 보는 풍경〉은 시각장애인과 자원봉사자들이 짝을 이루어 나란히 걸으며 포착해 본 순간들의 이야기를 사진으로 보여주는 소중한 자리입니다. 전시를 통해 '본다'는 것의 의미를 새롭게 생각해 보고, 서로의 차이를 넘어 함께 하는 동행으로부터 더불어 사는 '공존'과 서로를 잇는 '희망'의 가치를 발견해 보시길 바랍니다. 참여회원 강금자 강동희 김민호 김정례 김 준 김지훈 김현균 남기중 노동주 박래윤 박선영 박순애 서하늘 송상훈 신정숙 어재원 오규동 이재화 이종남 정병용 정종례 조성백 최선범 최세명 황민우",
+      "medium": "photo",
+      "exhibition_type": "curated",
+      "genre_tags": [],
+      "fee_type": "free",
+      "price_min": null,
+      "price_max": null,
+      "start_date": "2026-12-04",
+      "end_date": "2026-12-13",
+      "status": "ongoing",
+      "open_hours": null,
+      "venue": {
+        "id": "d2e95c70b2bc",
+        "name": "국립아시아문화전당",
+        "lang": "ko",
+        "tr": {
+          "en": {
+            "name": "National Asia Culture Center"
+          },
+          "ja": {
+            "name": "国立アジア文化殿堂"
+          }
+        },
+        "region": "광주",
+        "district": null,
+        "lat": 35.147057304165,
+        "lng": 126.92003143495
+      },
+      "artists": [],
+      "source_url": "https://www.acc.go.kr/main/exhibition.do?PID=0202&action=Read&bnkey=EM_0000010352",
+      "featured": false,
+      "popularity_score": null
+    },
+    {
+      "id": "80102bfce448",
+      "source": "tokyo_art_beat",
+      "title": "「視野の場｜本を解体する 鈴木萌・石黒萌子 一冊に至る思考と試行錯誤」",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "title": "「시야의 장｜책 해체하기 스즈키 모에·이시구로 모코: 한 권에 이르는 사고와 시행착오」",
+          "description": "한 권의 책이 형태로 만들어지기까지는 사진의 선택과 배열, 판형, 종이, 인쇄, 제본에 이르기까지 수많은 판단이 따른다. 그 하나하나는 작가가 포착한 것을 어떻게 타인에게 전달할 것인가라는 질문과 연결되어 있다. 2026년 11월, 스즈키 모에는 작품 《Aabuku》로 루이 로들레르 재단 'Thinking Sustainability Prize'를, 이시구로 모코는 《Notation(s)》로 'Paris Photo–Aperture PhotoBook Awards'의 'First PhotoBook Prize'를 수상했다. 리마인더스 포토그래피 스트롱홀드(RPS)의 큐레이터 고토 유미는 두 책의 제작에 관여하고, RPS를 통해 아티스트 북으로서의 유통도 담당했다. 두 책 모두 현재는 판매가 종료되었다. 본전은 파리에서의 두 사람의 수상을 축하하고, 각 책을 성립시킨 사고와 시행착오를 소개한다.\n\n스즈키는 오키나와의 PFAS 오염과 사람들의 기억을, 이시구로는 일상의 풍경에서 생겨나는 감각과 상상을 출발점으로 삼고 있다. 서로 다른 것을 응시하는 두 사람은 사진에 언어와 자료, 도형을 결합하고, 페이지를 넘기거나 종이를 만지는 행위를 통해 독자가 작품에 관여하는 방법을 모색해 왔다. 독자과의 관계를 고민하는 가운데 내용과 책의 형태는 함께 변화해 왔다. 전시장에는 초기 더미부터 완성된 아티스트 북까지, 노트, 시험 인쇄, 단편적인 실험 및 채택되지 않은 시안이 함께 전시된다. 만들고 확인하고 재조합하며 때로는 되돌아간다. 그 과정에 있는 방황과 판단도 한 권의 책을 이해하기 위한 단서로서 제시한다. '시야의 장'은 작품을 낳는 사고와 제작의 과정을 공유하고, 제작자와 관람자가 함께 표현을 고민하는 시리즈이다. 본전은 두 사람의 책을 해체하고 완성에 이르는 변천을 더듬어 감으로써 그 선택과 판단에 접해본다. 완성된 한 권과 그 이전에 있던 것들을 대조하며 왜 이 형태가 선택되었는지, 다른 형태라면 무엇이 달라지는지를 함께 고민한다. 제작을 둘러싼 대화를 통해 사진과 책을 둘러싼 각자의 시야를 넓힌다."
+        },
+        "en": {
+          "title": "\"The Field of Vision | Deconstructing the Book: Moe Suzuki and Moko Ishiguro — Thinking and Trial and Error Toward a Single Volume\"",
+          "description": "From the moment a single book takes physical form—encompassing the selection and arrangement of photographs, format, paper, printing, and binding—numerous decisions are involved. Each and every one of these is tied to the question of how to convey what the artist has captured to others. In November 2026, Moe Suzuki won the Louis Roederer Foundation's Thinking Sustainability Prize for her work \"Aabuku,\" and Moko Ishiguro won the First PhotoBook Prize at the Paris Photo–Aperture PhotoBook Awards for her work \"Notation(s).\" Reminders Photography Stronghold (RPS) curator Yumi Goto was involved in the production of both books and also handled their distribution as artist books through RPS. Both are currently out of print. This exhibition celebrates their dual victories in Paris and introduces the thinking and trial and error that brought each book into existence.\n\nSuzuki takes Okinawa's PFAS contamination and people's memories as her starting point, while Ishiguro begins from the sensations and imaginations arising from everyday landscapes. Gazing at different subjects, the two have explored ways for readers to engage with their works by combining photographs with words, documents, and graphics, and through the acts of turning pages and touching paper. While considering their relationship with the reader, both the content and the form of the books have evolved. On display are everything from early dummies to completed artist books, alongside notebooks, test prints, fragmentary experiments, and discarded proposals. They make, check, rearrange, and sometimes retrace their steps. The hesitation and judgments along the way are also presented as clues to understanding a single book. \"The Field of Vision\" is a series where the thoughts and production processes behind creating works are shared, allowing creators and viewers to think about expression together. By deconstructing the two artists' books and tracing the transition toward completion, this exhibition touches upon their choices and judgments. Comparing the finished volume with what came before it, visitors are invited to consider together why this specific form was chosen and what would change in another. Through dialogue surrounding production, respective horizons concerning photography and books are opened up."
+        }
+      },
+      "poster_image_url": "https://cdn.prod.tabdev.net/asset_files/uploaded/2026-12/0c7eebef/8adb5436-ec2d-49af-b37b-f8c478e22742.jpg",
+      "description": "一冊の本が形になるまでには、写真の選択や配列、判型、紙、印刷、綴じ方に至るまで、数多くの判断がある。その一つひとつは、作家が捉えたものを、どのように他者へ伝えるかという問いと結びついている。2026年11月、鈴木萌が作品『Aabuku』でルイ・ロデレール財団のThinking Sustainability Prizeを、石黒萌子の『Notation(s)』がParis Photo–Aperture PhotoBook AwardsのFirst PhotoBook Prizeを受賞した。リマインダーズフォトグラフィーストロングホールド（RPS）キュレーターの後藤由美は、両書の制作に関わり、RPSを通じてアーティストブックとしての流通も行った。いずれも現在は販売を終了している。本展では、パリでの二人の受賞を祝い、それぞれの本を成立させた思考と試行錯誤を紹介する。\n\n鈴木は沖縄のPFAS汚染と人々の記憶を、石黒は日常の風景から生じる感覚や想像を出発点としている。異なるものを見つめる二人は、写真に言葉や資料、図形を組み合わせ、ページを開くことや紙に触れることを通して、読者が作品に関わる方法を探ってきた。読者との関係を考えるなかで、内容と本のかたちはともに変化している。会場には、初期のダミーから完成したアーティストブックまでを、ノート、試し刷り、断片的な実験や採用しなかった案とともに並べる。作っては確かめ、組み替え、ときには立ち戻る。その途中にある迷いや判断も、一冊の本を理解するための手がかりとして提示する。「視野の場」は、作品を生み出す思考や制作の過程を共有し、作り手と見る人がともに表現を考えるシリーズである。本展では、二人の本を解体し、完成に至る変遷をたどることから、その選択や判断に触れていく。完成した一冊と、その手前にあるものを照らし合わせながら、なぜこの形が選ばれたのか、別の形では何が変わるのかを、ともに考える。制作をめぐる対話を通して、写真や本をめぐるそれぞれの視野をひらく。",
+      "medium": "photo",
+      "exhibition_type": "group",
+      "genre_tags": [],
+      "fee_type": "free",
+      "price_min": null,
+      "price_max": null,
+      "start_date": "2026-12-19",
+      "end_date": "2026-12-27",
+      "status": "upcoming",
+      "open_hours": null,
+      "venue": {
+        "id": "7af0a9a6cb0e",
+        "name": "REMINDERS PHOTOGRAPHY STRONGHOLD",
+        "lang": "en",
+        "tr": {
+          "ko": {
+            "name": "리마인더스 포토그래피 스트롱홀드"
+          },
+          "ja": {
+            "name": "リマインダーズ・フォトグラフィー・ストロングホールド"
+          }
+        },
+        "region": "東京：その他",
+        "district": null,
+        "lat": 35.7214015329193,
+        "lng": 139.8186604145112
+      },
+      "artists": [
+        {
+          "id": "a6179dfa88d2",
+          "name": "鈴木萌",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "스즈키 모에"
+            },
+            "en": {
+              "name": "Moe Suzuki"
+            }
+          }
+        },
+        {
+          "id": "2dbdef4bfb4e",
+          "name": "石黒萌子",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "이시구로 모에코"
+            },
+            "en": {
+              "name": "Moeko Ishiguro"
+            }
+          }
+        }
+      ],
+      "source_url": "https://www.tokyoartbeat.com/events/-/Field-of-Vision-Deconstructing-the-Book-Moe-Suzuki-and-Moeko-Ishiguro-The-Thinking-and-Experimentation-Behind-Two-Books-Exhibition/881-CD763/2026-12-19",
+      "featured": false,
+      "popularity_score": null
+    },
+    {
+      "id": "9786ac75695e",
+      "source": "tokyo_art_beat",
+      "title": "張康月 + 馬雪議 「Interlude-間奏」",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "title": "장캉위에 + 마쉐이 「Interlude-간주곡」",
+          "description": "본 전람회 '간주곡'은 장캉위에와 마쉐이 두 사람의 작품으로 구성된다. 두 사람은 미술 교육이라는 배경을 공유하면서도, 각기 다른 인생 경험을 통해 독자적인 시각 표현을 발전시켜 왔다. 두 사람은 같은 은사 밑에서 미술을 배운 후 각각 영국으로 유학했다. 사진을 공통된 출발점으로 삼아 기억과 경험, 지각을 끊임없이 질문하며 자기 자신과 세계의 관계를 재포착하고 있다. 장캉위에는 《Joints and Marrow》에서 성경에 등장하는 관절과 골수의 비유를 단서 삼아, 창작을 인생의 경험과 내면의 감정을 잇는 매개체로 위치시킨다. 이 작품은 시각적 일기의 형태를 띠며 지난 4년간의 삶과 제작을 되돌아본다. 사진을 비롯한 다양한 매체를 통해 오랫동안 언어로 표현되지 않았던 경험에 새로운 형태를 부여해 나간다. 기억과 현실, 침묵과 표현의 경계에서 상실과 자기 수용의 연결고리를 다시 바라보는 시도이다.\n\n한편 마쉐이는 《Upward Thorns (양자)》에서 사진 콜라주를 주요 기법으로 삼아 개인적 경험, 건축, 일상의 풍경, 자연계의 유기적 형태로부터 시각적 요소를 추출해 낸다. 이미지의 선택, 단편화, 재구성은 축적해 온 경험과 시각적 판단에 뿌리를 두는 동시에, 자신의 지각 양상을 끊임없이 질문하는 작업이기도 하다. 동식물의 형태는 자기 자신의 메타포로서 원래의 맥락에서 분리되고, 단편화와 재라 구성을 거쳐 새로운 관계 속에 놓임으로써 또 다른 존재 방식을 획득한다. 콜라주는 자신을 다시 붙잡고, 자기 자신과 세계의 관계를 이해하기 위한 방법이 된다. '간주곡'이란 두 개의 독립된 창작의 길이 지금 이 자리에서 만나는 일순간이다. 과거의 경험은 되돌아보고, 해독되고, 재조합되는 과정 속에서 새로운 자아의 형태 만들기에 동참하게 된다. 두 가지 예술 실천은 각자의 리듬을 유지한 채 나란히 배치됨으로써 서로 대화를 나눈다. 본 전람회가 보여주는 것은 완결된 이야기가 아니다. 인생과 제작의 도중에 여전히 이어지고 있는 한순간의 단편들이다."
+        },
+        "en": {
+          "title": "Zhang Kangyue + Ma Xueyi \"Interlude\"",
+          "description": "This exhibition, \"Interlude,\" is composed of works by two artists, Zhang Kangyue and Ma Xueyi. Sharing a background in art education, the two have cultivated their own unique visual expressions through distinct life experiences. They studied art under the same mentor and subsequently both went to study abroad in the United Kingdom. Using photography as a common starting point, they continuously question memory, experience, and perception, recapturing the relationship between the self and the world. In \"Joints and Marrow,\" Zhang Kangyue takes the biblical metaphor of joints and marrow as a clue, positioning creation as a medium connecting life experiences and inner emotions. Taking the form of a visual diary, the work looks back on the past four years of living and making. Through various media including photography, she gives new form to experiences that have long remained unexpressed in words. It is an attempt to re-examine the connection between loss and self-acceptance on the boundaries of memory and reality, silence and expression.\n\nMeanwhile, in \"Upward Thorns,\" Ma Xueyi primarily employs photographic collage to extract visual elements from personal experiences, architecture, everyday landscapes, and the organic forms of the natural world. The selection, fragmentation, and reconfiguration of images are rooted in accumulated experience and visual judgment, while simultaneously serving as an ongoing inquiry into the nature of her own perception. Animal and plant forms act as metaphors for the self, detached from their original context and placed into new relationships through fragmentation and reconfiguration, thereby acquiring another mode of existence. Collage becomes a method to re-grasp the self and understand the relationship between the self and the world. An \"interlude\" is a fleeting moment where two independent paths of creation meet in the here and now. Past experiences, as they are reflected upon, deciphered, and reassembled, participate in shaping a new self. The two artistic practices maintain their own rhythms while conversing with one another by being placed side by side. What this exhibition presents is not a completed story, but fragments of a moment still ongoing amidst the journey of life and creation."
+        }
+      },
+      "poster_image_url": "https://cdn.prod.tabdev.net/asset_files/uploaded/2026-12/17aa737e/beef619b-1fab-4e21-8405-8494fcbf7141.jpg",
+      "description": "本展「間奏」は、張康月と馬雪議の二人の作品によって構成される。二人は、美術教育の背景を共有しながら、それぞれ異なる人生経験を通して独自の視覚表現を育んできた。二人は同じ恩師のもとで美術を学び、その後それぞれ英国へ留学した。写真を共通の出発点に、記憶や経験、知覚を問いつづけ、自己と世界との関係を捉え直している。張康月は《Joints and Marrow》で、聖書に登場する関節と骨髄の比喩を手がかりに、創作を、人生の経験と内なる感情をつなぐ媒介として位置づける。作品は視覚的な日記のかたちをとり、過去四年間の暮らしと制作を振り返る。写真をはじめとするさまざまな媒体を通して、長く言葉にならなかった経験に新たなかたちを与えていく。記憶と現実、沈黙と表現のあわいで、喪失と自己受容のつながりを見つめ直す試みである。\n\n一方、馬雪議は《Upward Thorns（仰刺）》で、写真コラージュを主な手法とし、個人的な経験や建築、日常の風景、自然界の有機的なかたちから視覚的な要素を取り出す。イメージの選択、断片化、再構成は、積み重ねてきた経験と視覚的な判断に根ざすと同時に、自らの知覚のありようを問い続ける営みでもある。動植物のかたちは自己のメタファーとして、もとの文脈から切り離され、断片化と再構成を経て新たな関係のなかに置かれることで、別の存在のあり方を獲得する。コラージュは、自己を捉え直し、自己と世界との関係を理解するための方法となる。「間奏」とは、二つの独立した創作の道筋が、いまこの場で出会うひとときである。過去の経験は、振り返られ、読み解かれ、組み直されるなかで、新たな自己のかたちづくりに加わっていく。二つの芸術実践は、それぞれのリズムを保ちながら、並べて置かれることで言葉を交わし合う。本展が示すのは、完結した物語ではない。人生と制作の途上で、いまなお続いているひとときの断片である。",
+      "medium": "photo",
+      "exhibition_type": "group",
+      "genre_tags": [],
+      "fee_type": "free",
+      "price_min": null,
+      "price_max": null,
+      "start_date": "2026-12-09",
+      "end_date": "2026-12-13",
+      "status": "upcoming",
+      "open_hours": null,
+      "venue": {
+        "id": "993660bc4e6d",
+        "name": "Moon Gallery & Studio",
+        "lang": "en",
+        "tr": {
+          "ko": {
+            "name": "Moon Gallery & Studio"
+          },
+          "ja": {
+            "name": "Moon Gallery & Studio"
+          }
+        },
+        "region": "上野、谷中",
+        "district": null,
+        "lat": 35.7159769657921,
+        "lng": 139.78438448958397
+      },
+      "artists": [
+        {
+          "id": "77af789c1c5a",
+          "name": "張康月",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "장캉위"
+            },
+            "en": {
+              "name": "Zhang Kangyue"
+            }
+          }
+        },
+        {
+          "id": "1833e89ad30d",
+          "name": "馬雪議",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "마쉐이"
+            },
+            "en": {
+              "name": "Ma Xueyi"
+            }
+          }
+        }
+      ],
+      "source_url": "https://www.tokyoartbeat.com/events/-/Zhang-Kangyue-Ma-Xueyi-Interlude/moon-gallery-and-studio/2026-12-09",
       "featured": false,
       "popularity_score": null
     }
@@ -182765,6 +182966,45 @@
         },
         "en": {
           "name": "Takayuki Koike"
+        }
+      }
+    },
+    {
+      "id": "a6179dfa88d2",
+      "name": "鈴木萌",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "스즈키 모에"
+        },
+        "en": {
+          "name": "Moe Suzuki"
+        }
+      }
+    },
+    {
+      "id": "77af789c1c5a",
+      "name": "張康月",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "장캉위"
+        },
+        "en": {
+          "name": "Zhang Kangyue"
+        }
+      }
+    },
+    {
+      "id": "1833e89ad30d",
+      "name": "馬雪議",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "마쉐이"
+        },
+        "en": {
+          "name": "Ma Xueyi"
         }
       }
     }
