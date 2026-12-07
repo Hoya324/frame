@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T18:03:22.510452+00:00",
+  "generated_at": "2026-12-07T00:11:26.207621+00:00",
   "exhibitions": [
     {
       "id": "aa1868e0dbbf",
@@ -94053,7 +94053,7 @@
       "price_max": null,
       "start_date": "2026-10-17",
       "end_date": "2026-12-05",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "d5f4f4b14a25",
@@ -113708,7 +113708,7 @@
       "price_max": null,
       "start_date": "2026-11-30",
       "end_date": "2026-12-05",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "c14ca06b0c47",
@@ -114042,7 +114042,7 @@
       "price_max": null,
       "start_date": "2026-11-14",
       "end_date": "2026-12-05",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "50bfb163ce9a",
@@ -118214,7 +118214,7 @@
       "price_max": null,
       "start_date": "2026-11-30",
       "end_date": "2026-12-05",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "b421867c34c6",
@@ -121659,7 +121659,7 @@
       "price_max": null,
       "start_date": "2026-12-06",
       "end_date": "2026-12-20",
-      "status": "upcoming",
+      "status": "ongoing",
       "open_hours": null,
       "venue": {
         "id": "1f5735c11fa2",
@@ -122434,7 +122434,7 @@
       "price_max": null,
       "start_date": "2026-12-06",
       "end_date": "2026-12-12",
-      "status": "upcoming",
+      "status": "ongoing",
       "open_hours": null,
       "venue": {
         "id": "ef7b3b9fb87f",
@@ -125113,7 +125113,7 @@
           "description": "慰めが必要な私たち\nイ・スンファ個展\n2026.12.02(水)~12.07(月)\n11:00 -18:00\nギャラリーインデックス\nソウル市鍾路区仁寺洞ギル45, 3階"
         }
       },
-      "poster_image_url": "https://storage.googleapis.com/cr-resource/image/ed49522b808e2b35b83a8975a3dad0f7/galleryindex/650/8a6b0461133e30fc48f8ced7f622d037.jpg?_1796514683",
+      "poster_image_url": "https://storage.googleapis.com/cr-resource/image/ed49522b808e2b35b83a8975a3dad0f7/galleryindex/650/8a6b0461133e30fc48f8ced7f622d037.jpg?_1796601523",
       "description": "위로가 필요한 우리들이승화 개인전 2026.12.02(수)~12.07(월)11:00 -18:00갤러리 인덱스서울시 종로구 인사동길45, 3층",
       "medium": "photo",
       "exhibition_type": "solo",
@@ -125162,7 +125162,7 @@
           "description": "ソン・ヒョソプ個展\n固有名詞のための備忘録 1章\n2026.12.09(水)~12.14(月)\n11:00 -18:00\nopening 12.09 pm5\nギャラリーインデックス\nソウル市鍾路区仁寺洞ギル45, 3階"
         }
       },
-      "poster_image_url": "https://storage.googleapis.com/cr-resource/image/ed49522b808e2b35b83a8975a3dad0f7/galleryindex/650/8a6b0461133e30fc48f8ced7f622d037.jpg?_1796514684",
+      "poster_image_url": "https://storage.googleapis.com/cr-resource/image/ed49522b808e2b35b83a8975a3dad0f7/galleryindex/650/8a6b0461133e30fc48f8ced7f622d037.jpg?_1796601525",
       "description": "송효섭 개인전고유명사를 위한 비망록 1장2026.12.09(수)~12.14(월)11:00 -18:00opening 12.09 pm5갤러리 인덱스서울시 종로구 인사동길45, 3층",
       "medium": "photo",
       "exhibition_type": "curated",
@@ -129993,6 +129993,71 @@
         }
       ],
       "source_url": "https://www.tokyoartbeat.com/events/-/Zhang-Kangyue-Ma-Xueyi-Interlude/moon-gallery-and-studio/2026-12-09",
+      "featured": false,
+      "popularity_score": null
+    },
+    {
+      "id": "8b664f5cfbcd",
+      "source": "totem_pole",
+      "title": "Zuisha vol.28",
+      "lang": "en",
+      "tr": {
+        "ko": {
+          "title": "Zuisha vol.28",
+          "description": "John Sypal / John Sypal\n\nZuisha vol.28 / Zuisha vol.28\n\n2027.1.12 (화) – 1.17 (일)\n\n프로필 / 작가 사이트"
+        },
+        "ja": {
+          "title": "Zuisha vol.28"
+        },
+        "en": {
+          "description": "John Sypal / John Sypal\n\nZuisha vol.28 / Zuisha vol.28\n\n2027.1.12 (Tue) – 1.17 (Sun)\n\nProfile / Artist Site"
+        }
+      },
+      "poster_image_url": "https://tppg.jp/wp/wp-content/uploads/2026/11/Zuisha-28-web-image-2-2000px.jpg",
+      "description": "ジョン サイパル / John Sypal\n\n随写 vol.28 / Zuisha vol.28\n\n2027.1.12 (Tue) – 1.17 (Sun)\n\nProfile / Artist Site",
+      "medium": "photo",
+      "exhibition_type": "solo",
+      "genre_tags": [],
+      "fee_type": "free",
+      "price_min": null,
+      "price_max": null,
+      "start_date": "2027-01-12",
+      "end_date": "2027-01-17",
+      "status": "upcoming",
+      "open_hours": null,
+      "venue": {
+        "id": "5163e693d1ea",
+        "name": "Totem Pole Photo Gallery",
+        "lang": "en",
+        "tr": {
+          "ko": {
+            "name": "토템 폴 포토 갤러리"
+          },
+          "ja": {
+            "name": "Totem Pole Photo Gallery"
+          }
+        },
+        "region": "新宿、初台、四ツ谷",
+        "district": null,
+        "lat": 35.6901810430105,
+        "lng": 139.71638630984123
+      },
+      "artists": [
+        {
+          "id": "b40314388010",
+          "name": "ジョン サイパル / John Sypal",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "John Sypal / John Sypal"
+            },
+            "en": {
+              "name": "John Sypal / John Sypal"
+            }
+          }
+        }
+      ],
+      "source_url": "https://tppg.jp/zuisha-vol-28/",
       "featured": false,
       "popularity_score": null
     }
@@ -183005,6 +183070,19 @@
         },
         "en": {
           "name": "Ma Xueyi"
+        }
+      }
+    },
+    {
+      "id": "b40314388010",
+      "name": "ジョン サイパル / John Sypal",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "John Sypal / John Sypal"
+        },
+        "en": {
+          "name": "John Sypal / John Sypal"
         }
       }
     }
