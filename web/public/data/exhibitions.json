@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T23:06:27.791043+00:00",
+  "generated_at": "2026-12-08T06:20:03.633949+00:00",
   "exhibitions": [
     {
       "id": "aa1868e0dbbf",
@@ -75010,7 +75010,7 @@
       "price_max": null,
       "start_date": "2026-09-19",
       "end_date": "2026-12-06",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "5a91c76e1136",
@@ -107526,7 +107526,7 @@
       "price_max": null,
       "start_date": "2026-10-31",
       "end_date": "2026-12-06",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "0e6f9e36782b",
@@ -108908,7 +108908,7 @@
         }
       },
       "poster_image_url": "https://sema.seoul.go.kr/common/imgFileView?FILE_ID=1035132",
-      "description": "*이 전시는 사진미술관 1층 로비에서 진행됩니다(2,3층은 전시 준비로 출입이 제한됩니다.)\n\n《기계적 시선: 접촉하여 보기》는 전시실 밖의 장소를 새로운 시선으로 발견하는 서울시립 사진미술관의 세 번째 포토 디스커버리 전시입니다. 참여 작가 김영경(b. 1992)은 사진을 사물이 존재할 수 있는 ‘터’로 보고, 급변하는 기술 환경 속에서 유동하는 이미지와 재현 매체의 변화를 ‘터의 이동과 전환’이라는 맥락에서 탐구한 작업을 선보입니다.\n\n오랫동안 이미지는 그것을 바라보는 인간의 시선을 전제해 왔고, 사진도 예외는 아니었습니다. 그러나 최근 사진은 인간의 감상을 넘어, 대상을 측량하고 이상 징후를 감지하는 센서로서 자동화된 시스템의 일부로 작동하고 있습니다. 이 전시는 인간의 눈을 거치지 않는 기계의 시각을 감상의 영역으로 끌어옵니다.\n\n라이다(LiDAR)는 레이저를 발사하여 반사된 신호를 분석해 공간을 측량하는 기술입니다. 김영경은 라이다를 예술적 매개로 재해석한 ‘레조그래피(Lazography)’ 기법을 제안합니다. 레이저(Laser)와 그래피(-graphy)를 결합한 이 방식은 빛을 수용해 대상을 포착하는 기존 카메라와 달리, 레이저로 대상의 표면을 직접 감지하여 촉각적 재현을 시도합니다. 이와 같은 감각과 재현 방식의 실험은 작가가 지속적으로 탐구해 온 전환의 의미를 확장합니다.\n\n미술관의 로비는 바깥에서 안으로 들어와 전시실로 전환되는 공간입니다. 카메라 조리개의 개폐 형태에 착안해 정육면체 구조를 회전시킨 미술관의 외관은 내부에 비정형의 벽면을 만듭니다. 이 전시는 대상에 접촉하여 형상을 감지하는 라이다의 방식을 빌려와, 이를 전시를 읽는 시공간의 경험으로 연결합니다.\n\n관람객은 로비 중심에 위치한 아카이브 캐비닛, 〈다른 표 위에서〉에 축적된 작품들을 통해 물질에서 데이터로 이행하는 서사를 따라갑니다. 벽의 굴곡에 조응하여 설치된 〈땅에서 구름으로〉에서 매체의 전환을 목격하고, 로비 안쪽 벽에 걸린 5.6m 높이의 신작 〈유령풍경〉에서 공간과 맞물린 기계적 시선을 체감합니다.\n\n현대 기술이 비대면의 흐름 속에서 촉각을 지워나가는 오늘날, 전시는 가시광선 너머의 파장을 감지하는 기계적 시각을 호출하여 수많은 점들이 빚어낸 ‘촉각의 지형’을 새로운 시각성의 지층으로 조명합니다. 이때 기계의 시선과 접촉하는 인간의 눈은 기술의 속도를 늦추는 병목이 아닌 ‘본다’는 행위의 본질을 묻는 사유의 자리가 됩니다.\n\n○ 전시 연계 프로그램 안내\n\n《기계적 시선: 접촉하여 보기》는 두 차례의 전시 연계 프로그램을 진행합니다. 관람객이 아카이브 캐비닛 〈다른 표 위에서〉의 서랍 속에 머물던 이미지들을 함께 밖으로 꺼내어, 미술관 공간에 새롭게 재배치해 보는 40분간의 참여형 전시 연계 프로그램입니다.\n\n- 1회차: 2026. 11. 15. (일) 오후 2시\n\n- 2회차: 2026. 12. 09. (수) 오후2시\n\n*프로그램 개요 및 모집 관련 내용 추후 홈페이지 공지 예정",
+      "description": "*이 전시는 사진미술관 1층 로비에서 진행됩니다\n\n？\n\n《기계적 시선: 접촉하여 보기》는 전시실 밖의 장소를 새로운 시선으로 발견하는 서울시립 사진미술관의 세 번째 포토 디스커버리 전시입니다. 참여 작가 김영경(b. 1992)은 사진을 사물이 존재할 수 있는 ‘터’로 보고, 급변하는 기술 환경 속에서 유동하는 이미지와 재현 매체의 변화를 ‘터의 이동과 전환’이라는 맥락에서 탐구한 작업을 선보입니다.\n\n오랫동안 이미지는 그것을 바라보는 인간의 시선을 전제해 왔고, 사진도 예외는 아니었습니다. 그러나 최근 사진은 인간의 감상을 넘어, 대상을 측량하고 이상 징후를 감지하는 센서로서 자동화된 시스템의 일부로 작동하고 있습니다. 이 전시는 인간의 눈을 거치지 않는 기계의 시각을 감상의 영역으로 끌어옵니다.\n\n라이다(LiDAR)는 레이저를 발사하여 반사된 신호를 분석해 공간을 측량하는 기술입니다. 김영경은 라이다를 예술적 매개로 재해석한 ‘레조그래피(Lazography)’ 기법을 제안합니다. 레이저(Laser)와 그래피(-graphy)를 결합한 이 방식은 빛을 수용해 대상을 포착하는 기존 카메라와 달리, 레이저로 대상의 표면을 직접 감지하여 촉각적 재현을 시도합니다. 이와 같은 감각과 재현 방식의 실험은 작가가 지속적으로 탐구해 온 전환의 의미를 확장합니다.\n\n미술관의 로비는 바깥에서 안으로 들어와 전시실로 전환되는 공간입니다. 카메라 조리개의 개폐 형태에 착안해 정육면체 구조를 회전시킨 미술관의 외관은 내부에 비정형의 벽면을 만듭니다. 이 전시는 대상에 접촉하여 형상을 감지하는 라이다의 방식을 빌려와, 이를 전시를 읽는 시공간의 경험으로 연결합니다.\n\n관람객은 로비 중심에 위치한 아카이브 캐비닛, 〈다른 표 위에서〉에 축적된 작품들을 통해 물질에서 데이터로 이행하는 서사를 따라갑니다. 벽의 굴곡에 조응하여 설치된 〈땅에서 구름으로〉에서 매체의 전환을 목격하고, 로비 안쪽 벽에 걸린 5.6m 높이의 신작 〈유령풍경〉에서 공간과 맞물린 기계적 시선을 체감합니다.\n\n현대 기술이 비대면의 흐름 속에서 촉각을 지워나가는 오늘날, 전시는 가시광선 너머의 파장을 감지하는 기계적 시각을 호출하여 수많은 점들이 빚어낸 ‘촉각의 지형’을 새로운 시각성의 지층으로 조명합니다. 이때 기계의 시선과 접촉하는 인간의 눈은 기술의 속도를 늦추는 병목이 아닌 ‘본다’는 행위의 본질을 묻는 사유의 자리가 됩니다.\n\n○ 전시 연계 프로그램 안내\n\n《기계적 시선: 접촉하여 보기》는 두 차례의 전시 연계 프로그램을 진행합니다. 관람객이 아카이브 캐비닛 〈다른 표 위에서〉의 서랍 속에 머물던 이미지들을 함께 밖으로 꺼내어, 미술관 공간에 새롭게 재배치해 보는 40분간의 참여형 전시 연계 프로그램입니다.\n\n- 1회차: 2026. 11. 15. (일) 오후 2시\n\n- 2회차: 2026. 12. 09. (수) 오후2시\n\n*프로그램 개요 및 모집 관련 내용 추후 홈페이지 공지 예정",
       "medium": "photo",
       "exhibition_type": "curated",
       "genre_tags": [],
@@ -110885,7 +110885,7 @@
       "price_max": null,
       "start_date": "2026-11-07",
       "end_date": "2026-12-06",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "d66c5725dc07",
@@ -112627,7 +112627,7 @@
       "price_max": null,
       "start_date": "2026-11-07",
       "end_date": "2026-12-06",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "ccea32f45898",
@@ -112688,7 +112688,7 @@
       "price_max": null,
       "start_date": "2026-11-24",
       "end_date": "2026-12-06",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "428d66c8a712",
@@ -114350,7 +114350,7 @@
       "price_max": null,
       "start_date": "2026-11-30",
       "end_date": "2026-12-06",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "2da18874aafa",
@@ -114401,7 +114401,7 @@
       "price_max": null,
       "start_date": "2026-12-07",
       "end_date": "2026-12-13",
-      "status": "upcoming",
+      "status": "ongoing",
       "open_hours": null,
       "venue": {
         "id": "2da18874aafa",
@@ -114746,7 +114746,7 @@
       "price_max": null,
       "start_date": "2026-11-27",
       "end_date": "2026-12-07",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "5d573a079256",
@@ -115316,7 +115316,7 @@
       "price_max": null,
       "start_date": "2026-12-01",
       "end_date": "2026-12-06",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "d78f1d016df7",
@@ -115667,7 +115667,7 @@
       "price_max": null,
       "start_date": "2026-12-07",
       "end_date": "2026-12-12",
-      "status": "upcoming",
+      "status": "ongoing",
       "open_hours": null,
       "venue": {
         "id": "c14ca06b0c47",
@@ -116654,7 +116654,7 @@
       "price_max": null,
       "start_date": "2026-11-20",
       "end_date": "2026-12-07",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "82069e162ab9",
@@ -116715,7 +116715,7 @@
       "price_max": null,
       "start_date": "2026-11-24",
       "end_date": "2026-12-06",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "651dc68ae219",
@@ -118511,7 +118511,7 @@
       "price_max": null,
       "start_date": "2026-12-08",
       "end_date": "2026-12-13",
-      "status": "upcoming",
+      "status": "ongoing",
       "open_hours": null,
       "venue": {
         "id": "5163e693d1ea",
@@ -118628,7 +118628,7 @@
       "price_max": null,
       "start_date": "2026-12-01",
       "end_date": "2026-12-06",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "5163e693d1ea",
@@ -118826,7 +118826,7 @@
       "price_max": null,
       "start_date": "2026-12-01",
       "end_date": "2026-12-06",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "54c1740b50d0",
@@ -118904,7 +118904,7 @@
       "price_max": null,
       "start_date": "2026-12-01",
       "end_date": "2026-12-06",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "2f86b29bb794",
@@ -119199,7 +119199,7 @@
       "price_max": null,
       "start_date": "2026-12-08",
       "end_date": "2026-12-21",
-      "status": "upcoming",
+      "status": "ongoing",
       "open_hours": null,
       "venue": {
         "id": "e5c7ef943a0f",
@@ -119466,7 +119466,7 @@
       "price_max": null,
       "start_date": "2026-11-21",
       "end_date": "2026-12-06",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "55ce56517bf7",
@@ -119618,7 +119618,7 @@
       "price_max": null,
       "start_date": "2026-11-19",
       "end_date": "2026-12-06",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "b48c80e3ff26",
@@ -121498,7 +121498,7 @@
       "price_max": null,
       "start_date": "2026-11-24",
       "end_date": "2026-12-06",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "1ab862183c75",
@@ -122310,7 +122310,7 @@
       "price_max": null,
       "start_date": "2026-12-08",
       "end_date": "2026-12-20",
-      "status": "upcoming",
+      "status": "ongoing",
       "open_hours": null,
       "venue": {
         "id": "bad41612e0e3",
@@ -122371,7 +122371,7 @@
       "price_max": null,
       "start_date": "2026-12-07",
       "end_date": "2026-12-12",
-      "status": "upcoming",
+      "status": "ongoing",
       "open_hours": null,
       "venue": {
         "id": "b9dd092bd850",
@@ -122558,7 +122558,7 @@
       "price_max": null,
       "start_date": "2026-12-02",
       "end_date": "2026-12-07",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "838c559a265c",
@@ -122825,7 +122825,7 @@
       "price_max": null,
       "start_date": "2026-12-08",
       "end_date": "2026-12-19",
-      "status": "upcoming",
+      "status": "ongoing",
       "open_hours": null,
       "venue": {
         "id": "2ead7284e923",
@@ -122886,7 +122886,7 @@
       "price_max": null,
       "start_date": "2026-12-07",
       "end_date": "2026-12-12",
-      "status": "upcoming",
+      "status": "ongoing",
       "open_hours": null,
       "venue": {
         "id": "b421867c34c6",
@@ -123075,7 +123075,7 @@
       "price_max": null,
       "start_date": "2026-12-01",
       "end_date": "2026-12-06",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "bad41612e0e3",
@@ -123506,7 +123506,7 @@
       "price_max": null,
       "start_date": "2026-12-08",
       "end_date": "2026-12-20",
-      "status": "upcoming",
+      "status": "ongoing",
       "open_hours": null,
       "venue": {
         "id": "8882c8060b40",
@@ -124393,7 +124393,7 @@
       "price_max": null,
       "start_date": "2026-11-27",
       "end_date": "2026-12-07",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "6274759d888d",
@@ -125123,7 +125123,7 @@
       "price_max": null,
       "start_date": "2026-12-02",
       "end_date": "2026-12-07",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "0f3240e0adb4",
@@ -125162,7 +125162,7 @@
           "description": "ソン・ヒョソプ個展\n固有名詞のための備忘録 1章\n2026.12.09(水)~12.14(月)\n11:00 -18:00\nopening 12.09 pm5\nギャラリーインデックス\nソウル市鍾路区仁寺洞ギル45, 3階"
         }
       },
-      "poster_image_url": "https://storage.googleapis.com/cr-resource/image/ed49522b808e2b35b83a8975a3dad0f7/galleryindex/650/8a6b0461133e30fc48f8ced7f622d037.jpg?_1796601525",
+      "poster_image_url": "https://storage.googleapis.com/cr-resource/image/ed49522b808e2b35b83a8975a3dad0f7/galleryindex/650/8a6b0461133e30fc48f8ced7f622d037.jpg?_1796710118",
       "description": "송효섭 개인전고유명사를 위한 비망록 1장2026.12.09(수)~12.14(월)11:00 -18:00opening 12.09 pm5갤러리 인덱스서울시 종로구 인사동길45, 3층",
       "medium": "photo",
       "exhibition_type": "curated",
@@ -125192,7 +125192,7 @@
         "lng": 126.984430460968
       },
       "artists": [],
-      "source_url": "https://www.galleryindex.co.kr/Upcoming",
+      "source_url": "https://www.galleryindex.co.kr/Current",
       "featured": false,
       "popularity_score": null
     },
@@ -125219,7 +125219,7 @@
       "price_max": null,
       "start_date": "2026-12-02",
       "end_date": "2026-12-07",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "bcf24b2b7b2c",
@@ -125266,7 +125266,7 @@
       "price_max": null,
       "start_date": "2026-12-03",
       "end_date": "2026-12-07",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "bcf24b2b7b2c",
@@ -126005,7 +126005,7 @@
       "price_max": 3000,
       "start_date": "2025-09-19",
       "end_date": "2026-12-06",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": "화-일 10:00-18:00 / 월요일 휴관",
       "venue": {
         "id": "223d2f2c1229",
@@ -126466,7 +126466,7 @@
       "price_max": null,
       "start_date": "2026-12-08",
       "end_date": "2026-12-19",
-      "status": "upcoming",
+      "status": "ongoing",
       "open_hours": null,
       "venue": {
         "id": "428d66c8a712",
@@ -126641,7 +126641,7 @@
       "price_max": null,
       "start_date": "2026-12-08",
       "end_date": "2027-01-31",
-      "status": "upcoming",
+      "status": "ongoing",
       "open_hours": null,
       "venue": {
         "id": "fbc75bf88052",
@@ -127150,7 +127150,7 @@
       "price_max": null,
       "start_date": "2026-12-02",
       "end_date": "2026-12-06",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "993660bc4e6d",
@@ -127957,7 +127957,7 @@
       "price_max": null,
       "start_date": "2026-12-02",
       "end_date": "2026-12-07",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "c4e7c49876da",
@@ -128307,7 +128307,7 @@
       "price_max": null,
       "start_date": "2026-12-04",
       "end_date": "2026-12-06",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "41248cbfb51c",
@@ -128533,7 +128533,7 @@
       "price_max": null,
       "start_date": "2026-11-26",
       "end_date": "2026-12-06",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": "화-일 10:00-18:00 / 월요일 휴관",
       "venue": {
         "id": "26661f64e0a9",
@@ -130058,6 +130058,802 @@
         }
       ],
       "source_url": "https://tppg.jp/zuisha-vol-28/",
+      "featured": false,
+      "popularity_score": null
+    },
+    {
+      "id": "6e17868fc0d5",
+      "source": "local_venues",
+      "title": "갤러리인덱스",
+      "lang": "ko",
+      "tr": {
+        "en": {
+          "title": "Gallery Index",
+          "description": "Kim Jung-ah Photography Exhibition SUBWAY BLUES 2026.12.16(Wed)-12.21(Mon) 11:00 -18:00 opening 12.16 pm 4 Gallery Index, 3rd Floor, 45 Insadong-gil, Jongno-gu, Seoul"
+        },
+        "ja": {
+          "title": "갤러리 인덱스",
+          "description": "キム・ジョンア 写真展 SUBWAY BLUES 2026.12.16(水)～12.21(月) 11:00 -18:00 opening 12.16 pm 4 ギャラリーインデックス ソウル市鍾路区仁寺洞길45、3階"
+        }
+      },
+      "poster_image_url": "https://storage.googleapis.com/cr-resource/image/ed49522b808e2b35b83a8975a3dad0f7/galleryindex/650/8a6b0461133e30fc48f8ced7f622d037.jpg?_1796710123",
+      "description": "김정아 사진전SUBWAY BLUES2026.12.16(수)~12.21(월)11:00 -18:00opening 12.16 pm4갤러리 인덱스서울시 종로구 인사동길45, 3층",
+      "medium": "photo",
+      "exhibition_type": "curated",
+      "genre_tags": [],
+      "fee_type": "free",
+      "price_min": null,
+      "price_max": null,
+      "start_date": "2026-12-16",
+      "end_date": "2026-12-21",
+      "status": "upcoming",
+      "open_hours": null,
+      "venue": {
+        "id": "0f3240e0adb4",
+        "name": "갤러리 인덱스",
+        "lang": "ko",
+        "tr": {
+          "en": {
+            "name": "Gallery Index"
+          },
+          "ja": {
+            "name": "ギャラリー・インデックス"
+          }
+        },
+        "region": "서울",
+        "district": null,
+        "lat": 37.5741966894963,
+        "lng": 126.984430460968
+      },
+      "artists": [],
+      "source_url": "https://www.galleryindex.co.kr/Upcoming",
+      "featured": false,
+      "popularity_score": null
+    },
+    {
+      "id": "cb36e00e0caa",
+      "source": "mcst_culture",
+      "title": "2026 산지천갤러리 하반기 기획전 《피벗 제주: 사진으로 살아가기》",
+      "lang": "ko",
+      "tr": {
+        "en": {
+          "title": "2026 Sanjicheon Gallery Second Half Special Exhibition 《Pivot Jeju: Living with Photography》",
+          "description": "This exhibition takes Jeju as a 'pivot,' focusing on how the stories piled upon the island of Jeju permeate photography. It also explores how the act of taking pictures becomes a way of viewing and living in the world. Regardless of residence or origin, the exhibition cross-presents the trajectories of life and perspectives of six artists who have captured their lives while 'living with photography' in Jeju."
+        },
+        "ja": {
+          "title": "2026年サンジチョンギャラリー下半期企画展《ピボット済州：写真で生きていく》",
+          "description": "本展は済州を一つの「軸（Pivot）」とし、済州という島の上に積み重なった物語が写真にどのように染み込んでいるかに注目します。また、写真を撮ることがどのように世界を見つめ、生きていく一つの方法になるのかを共に考えます。居住や出身を問わず、済州で「写真で生きながら」収めてきた6人の作家の人生の軌跡と視線を交差して見せます。"
+        }
+      },
+      "poster_image_url": "https://www.mcst.go.kr/attachFiles/cultureInfoCourt/monthServ/1796616355634.jpg",
+      "description": "이번 전시는 제주를 하나의 ‘축(Pivot)’으로 삼아, 제주라는 섬 위에 쌓인 이야기들이 사진에 어떻게 스며드는지에 주목합니다. 또한 사진을 찍는 일이 어떻게 세상을 바라보고 살아가는 하나의 방식이 되는지를 함께 고민해봅니다. 거주와 출신 여부를 떠나 제주에서 '사진으로 살아가며' 담아온 여섯 작가의 삶의 궤적과 시선을 교차해 보여줍니다.",
+      "medium": "photo",
+      "exhibition_type": "curated",
+      "genre_tags": [],
+      "fee_type": "free",
+      "price_min": null,
+      "price_max": null,
+      "start_date": "2026-12-17",
+      "end_date": "2027-03-14",
+      "status": "upcoming",
+      "open_hours": "화-일 10:00-18:00 / 월요일 휴관",
+      "venue": {
+        "id": "9d723341ee22",
+        "name": "산지천갤러리",
+        "lang": "ko",
+        "tr": {
+          "en": {
+            "name": "Sanjicheon Gallery"
+          },
+          "ja": {
+            "name": "サンジチョンギャラリー"
+          }
+        },
+        "region": "제주",
+        "district": null,
+        "lat": 33.5151481375549,
+        "lng": 126.528332965211
+      },
+      "artists": [],
+      "source_url": "https://www.mcst.go.kr/site/s_culture/culture/cultureView.jsp?pSeq=79399",
+      "featured": false,
+      "popularity_score": null
+    },
+    {
+      "id": "8c8dc35cb4e1",
+      "source": "tokyo_art_beat",
+      "title": "「M84 Collection展 2027」",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "title": "「M84 Collection展 2027」",
+          "description": "Art Gallery M84은 2027년 1월 5일(화)부터 M84 Collection전 2027을 개최합니다. 이번 작품전은 Art Gallery M84의 제179회 전시로 진행되는 기획전입니다. 본 갤러리에서 개최한 작품전이나 꼭 장식하고 싶은 사진전 '아트의 경연'에서 구입한 작품 및 기증·대여 작품을 포함한 소장 작품 약 35점을 전시합니다. 이번 대표 이미지는 감시 카메라 앞을 머리를 풀어헤친 채 걷는 모습이 인상적인, 암실 모노크롬 프린트 강사이며 사진작가인 사카모토 준코 씨가 아트의 경연에 출품한 작품 \"Free\"입니다. 그 외에 엘리엇 어위트의 작품 \"North Carolina, 1950\"에서 거리를 걷는 여성이 마네킹에게 말을 건네듯 돌아보며 눈을 마주치고 있는 듯한 신비로운 작품 등도 있습니다. 꼭 관람해 주시기 바랍니다.\n\n특히 장식하고 싶은 사진전 '아트의 경연'은 연 2회 개최되어 지금까지 25회 실시했습니다. 1800년대 말기 유럽에서 사진은 그 기록성만 주목받았을 뿐 예술 작품으로서의 인식이나 평가는 이루어지지 않았습니다. 일본의 현 사진 분야에서 예술 작품의 위상이 어떻게 되어 있는지 생각해 보는 계기가 되었으면 하는 바람에서 개최했습니다. 이건 대체 무엇인가 생각하게 만드는 참으로 신비로운 작품, 지금까지 본 적 없는 아름다운 작품, 한참을 바라봐도 질리지 않는 작품, 보고만 있어도 치유되는 작품 등 예술은 주관적이며 아름다움은 보는 이의 마음속에 있습니다. 서로의 예술성을 겨루는 듯한 사진을 예술로 창조하여 전시한 작품 중에서 구입한 작품입니다."
+        },
+        "en": {
+          "title": "\"M84 Collection Exhibition 2027\"",
+          "description": "Art Gallery M84 will hold the M84 Collection Exhibition 2027 starting from Tuesday, January 5, 2027. This exhibition is a special project held as the 179th exhibition at Art Gallery M84. It features approximately 35 works from our collection, including pieces purchased from past exhibitions held at our gallery and the photography exhibition \"Art Competition\" (which people would love to display), as well as donated and on-loan works. The representative image for this exhibition is \"Free,\" a work submitted to the Art Competition by darkroom monochrome print instructor and photographic artist Junko Sakamoto, featuring a striking image of someone walking with unkempt hair in front of a security camera. Another notable piece is Elliott Erwitt's \"North Carolina, 1950,\" a mysterious work showing a woman walking down the street who turns around as if spoken to by a mannequin, seemingly making eye contact. Please come and enjoy the exhibition.\n\nThe photography exhibition \"Art Competition\" (which people particularly want to display) is held twice a year and has been conducted 25 times so far. In Europe in the late 1800s, photography was noted only for its documentary nature, and was neither recognized nor evaluated as a work of art. This exhibition was organized in the hope that it would serve as an opportunity to consider what the position of photographic art is in Japan's current photography field. Art is subjective, and beauty lies within the heart of the viewer—featuring wonderfully mysterious works that make you wonder what they are, beautiful works you have never seen before, works you never tire of looking at, and pieces that heal just by looking at them. These are works purchased from among those exhibited that creatively capture photographs as if competing in mutual artistry."
+        }
+      },
+      "poster_image_url": "https://cdn.prod.tabdev.net/asset_files/uploaded/2026-12/e65acbd4/e05799dc-1f95-4c92-b800-76e7f7431ae8.jpg",
+      "description": "Art Gallery M84は、2027年1月5日(火)よりM84 Collection展 2027を開催致します。今回の作品展は、Art Gallery M84の第 179回目の展示として実施する企画展です。当ギャラリーで開催した作品展や飾りたいと思う写真展『アートの競演』で買い上げた作品及び寄贈・借用の作品を含む収蔵作品約35点を展示します。今回の代表画像は、監視カメラの前を髪を振り乱しながら歩く姿が印象的な、暗室モノクロプリント講師、写真作家坂本純子氏がアートの競演に出展された作品「Free」です。他に、エリオット・アーウィットの作品「North Carolina, 1950」で、通りを歩く女性がマネキンに声を掛けられ振り向き、目を合わせているかの様な不思議な作品などもあります。ぜひご覧下さい。\n\n特に飾りたいと思う写真展『アートの競演』は、年に2回開催、今までに25回を実施致しました。1800年代末期の欧州で、写真はその記録性のみが注目され、芸術作品としての認識や評価はなされておりませんでした。日本の現写真分野において芸術作品の位置付けがどの様になっているのだろうかと考えるきっかけになればと思って、開催。これはなんだと考えさせるなんとも不思議な作品、今まで見た事の無い美しい作品、ずっと眺めていても飽きない作品、見ているだけで癒される作品など、アートは主観的であり、美は見る人の心の中にあります。お互いのアート性を競っているかのような写真を芸術として創作した作品を展示した中から買い上げた作品です。",
+      "medium": "photo",
+      "exhibition_type": "curated",
+      "genre_tags": [],
+      "fee_type": "free",
+      "price_min": null,
+      "price_max": null,
+      "start_date": "2027-01-05",
+      "end_date": "2027-01-23",
+      "status": "upcoming",
+      "open_hours": null,
+      "venue": {
+        "id": "8882c8060b40",
+        "name": "Art Gallery M84",
+        "lang": "en",
+        "tr": {
+          "ko": {
+            "name": "Art Gallery M84"
+          },
+          "ja": {
+            "name": "Art Gallery M84"
+          }
+        },
+        "region": "銀座、丸の内",
+        "district": null,
+        "lat": 35.6701700910944,
+        "lng": 139.76835191558408
+      },
+      "artists": [],
+      "source_url": "https://www.tokyoartbeat.com/events/-/M84-Collection-Exhibition-2027/D6-FE8782/2027-01-05",
+      "featured": false,
+      "popularity_score": null
+    },
+    {
+      "id": "875093b51ec5",
+      "source": "tokyo_art_beat",
+      "title": "マヌエル・ファン・ダイク 「迷子へ TO THE LOST」",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "title": "마누엘 판 다이크 \"미아에게 TO THE LOST\""
+        },
+        "en": {
+          "title": "Manuel van Dijk \"TO THE LOST\""
+        }
+      },
+      "poster_image_url": "https://cdn.prod.tabdev.net/asset_files/uploaded/2026-12/646d58be/52c28386-12e2-4f30-a19b-22d111474116.jpg",
+      "description": null,
+      "medium": "mixed",
+      "exhibition_type": "solo",
+      "genre_tags": [],
+      "fee_type": "free",
+      "price_min": null,
+      "price_max": null,
+      "start_date": "2026-12-08",
+      "end_date": "2026-12-20",
+      "status": "ongoing",
+      "open_hours": null,
+      "venue": {
+        "id": "651dc68ae219",
+        "name": "サードディストリクトギャラリー",
+        "lang": "ja",
+        "tr": {
+          "ko": {
+            "name": "사드 디스트릭트 갤러리"
+          },
+          "en": {
+            "name": "Third District Gallery"
+          }
+        },
+        "region": "新宿、初台、四ツ谷",
+        "district": null,
+        "lat": 35.690704046311424,
+        "lng": 139.7066861790392
+      },
+      "artists": [
+        {
+          "id": "628b2b13e0b0",
+          "name": "マヌエル・ファン・ダイク",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "Manuel van Dijk"
+            },
+            "en": {
+              "name": "Manuel van Dijk"
+            }
+          }
+        }
+      ],
+      "source_url": "https://www.tokyoartbeat.com/events/-/Manuel-van-Dyck-To-The-Lost/27-A212-FB/2026-12-08",
+      "featured": false,
+      "popularity_score": null
+    },
+    {
+      "id": "074ab0663038",
+      "source": "tokyo_art_beat",
+      "title": "リリアン・バスマン 展",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "title": "릴리안 바스만 전",
+          "description": "Akio Nagasawa Gallery에서는 이번에 릴리안 바스만 전을 개최합니다.\n\n릴리안 바스만(1917–2012)은 20세를 대표하는 미국의 사진가 중 한 명이며, 패션 사진에 혁신을 가져온 것으로 잘 알려져 있습니다. 1917년 뉴욕 브루클린에서 태어나 브롱크스에서 자랐습니다. 맨해튼의 텍스타일 디자인 전문 고등학교에서 수학한 후, 패션 일러스트레이션을 배우고 그래픽 디자인으로 활동 영역을 넓혔습니다. 그 후 'Harper’s Bazaar'의 전설적인 아트 디렉터인 알렉세이 브로도비치에게 사사하며 잡지 편집과 패션 사진의 세계로 발을 디뎠습니다.\n\n패션지와 광고 등 다양한 분야에서 활약하며 부드러운 계조와 시적인 모노크롬 표현으로 독자적인 스타일을 확립한 바스만. 그러나 1969년, 사진 업계에 대한 실망감으로 상업 사진 네거티브의 대부분을 스스로 파기합니다. 1970년대 중반에는 패션계를 떠나 이후 자신의 작품 제작에 전념하게 되었습니다.\n\n전기가 찾아온 것은 1990년대 초반이었습니다. 패션 역사학자이자 큐레이터인 마틴 해리슨이 뉴욕의 자택에 보관되어 있던 100점 이상의 에디토리얼용 네거티브를 발견하고, 그 작품들과 다시 마주할 것을 권유했습니다. 바스만은 네거티브를 새로운 시각에서 다시 프린트하고, 1940년대부터 시도했던 표백과 조색 등의 암실 기법을 구사함으로써 더욱 추상적이고 신비로운 작품으로 재해석해 나갑니다.\n\n본인이 '리인터프레테이션(재해석)'이라고 불렀던 이 작품들은 새로운 세대의 지지를 모으며 사진가로서의 재평가로 이어졌습니다. 세계 각지에서 전시회가 개최되었고, 남편 폴 히멜과의 공동 회고전이 성사되었으며, 1996년에는 'The New York Times Magazine'으로부터 파리 오트쿠튀르 컬렉션의 촬영을 의뢰받는 등 화려한 부활을 이루어냈습니다.\n\n본전에서는 'Harper’s Bazaar'를 위해 촬영된 작품을 중심으로, 그중 다수가 일본에서 최초로 공개되는 작품들을 전시합니다. 이번 기회에 꼭 관람해 주시기 바랍니다."
+        },
+        "en": {
+          "title": "Lillian Bassman Exhibition",
+          "description": "Akio Nagasawa Gallery is pleased to announce the Lillian Bassman exhibition.\n\nLillian Bassman (1917–2012) is one of the representative American photographers of the 20th century, known for bringing innovation to fashion photography. Born in Brooklyn, New York, in 1917, she grew up in the Bronx. After studying at a specialized textile design high school in Manhattan, she studied fashion illustration and expanded her activities into graphic design. Later, she studied under Alexey Brodovitch, the legendary art director of Harper’s Bazaar, stepping into the worlds of magazine editing and fashion photography.\n\nBassman established her unique style through soft tonal gradations and poetic monochrome expression, working actively across diverse fields such as fashion magazines and advertising. However, in 1969, out of disillusionment with the photography industry, she destroyed most of her commercial photography negatives herself. By the mid-1970s, she left the fashion world and thereafter devoted herself to creating her own work.\n\nA turning point came in the early 1990s. Fashion historian and curator Martin Harrison discovered over 100 editorial negatives stored at her home in New York and encouraged her to re-engage with those works. Bassman reprinted the negatives from a new perspective, utilizing darkroom techniques such as bleaching and toning that she had been experimenting with since the 1940s, to reinterpret them into more abstract and mystical works.\n\nThese works, which she herself called \"reinterpretations,\" gathered support from a new generation and led to her re-evaluation as a photographer. Exhibitions were held around the world, a joint retrospective with her husband Paul Himmel was realized, and in 1996 she made a brilliant comeback when she was commissioned by The New York Times Magazine to photograph the Paris Haute Couture collection.\n\nThis exhibition focuses on works photographed for Harper’s Bazaar, many of which are being shown in Japan for the first time. We cordially invite you to take this opportunity to view them."
+        }
+      },
+      "poster_image_url": "https://cdn.prod.tabdev.net/asset_files/uploaded/2026-12/b19201cb/0c3bf633-9714-4900-a085-dd37482e2721.jpeg",
+      "description": "このたび、Akio Nagasawa Galleryでは、リリアン・バスマン展を開催いたします。\n\nリリアン・バスマン（1917–2012）は、20世紀を代表するアメリカの写真家の一人であり、ファッション写真に革新をもたらしたことで知られています。1917年、ニューヨークのブルックリンに生まれ、ブロンクスで育ちました。マンハッタンのテキスタイル・デザインの専門高校で学んだ後、ファッション・イラストレーションを学び、グラフィックデザインへと活動の幅を広げます。その後、『Harper’s Bazaar』の伝説的アートディレクター、アレクセイ・ブロドヴィッチに師事し、雑誌編集およびファッション写真の世界へと足を踏み入れました。\n\nファッション誌や広告など幅広い分野で活躍し、柔らかな階調と詩的なモノクローム表現によって独自のスタイルを確立したバスマン。しかし、1969年、写真業界への失望から商業写真のネガの大半を自ら破棄します。1970年代半ばにはファッション界を離れ、以降は自身の作品制作に専念するようになりました。\n\n転機が訪れたのは1990年代初頭のことです。ファッション史家・キュレーターのマーティン・ハリソンが、ニューヨークの自宅に保管されていた100点以上のエディトリアル用ネガを発見し、それらの作品と再び向き合うことを勧めました。バスマンはネガを新たな視点からプリントし直し、1940年代から試みていた漂白や調色などの暗室技法を駆使することで、より抽象的で神秘的な作品へと再解釈していきます。\n\n彼女自身が「リインタープリテーション（再解釈）」と呼んだこれらの作品は、新たな世代の支持を集め、写真家としての再評価へとつながりました。世界各地で展覧会が開催され、夫ポール・ヒンメルとの共同回顧展が実現したほか、1996年には『The New York Times Magazine』からパリ・オートクチュール・コレクションの撮影を依頼されるなど、華々しい復活を遂げました。\n\n本展では、『Harper’s Bazaar』のために撮影された作品を中心に、その多くが日本初公開となる作品を展覧いたします。ぜひこの機会にご高覧ください。",
+      "medium": "photo",
+      "exhibition_type": "solo",
+      "genre_tags": [],
+      "fee_type": "free",
+      "price_min": null,
+      "price_max": null,
+      "start_date": "2026-12-02",
+      "end_date": "2026-12-26",
+      "status": "ongoing",
+      "open_hours": null,
+      "venue": {
+        "id": "8004898c1a17",
+        "name": "Akio Nagasawa Gallery Ginza",
+        "lang": "en",
+        "tr": {
+          "ko": {
+            "name": "Akio Nagasawa Gallery Ginza"
+          },
+          "ja": {
+            "name": "Akio Nagasawa Gallery Ginza"
+          }
+        },
+        "region": "銀座、丸の内",
+        "district": null,
+        "lat": 35.670561026870644,
+        "lng": 139.7670690041274
+      },
+      "artists": [
+        {
+          "id": "43b37477d615",
+          "name": "リリアン・バスマン",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "릴리언 바스먼"
+            },
+            "en": {
+              "name": "Lillian Bassman"
+            }
+          }
+        }
+      ],
+      "source_url": "https://www.tokyoartbeat.com/events/-/Lillian-Bassman-Exhibition/C4841-E32/2026-12-02",
+      "featured": false,
+      "popularity_score": null
+    },
+    {
+      "id": "a73d894707ed",
+      "source": "tokyo_art_beat",
+      "title": "「TIDE POOL CLUB」",
+      "lang": "en",
+      "tr": {
+        "ko": {
+          "title": "「TIDE POOL CLUB」",
+          "description": "타이드풀(Tide pool)이란 주로 바위 해변이나 갯벌에서 조수의 간만에 의해 암초 등의 움푹 파인 곳에 바닷물이 고여 형성된 웅덩이를 말한다. 그곳에는 때로는 외해와 연결되고 때로는 격리되는 서식 환경이 정착되어 있다. 계속되는 억압 속에서 살아가는 우리는 현대 사회의 구조적 문제와 자기 자신과의 관계성을 바라보고, 각자의 시점에서 지금 표현해야 할 것은 무엇인지, 외부로 열어야 할 것은 무엇인지 묻는다. 당장 올바른 결말을 맞이할 수 있다고 말할 수는 없어도, 다양한 선택을 통해 드러난 공간이 언젠가의 시대에 하나의 빛의 씨앗이 되기를 바란다.\n\n[관련 이벤트]\n아티스트 토크\n일시: 2027년 1월 16일 19:00~\n※ 이벤트 상세 내용 및 신청 방법은 공식 홈페이지를 확인해 주시기 바랍니다."
+        },
+        "ja": {
+          "title": "「TIDE POOL CLUB」"
+        },
+        "en": {
+          "description": "A tide pool refers to a pool of seawater trapped in depressions such as reefs, mainly in rocky shores or tidal flats, due to the ebb and flow of the tide. There, a habitat is established that is sometimes connected to the open sea and sometimes isolated from it. Living under continuous oppression, we examine the structural problems of modern society and our relationship with ourselves, questioning what we should express now and what we should open up to the outside from our respective perspectives. While we cannot say that a right conclusion will be reached immediately, we hope that the spaces manifested through various choices will become a seed of light for some era in the future.\n\n[Related Event]\nArtist Talk\nDate & Time: January 16, 2027, from 19:00~\n*Please check the official website for event details and application methods."
+        }
+      },
+      "poster_image_url": "https://cdn.prod.tabdev.net/asset_files/uploaded/2026-12/3987abc2/cf4c0af3-6141-49d9-ab03-92b7144cfd49.jpeg",
+      "description": "タイドプールとは、主に磯場や⼲潟において、潮の満ち引きにより岩礁等の窪みに海⽔が取り残されて形成される潮だまりのことである。そこには、時に外海と接続し、時に隔たれる⽣息環境が定着している。抑圧され続けて⽣きるわたしたちは、現代社会の構造的問題と⾃⼰との関係性を⾒つめ、それぞれの視点において今表現すべきこと、外にひらくべきことは何かを問う。すぐに正しい結末を迎えられるとは⾔わずとも、様々な選択により現された空間が、いつかの時代のひとつの光の種となることを望んでいる。\n\n[関連イベント]\nアーティストトーク\n日時: 2027年1月16日19:00〜\n※イベント詳細・お申し込み方法は公式ホームページよりご確認ください。",
+      "medium": "mixed",
+      "exhibition_type": "group",
+      "genre_tags": [],
+      "fee_type": "free",
+      "price_min": null,
+      "price_max": null,
+      "start_date": "2027-01-16",
+      "end_date": "2027-01-23",
+      "status": "upcoming",
+      "open_hours": null,
+      "venue": {
+        "id": "4c8b9e298440",
+        "name": "あをば荘",
+        "lang": "ja",
+        "tr": {
+          "ko": {
+            "name": "아오바소"
+          },
+          "en": {
+            "name": "Aoba-so"
+          }
+        },
+        "region": "東京：その他",
+        "district": null,
+        "lat": 35.70958581173935,
+        "lng": 139.82197064763128
+      },
+      "artists": [
+        {
+          "id": "ba07feb32412",
+          "name": "おがわまき",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "오가와 마키"
+            },
+            "en": {
+              "name": "Maki Ogawa"
+            }
+          }
+        },
+        {
+          "id": "d9b5b620089c",
+          "name": "さいとうえな",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "사이토 에나"
+            },
+            "en": {
+              "name": "Ena Saito"
+            }
+          }
+        },
+        {
+          "id": "fe13ebdf41d5",
+          "name": "平野将麻",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "히라노 쇼마"
+            },
+            "en": {
+              "name": "Shoma Hirano"
+            }
+          }
+        }
+      ],
+      "source_url": "https://www.tokyoartbeat.com/events/-/Tide-Pool-Club/87803-BFF/2027-01-16",
+      "featured": false,
+      "popularity_score": null
+    },
+    {
+      "id": "5972c187c91d",
+      "source": "tokyo_art_beat",
+      "title": "山上新平 「TAO」",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "title": "야마가미 신페이 「TAO」",
+          "description": "현재 국내외에서 주목받는 사진작가 야마가미 신페이의 최신 전시를 PURPLE과 Roll(도쿄)에서 개최합니다. ‘TAO’라는 제목의 이번 전시는 사진을 시작한 20대 초반에 제작한 첫 작품 『Primo』(2005-2006)와 다음 작품 『Flat』(2006-2007) 두 작품을 약 20년이라는 시간을 거쳐 전시 및 판매합니다. 또한 아카아카샤(赤々舎)에서 동명의 사진집을 간행합니다. 『Primo』는 야마가미에게 가장 소중한 사람인 할머니와 그 주변의 존재를 담은 작품입니다. 사적인 사진이면서도 왠지 주관적인 기색이 느껴지지 않는 본작은, 그의 말을 빌리자면 “그렇게 보기 때문에 그렇게 되는 것이 아니라, 그렇게 존재하기 때문에 그렇게 보인다”라는 사진을 향한 시선이 뚜렷하게 드러나고 있는 듯합니다. 한편 『Flat』은 그 후 서서히 심신이 붕괴되어 가는 과정에서 포착한 유일하게 자신을 향한 사진이며, 그 제목이 나타내듯 ‘점점 세상이 아주 평평해져 가는 감각’ 속에서 제작한 작품입니다.\n\n당시 자신이 ‘살아가기 위해 필요했다’고도 할 수 있는 이 두 작품은 제작 과정에서의 그 동기라는 면에서는 상반될지도 모릅니다. 하지만 지금을 살아가고 있으며 지금도 사진과 함께 살아가고 있는 야마가미에게 이 두 작품은 원류이기도 하며, 동시에 현재 시점에서 바라봄으로써 또 다른 길이 열려가는 지류가 되기도 할 것입니다. 사진이 자신을 떠나 홀로 걷기 시작하고, 누군가의 곁으로 다가갈 수 있기를. 그렇게 소망하며 사진과 계속 마주하는 야마가미 신페이의 이번 작품에 많은 기대 바랍니다.\n\n[관련 이벤트]\nPURPLE 아티스트 토크\n일시: 2027년 1월 23일 17:00~18:30\n패널: 야마가미 신페이, 히메노 노조미, 마치구치 케이 (MATCH and Company Co., Ltd.)\n참가비: 2000엔 (선착순)\n※ 이벤트 상세 내용 및 신청 방법은 공식 홈페이지를 확인해 주시기 바랍니다."
+        },
+        "en": {
+          "title": "Shimpei Yamagami \"TAO\"",
+          "description": "The latest exhibition by photographer Shimpei Yamagami, currently attracting attention both in Japan and abroad, will be held at PURPLE and Roll (Tokyo). Titled \"TAO\", this exhibition displays and sells two works made in his early twenties when he first started photography: his debut work \"Primo\" (2005-2006) and his subsequent work \"Flat\" (2006-2007), after a span of about 20 years. In addition, a photobook with the same title will be published by Akaaka. \"Primo\" is a work capturing Shimpei Yamagami's beloved grandmother and the presence of those around her. Although it is personal photography, this work somehow lacks a subjective trace; to borrow his own words, it vividly reflects his perspective on photography: \"It doesn't look that way because you look at it that way; it looks that way because it is that way.\" On the other hand, \"Flat\" is the only photograph directed at himself, captured during a process where his mind and body gradually collapsed afterwards, and as the title suggests, it was created amidst \"the sensation of the world becoming completely flat.\"\n\nThese two works, which could even be said to have been \"necessary for him to live\" at the time, may have contrasting motivations in their creation process. However, for Shimpei Yamagami, who is living now and still living with photography, these two works are both a source and, at the same time, tributaries through which new paths will open up as viewed from the present standpoint. May the photographs leave him, begin to walk alone, and draw close to someone. Please look forward to this new work by Shimpei Yamagami, who continues to face photography with such a wish.\n\n[Related Event]\nPURPLE Artist Talk\nDate & Time: January 23, 2027, 17:00~18:30\nSpeakers: Shimpei Yamagami, Nozomi Himeno, Kei Machiguchi (MATCH and Company Co., Ltd.)\nFee: 2000 yen (first-come, first-served basis)\n*Please check the official website for event details and application methods."
+        }
+      },
+      "poster_image_url": "https://cdn.prod.tabdev.net/asset_files/uploaded/2026-12/531ec13f/3e7e9c73-3e85-4936-8cd4-b63de9356af5.jpg",
+      "description": "現在国内外で注目を集める写真家・山上新平の最新展をPURPLEとRoll（東京）で開催します。“TAO”と題した本展では、写真を始めた20代前半に制作した初作『Primo』（2005-2006）と次作『Flat』（2006-2007）の2作品を約20年という時間を経て展示、販売します。また、赤々舎より同タイトルの写真集を刊行します。『Primo』は山上にとって最愛の人である祖母とその周辺の存在を写した作品です。私写真でありながらも、なぜか主観的な気配が感じられない本作は、彼自身の言葉を借りるならば「そう見るから、そうなるのではなく、そうあるから、そう見える」という写真に対しての眼差しが如実に表れているように思います。一方『Flat』は、その後徐々に心身が崩壊していく過程で写し取った唯一自身へ向けた写真であり、その題名が示す通り「どんどん世界が真っ平らになっていく感覚」の中で制作した作品です。\n\n当時、自分が“生きるために必要だった”とも言えるこの2つの作品は、制作過程におけるその動機においては相反しているのかもしれません。ですが、今を生きている、今も写真と共に生きている山上にとってこの2作品は源流でもあり、同時に現地点から見つめることによってまた新たな道が開かれていく支流にもなることでしょう。写真が自分から離れ、一人歩きを始め、誰かのもとに歩み寄っていきますように。そう願いながら写真と向き合い続ける山上新平の本作に、どうぞご期待ください。\n\n[関連イベント]\nPURPLEアーティストトーク\n日時: 2027年1月23日17:00〜18:30\n登壇者: 山上新平、姫野希美、町⼝景（MATCH and Company Co., Ltd.）\n料金: 2000円（先着順）\n※イベント詳細・お申し込み方法は公式ホームページよりご確認ください。",
+      "medium": "photo",
+      "exhibition_type": "solo",
+      "genre_tags": [],
+      "fee_type": "free",
+      "price_min": null,
+      "price_max": null,
+      "start_date": "2027-01-15",
+      "end_date": "2027-02-06",
+      "status": "upcoming",
+      "open_hours": null,
+      "venue": {
+        "id": "98dfee56f137",
+        "name": "Roll",
+        "lang": "en",
+        "tr": {
+          "ko": {
+            "name": "롤"
+          },
+          "ja": {
+            "name": "ロール"
+          }
+        },
+        "region": "市ヶ谷、神楽坂",
+        "district": null,
+        "lat": 35.70246779203639,
+        "lng": 139.74224402446748
+      },
+      "artists": [
+        {
+          "id": "b28d8da0584b",
+          "name": "山上新平",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "야마가미 신페이"
+            },
+            "en": {
+              "name": "Shinpei Yamagami"
+            }
+          }
+        }
+      ],
+      "source_url": "https://www.tokyoartbeat.com/events/-/Shimpei-Yamagami-Tao/roll/2027-01-15",
+      "featured": false,
+      "popularity_score": null
+    },
+    {
+      "id": "13d2df79df1b",
+      "source": "tokyo_art_beat",
+      "title": "山上新平 「TAO」",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "title": "야마가미 신페이 「TAO」",
+          "description": "현재 국내외에서 주목받는 사진작가 야마가미 신페이의 최신 전시를 PURPLE과 Roll(도쿄)에서 개최합니다. ‘TAO’라는 제목의 이번 전시는 사진을 시작한 20대 초반에 제작한 첫 작품 『Primo』(2005-2006)와 다음 작품 『Flat』(2006-2007) 두 작품을 약 20년이라는 시간을 거쳐 전시 및 판매합니다. 또한 아카아카샤(赤々舎)에서 동명의 사진집을 간행합니다. 『Primo』는 야마가미에게 가장 소중한 사람인 할머니와 그 주변의 존재를 담은 작품입니다. 사적인 사진이면서도 왠지 주관적인 기색이 느껴지지 않는 본작은, 그의 말을 빌리자면 “그렇게 보기 때문에 그렇게 되는 것이 아니라, 그렇게 존재하기 때문에 그렇게 보인다”라는 사진을 향한 시선이 뚜렷하게 드러나고 있는 듯합니다. 한편 『Flat』은 그 후 서서히 심신이 붕괴되어 가는 과정에서 포착한 유일하게 자신을 향한 사진이며, 그 제목이 나타내듯 ‘점점 세상이 아주 평평해져 가는 감각’ 속에서 제작한 작품입니다.\n\n당시 자신이 ‘살아가기 위해 필요했다’고도 할 수 있는 이 두 작품은 제작 과정에서의 그 동기라는 면에서는 상반될지도 모릅니다. 하지만 지금을 살아가고 있으며 지금도 사진과 함께 살아가고 있는 야마가미에게 이 두 작품은 원류이기도 하며, 동시에 현재 시점에서 바라봄으로써 또 다른 길이 열려가는 지류가 되기도 할 것입니다. 사진이 자신을 떠나 홀로 걷기 시작하고, 누군가의 곁으로 다가갈 수 있기를. 그렇게 소망하며 사진과 계속 마주하는 야마가미 신페이의 이번 작품에 많은 기대 바랍니다.\n\n[관련 이벤트]\n1. PURPLE 아티스트 토크\n일시: 2026년 12월 20일 15:00~16:30\n패널: 야마가미 신페이, 히메노 노조미\n참가비: 1000엔 (예약 우선)\n2. WORKSHOP 체인 스티치로 문자를 꿰매는 시간\n일시: 2026년 12월 27일 10:00~12:00\n참가비: 3000엔 (사전 신청 필수)\n※ 이벤트 상세 내용 및 신청 방법은 공식 홈페이지를 확인해 주시기 바랍니다."
+        },
+        "en": {
+          "title": "Shimpei Yamagami \"TAO\"",
+          "description": "The latest exhibition by photographer Shimpei Yamagami, currently attracting attention both in Japan and abroad, will be held at PURPLE and Roll (Tokyo). Titled \"TAO\", this exhibition displays and sells two works made in his early twenties when he first started photography: his debut work \"Primo\" (2005-2006) and his subsequent work \"Flat\" (2006-2007), after a span of about 20 years. In addition, a photobook with the same title will be published by Akaaka. \"Primo\" is a work capturing Shimpei Yamagami's beloved grandmother and the presence of those around her. Although it is personal photography, this work somehow lacks a subjective trace; to borrow his own words, it vividly reflects his perspective on photography: \"It doesn't look that way because you look at it that way; it looks that way because it is that way.\" On the other hand, \"Flat\" is the only photograph directed at himself, captured during a process where his mind and body gradually collapsed afterwards, and as the title suggests, it was created amidst \"the sensation of the world becoming completely flat.\"\n\nThese two works, which could even be said to have been \"necessary for him to live\" at the time, may have contrasting motivations in their creation process. However, for Shimpei Yamagami, who is living now and still living with photography, these two works are both a source and, at the same time, tributaries through which new paths will open up as viewed from the present standpoint. May the photographs leave him, begin to walk alone, and draw close to someone. Please look forward to this new work by Shimpei Yamagami, who continues to face photography with such a wish.\n\n[Related Event]\n1. PURPLE Artist Talk\nDate & Time: December 20, 2026, 15:00~16:30\nSpeakers: Shimpei Yamagami, Nozomi Himeno\nFee: 1000 yen (reservations prioritized)\n2. WORKSHOP Time to sew letters with chain stitch\nDate & Time: December 27, 2026, 10:00~12:00\nFee: 3000 yen (advance registration required)\n*Please check the official website for event details and application methods."
+        }
+      },
+      "poster_image_url": "https://cdn.prod.tabdev.net/asset_files/uploaded/2026-12/531ec13f/3e7e9c73-3e85-4936-8cd4-b63de9356af5.jpg",
+      "description": "現在国内外で注目を集める写真家・山上新平の最新展をPURPLEとRoll（東京）で開催します。“TAO”と題した本展では、写真を始めた20代前半に制作した初作『Primo』（2005-2006）と次作『Flat』（2006-2007）の2作品を約20年という時間を経て展示、販売します。また、赤々舎より同タイトルの写真集を刊行します。『Primo』は山上にとって最愛の人である祖母とその周辺の存在を写した作品です。私写真でありながらも、なぜか主観的な気配が感じられない本作は、彼自身の言葉を借りるならば「そう見るから、そうなるのではなく、そうあるから、そう見える」という写真に対しての眼差しが如実に表れているように思います。一方『Flat』は、その後徐々に心身が崩壊していく過程で写し取った唯一自身へ向けた写真であり、その題名が示す通り「どんどん世界が真っ平らになっていく感覚」の中で制作した作品です。\n\n当時、自分が“生きるために必要だった”とも言えるこの2つの作品は、制作過程におけるその動機においては相反しているのかもしれません。ですが、今を生きている、今も写真と共に生きている山上にとってこの2作品は源流でもあり、同時に現地点から見つめることによってまた新たな道が開かれていく支流にもなることでしょう。写真が自分から離れ、一人歩きを始め、誰かのもとに歩み寄っていきますように。そう願いながら写真と向き合い続ける山上新平の本作に、どうぞご期待ください。\n\n[関連イベント]\n1. PURPLEアーティストトーク\n日時: 2026年12月20日15:00〜16:30\n登壇者: 山上新平、姫野希美\n料金: 1000円（予約優先）\n2. WORKSHOP チェーンステッチで、文字を縫う時間\n日時: 2026年12月27日10:00〜12:00\n料金: 3000円（要事前申込み）\n※イベント詳細・お申し込み方法は公式ホームページよりご確認ください。",
+      "medium": "photo",
+      "exhibition_type": "solo",
+      "genre_tags": [],
+      "fee_type": "free",
+      "price_min": null,
+      "price_max": null,
+      "start_date": "2026-12-09",
+      "end_date": "2026-12-27",
+      "status": "upcoming",
+      "open_hours": null,
+      "venue": {
+        "id": "ccea32f45898",
+        "name": "PURPLE",
+        "lang": "en",
+        "tr": {
+          "ko": {
+            "name": "PURPLE"
+          },
+          "ja": {
+            "name": "PURPLE"
+          }
+        },
+        "region": "京都府",
+        "district": null,
+        "lat": 35.01004,
+        "lng": 135.7537
+      },
+      "artists": [
+        {
+          "id": "b28d8da0584b",
+          "name": "山上新平",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "야마가미 신페이"
+            },
+            "en": {
+              "name": "Shinpei Yamagami"
+            }
+          }
+        }
+      ],
+      "source_url": "https://www.tokyoartbeat.com/events/-/Shimpei-Yamagami-Tao/purple/2026-12-09",
+      "featured": false,
+      "popularity_score": null
+    },
+    {
+      "id": "fee02052afc3",
+      "source": "tokyo_art_beat",
+      "title": "「The Chatterboxes ―表現と語りのつながるところ―」",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "title": "\"The Chatterboxes ―표현과 이야기가 이어지는 곳―\"",
+          "description": "우리 사회는 다양한 젠더를 받아들이기 시작했습니다. 그러나 태어날 때부터 남녀로 분류되는 시스템은 여전히 뿌리 깊고, 여성은 그 속에서 많은 제약을 받고 있습니다. 미술 영역에서도 교육과 비평에는 남성 우위의 구조가 남아 있으며, 여성 미술가는 미술사에서의 맥락이 끊기기 쉽습니다. 이러한 배경 속에서 \"Chatterbox\"는 서로 다른 세대의 여성 4명에 의한 개인전과 좌담회를 결합한 시리즈로서 2020~2025년에 5회 개최되었습니다. 전시에서는 각 작가에 의한 독자적인 주제가 전개되었고, 좌담회에서는 여성으로 살아가는 것과 가족·교육·사회와의 관계가 작품 제작에 미치는 영향 등이 솔직하게 이야기되었습니다. 이러한 작품과 말의 교차를 통해 공감과 이질감이 피어올랐고, 세대를 뛰어넘는 느슨한 연대로 변화해 갔습니다. 본 전시에서는 지금까지 참가한 15명의 작품이 한자리에 모입니다. 다양한 소재와 기법에 의한 표현이 여성으로 살아온 작가들의 다양한 모습을 비춰줍니다. 또한 관객 참여형 전시를 통해 관람객 스스로도 Chatterbox(수다쟁이)가 되어, 표현과 이야기가 이어져 갈 것입니다.\n\n[관련 이벤트]\n1. 아티스트 토크\n일시: 2026년 12월 13일 14:00~\n패널: 참가 작가\n장소: 분보도 갤러리\n요금: 무료 (사전 신청 불필요)\n2. 라운드 토크\n일시: 2026년 12월 20일 15:00~\n장소: 분보도 갤러리\n요금: 무료 (사전 신청 우선, 정원 15명)\n※ 이벤트 상세 내용 및 신청 방법은 공식 홈페이지를 확인해 주세요."
+        },
+        "en": {
+          "title": "\"The Chatterboxes ―Where Expression and Narrative Connect―\"",
+          "description": "Our society has begun to embrace diverse genders. However, the system of sorting people into male and female from birth remains deeply rooted, and women face many constraints within it. Even in the realm of art, male-dominated structures persist in education and criticism, and female artists often find their connections in art history disrupted. Against this backdrop, \"Chatterbox\" was held five times between 2020 and 2025 as a series combining solo exhibitions and panel discussions by four women of different generations. The exhibitions explored each artist's unique themes, while the panel discussions featured candid conversations about living as a woman and the influence of family, education, and society on their creative work. Through this intersection of artworks and words, empathy and a sense of dissonance arose, transforming into a loose, cross-generational solidarity. This exhibition brings together the works of all 15 artists who have participated thus far. Expressions using various materials and techniques reflect the diverse ways of being of artists who have lived as women. Furthermore, through an interactive exhibition format, visitors themselves will become Chatterboxes, connecting expression and narrative.\n\n[Related Events]\n1. Artist Talk\nDate and Time: December 13, 2026, from 14:00\nSpeakers: Participating artists\nVenue: Bumpodo Gallery\nFee: Free (No registration required)\n2. Round Talk\nDate and Time: December 20, 2026, from 15:00\nVenue: Bumpodo Gallery\nFee: Free (Registration prioritized, capacity 15 people)\n* Please check the official website for event details and registration methods."
+        }
+      },
+      "poster_image_url": "https://cdn.prod.tabdev.net/asset_files/uploaded/2026-12/9d674e57/0e3b6725-bb85-47ce-bb0c-7e7f1d7c410e.jpg",
+      "description": "私たちの社会は多様なジェンダーを受け入れ始めています。しかし、生まれたときから男女に振り分けられる仕組みは今なお根強く、女性はそのなかで多くの制約を受けています。美術の領域でも教育や批評には男性優位の構造が残り、女性の美術家は美術史におけるつながりが途切れがちです。こうした背景のもと「Chatterbox」は異なる世代の女性4名による個展と座談会を組み合わせたシリーズとして、2020〜2025年に5回開催されました。展示では各作家による独自のテーマが展開され、座談会では女性として生きることや家族・教育・社会との関わりが制作に及ぼす影響などが、率直に語られました。このような作品と言葉の交差によって、共感と違和が立ち上がり、世代を越えたゆるやかな連帯へと変化していきました。本展ではこれまでに参加した15名の作品が一堂に会します。さまざまな素材と技法による表現が、女性を生きてきた作家たちの多様なあり方を映し出します。また、観客参加型の展示によって来場者自身もChatterbox（おしゃべりな人）となり、表現と語りがつながっていくでしょう。\n\n[関連イベント]\n1. アーティストトーク\n日時: 2026年12月13日14:00〜\n登壇者: 参加作家\n会場: 文房堂ギャラリー\n料金: 無料（事前申込み不要）\n2. ラウンドトーク\n日時: 2026年12月20日15:00〜\n会場: 文房堂ギャラリー\n料金: 無料（事前申込み優先、定員15名）\n※イベント詳細・お申し込み方法は公式ホームページよりご確認ください。",
+      "medium": "mixed",
+      "exhibition_type": "group",
+      "genre_tags": [],
+      "fee_type": "free",
+      "price_min": null,
+      "price_max": null,
+      "start_date": "2026-12-10",
+      "end_date": "2026-12-22",
+      "status": "upcoming",
+      "open_hours": null,
+      "venue": {
+        "id": "77183a3d276c",
+        "name": "文房堂ギャラリー",
+        "lang": "ja",
+        "tr": {
+          "ko": {
+            "name": "분포도 갤러리"
+          },
+          "en": {
+            "name": "Bunpodo Gallery"
+          }
+        },
+        "region": "竹橋、水道橋、末広町",
+        "district": null,
+        "lat": 35.69528975708271,
+        "lng": 139.76092872871465
+      },
+      "artists": [
+        {
+          "id": "4c7d8fd3d3ae",
+          "name": "阿部尊美",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "아베 타카미"
+            },
+            "en": {
+              "name": "Takami Abe"
+            }
+          }
+        },
+        {
+          "id": "3c4b5582f482",
+          "name": "飯沼知寿子",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "이이누마 치즈코"
+            },
+            "en": {
+              "name": "Chizuko Iinuma"
+            }
+          }
+        },
+        {
+          "id": "8416de6a4d46",
+          "name": "いぐちなほ",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "이구치 나호"
+            },
+            "en": {
+              "name": "Naho Iguchi"
+            }
+          }
+        },
+        {
+          "id": "2b328bfca2ae",
+          "name": "糸数都",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "이스카즈 미야코"
+            },
+            "en": {
+              "name": "Miyako Itokazu"
+            }
+          }
+        },
+        {
+          "id": "ef9c3d9a6207",
+          "name": "大島美枝子",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "오시마 미에코"
+            },
+            "en": {
+              "name": "Mieko Oshima"
+            }
+          }
+        },
+        {
+          "id": "da54e94cc083",
+          "name": "木村瞳",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "키무라 히토미"
+            },
+            "en": {
+              "name": "Hitomi Kimura"
+            }
+          }
+        },
+        {
+          "id": "ab896162e02e",
+          "name": "釘町一恵",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "쿠기마치 가즈에"
+            },
+            "en": {
+              "name": "Kazue Kugimachi"
+            }
+          }
+        },
+        {
+          "id": "cca4fe35dd2e",
+          "name": "コスター理穂",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "코스타 리호"
+            },
+            "en": {
+              "name": "Riho Coster"
+            }
+          }
+        },
+        {
+          "id": "406efcc597b8",
+          "name": "斎藤英子",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "사이토 에이코"
+            },
+            "en": {
+              "name": "Eiko Saito"
+            }
+          }
+        },
+        {
+          "id": "4b90914cc097",
+          "name": "竹田あけみ",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "다케다 아케미"
+            },
+            "en": {
+              "name": "Akemi Takeda"
+            }
+          }
+        },
+        {
+          "id": "cc9c8ae20c9e",
+          "name": "月兎",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "겟토"
+            },
+            "en": {
+              "name": "Getto"
+            }
+          }
+        },
+        {
+          "id": "e14152672bb5",
+          "name": "中西晴世",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "나카니시 하루요"
+            },
+            "en": {
+              "name": "Haruyo Nakanishi"
+            }
+          }
+        },
+        {
+          "id": "b05fcaaa9a42",
+          "name": "藤本珠恵",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "후지모토 주에"
+            },
+            "en": {
+              "name": "Jue Fujimoto"
+            }
+          }
+        },
+        {
+          "id": "65a4d8c8cb60",
+          "name": "山本裕子",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "야마모토 유코"
+            },
+            "en": {
+              "name": "Yuko Yamamoto"
+            }
+          }
+        },
+        {
+          "id": "b88be5578636",
+          "name": "湯口萌香",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "유구치 모에카"
+            },
+            "en": {
+              "name": "Moeka Yuguchi"
+            }
+          }
+        }
+      ],
+      "source_url": "https://www.tokyoartbeat.com/events/-/The-Chatterboxes/BDB94-A29/2026-12-10",
+      "featured": false,
+      "popularity_score": null
+    },
+    {
+      "id": "485b7c117fed",
+      "source": "tokyo_art_beat",
+      "title": "鈴木亜希保 「CORE」",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "title": "스즈키 아키호 \"CORE\"",
+          "description": "앞으로 열릴 예정인 사진전 『CORE』는 단순히 \"작품만 관람하는 갤러리\"가 아니라, 찾아주신 분들의 마음을 부모 감싸 안아 온전한 마음 그대로 편안히 안식을 취할 수 있는 \"따뜻한 셸터(대피소)\" 같은 공간이 되었으면 합니다."
+        },
+        "en": {
+          "title": "Akiho Suzuki \"CORE\"",
+          "description": "I hope that the upcoming photography exhibition \"CORE\" will not just be \"a gallery where you simply look at works,\" but rather a space like \"a warm shelter\" that gently embraces the hearts of visitors and allows them to feel a sense of relief and peace just as they are."
+        }
+      },
+      "poster_image_url": "https://cdn.prod.tabdev.net/asset_files/uploaded/2026-12/cd323372/7ab03c22-e42c-4446-9c41-348604628927.jpg",
+      "description": "これから生まれる写真展 『CORE』 は「作品を見るだけのギャラリー」ではなく、訪れた方々の心をそっと包み込みそのまんまの心でホッと安心できる、「あたたかなシェルター（避難所）」のような空間に出来たらと思っています。",
+      "medium": "photo",
+      "exhibition_type": "solo",
+      "genre_tags": [],
+      "fee_type": "free",
+      "price_min": null,
+      "price_max": null,
+      "start_date": "2026-12-13",
+      "end_date": "2026-12-20",
+      "status": "upcoming",
+      "open_hours": null,
+      "venue": {
+        "id": "7bf81267847a",
+        "name": "コ・クリエイション スペース イニニ",
+        "lang": "ja",
+        "tr": {
+          "ko": {
+            "name": "코크리에이션 스페이스 이니니"
+          },
+          "en": {
+            "name": "Co-creation Space Inini"
+          }
+        },
+        "region": "岐阜県",
+        "district": null,
+        "lat": 35.429091474159,
+        "lng": 136.75606135553122
+      },
+      "artists": [
+        {
+          "id": "00d1e4481f35",
+          "name": "鈴木亜希保",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "스즈키 아키호"
+            },
+            "en": {
+              "name": "Akiho Suzuki"
+            }
+          }
+        }
+      ],
+      "source_url": "https://www.tokyoartbeat.com/events/-/Akiho-Suzuki-Core/co-creation-space-inini/2026-12-13",
       "featured": false,
       "popularity_score": null
     }
@@ -143900,6 +144696,27 @@
       "country": "JP",
       "lat": 35.023240575842195,
       "lng": 135.7687187754631,
+      "website": null
+    },
+    {
+      "id": "77183a3d276c",
+      "name": "文房堂ギャラリー",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "분포도 갤러리"
+        },
+        "en": {
+          "name": "Bunpodo Gallery"
+        }
+      },
+      "venue_type": "other",
+      "region": "竹橋、水道橋、末広町",
+      "district": null,
+      "address": null,
+      "country": "JP",
+      "lat": 35.69528975708271,
+      "lng": 139.76092872871465,
       "website": null
     }
   ],
@@ -183083,6 +183900,279 @@
         },
         "en": {
           "name": "John Sypal / John Sypal"
+        }
+      }
+    },
+    {
+      "id": "43b37477d615",
+      "name": "リリアン・バスマン",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "릴리언 바스먼"
+        },
+        "en": {
+          "name": "Lillian Bassman"
+        }
+      }
+    },
+    {
+      "id": "ba07feb32412",
+      "name": "おがわまき",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "오가와 마키"
+        },
+        "en": {
+          "name": "Maki Ogawa"
+        }
+      }
+    },
+    {
+      "id": "d9b5b620089c",
+      "name": "さいとうえな",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "사이토 에나"
+        },
+        "en": {
+          "name": "Ena Saito"
+        }
+      }
+    },
+    {
+      "id": "fe13ebdf41d5",
+      "name": "平野将麻",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "히라노 쇼마"
+        },
+        "en": {
+          "name": "Shoma Hirano"
+        }
+      }
+    },
+    {
+      "id": "b28d8da0584b",
+      "name": "山上新平",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "야마가미 신페이"
+        },
+        "en": {
+          "name": "Shinpei Yamagami"
+        }
+      }
+    },
+    {
+      "id": "4c7d8fd3d3ae",
+      "name": "阿部尊美",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "아베 타카미"
+        },
+        "en": {
+          "name": "Takami Abe"
+        }
+      }
+    },
+    {
+      "id": "3c4b5582f482",
+      "name": "飯沼知寿子",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "이이누마 치즈코"
+        },
+        "en": {
+          "name": "Chizuko Iinuma"
+        }
+      }
+    },
+    {
+      "id": "8416de6a4d46",
+      "name": "いぐちなほ",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "이구치 나호"
+        },
+        "en": {
+          "name": "Naho Iguchi"
+        }
+      }
+    },
+    {
+      "id": "2b328bfca2ae",
+      "name": "糸数都",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "이스카즈 미야코"
+        },
+        "en": {
+          "name": "Miyako Itokazu"
+        }
+      }
+    },
+    {
+      "id": "ef9c3d9a6207",
+      "name": "大島美枝子",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "오시마 미에코"
+        },
+        "en": {
+          "name": "Mieko Oshima"
+        }
+      }
+    },
+    {
+      "id": "da54e94cc083",
+      "name": "木村瞳",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "키무라 히토미"
+        },
+        "en": {
+          "name": "Hitomi Kimura"
+        }
+      }
+    },
+    {
+      "id": "ab896162e02e",
+      "name": "釘町一恵",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "쿠기마치 가즈에"
+        },
+        "en": {
+          "name": "Kazue Kugimachi"
+        }
+      }
+    },
+    {
+      "id": "cca4fe35dd2e",
+      "name": "コスター理穂",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "코스타 리호"
+        },
+        "en": {
+          "name": "Riho Coster"
+        }
+      }
+    },
+    {
+      "id": "406efcc597b8",
+      "name": "斎藤英子",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "사이토 에이코"
+        },
+        "en": {
+          "name": "Eiko Saito"
+        }
+      }
+    },
+    {
+      "id": "4b90914cc097",
+      "name": "竹田あけみ",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "다케다 아케미"
+        },
+        "en": {
+          "name": "Akemi Takeda"
+        }
+      }
+    },
+    {
+      "id": "cc9c8ae20c9e",
+      "name": "月兎",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "겟토"
+        },
+        "en": {
+          "name": "Getto"
+        }
+      }
+    },
+    {
+      "id": "e14152672bb5",
+      "name": "中西晴世",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "나카니시 하루요"
+        },
+        "en": {
+          "name": "Haruyo Nakanishi"
+        }
+      }
+    },
+    {
+      "id": "b05fcaaa9a42",
+      "name": "藤本珠恵",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "후지모토 주에"
+        },
+        "en": {
+          "name": "Jue Fujimoto"
+        }
+      }
+    },
+    {
+      "id": "65a4d8c8cb60",
+      "name": "山本裕子",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "야마모토 유코"
+        },
+        "en": {
+          "name": "Yuko Yamamoto"
+        }
+      }
+    },
+    {
+      "id": "b88be5578636",
+      "name": "湯口萌香",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "유구치 모에카"
+        },
+        "en": {
+          "name": "Moeka Yuguchi"
+        }
+      }
+    },
+    {
+      "id": "00d1e4481f35",
+      "name": "鈴木亜希保",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "스즈키 아키호"
+        },
+        "en": {
+          "name": "Akiho Suzuki"
         }
       }
     }
