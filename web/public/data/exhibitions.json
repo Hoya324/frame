@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T02:21:55.057693+00:00",
+  "generated_at": "2026-12-11T09:13:41.761367+00:00",
   "exhibitions": [
     {
       "id": "aa1868e0dbbf",
@@ -60595,7 +60595,7 @@
       "price_max": null,
       "start_date": "2026-12-11",
       "end_date": "2027-03-07",
-      "status": "upcoming",
+      "status": "ongoing",
       "open_hours": null,
       "venue": {
         "id": "2ad008c9f8bd",
@@ -82530,7 +82530,7 @@
       "price_max": null,
       "start_date": "2026-09-12",
       "end_date": "2026-12-10",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "1c0b5a533c99",
@@ -116340,7 +116340,7 @@
       "price_max": null,
       "start_date": "2026-12-11",
       "end_date": "2026-12-13",
-      "status": "upcoming",
+      "status": "ongoing",
       "open_hours": null,
       "venue": {
         "id": "073fbcdb83aa",
@@ -123012,7 +123012,7 @@
       "price_max": null,
       "start_date": "2026-12-11",
       "end_date": "2026-12-16",
-      "status": "upcoming",
+      "status": "ongoing",
       "open_hours": null,
       "venue": {
         "id": "afe71f7d0299",
@@ -124189,7 +124189,7 @@
       "price_max": null,
       "start_date": "2026-12-11",
       "end_date": "2026-12-13",
-      "status": "upcoming",
+      "status": "ongoing",
       "open_hours": null,
       "venue": {
         "id": "ac97d40fd2bb",
@@ -124330,7 +124330,7 @@
       "price_max": null,
       "start_date": "2026-12-11",
       "end_date": "2027-02-28",
-      "status": "upcoming",
+      "status": "ongoing",
       "open_hours": null,
       "venue": {
         "id": "183df2495444",
@@ -125162,7 +125162,7 @@
           "description": "ソン・ヒョソプ個展\n固有名詞のための備忘録 1章\n2026.12.09(水)~12.14(月)\n11:00 -18:00\nopening 12.09 pm5\nギャラリーインデックス\nソウル市鍾路区仁寺洞ギル45, 3階"
         }
       },
-      "poster_image_url": "https://storage.googleapis.com/cr-resource/image/ed49522b808e2b35b83a8975a3dad0f7/galleryindex/650/8a6b0461133e30fc48f8ced7f622d037.jpg?_1796887801",
+      "poster_image_url": "https://storage.googleapis.com/cr-resource/image/ed49522b808e2b35b83a8975a3dad0f7/galleryindex/650/8a6b0461133e30fc48f8ced7f622d037.jpg?_1796979568",
       "description": "송효섭 개인전고유명사를 위한 비망록 1장2026.12.09(수)~12.14(월)11:00 -18:00opening 12.09 pm5갤러리 인덱스서울시 종로구 인사동길45, 3층",
       "medium": "photo",
       "exhibition_type": "curated",
@@ -125907,7 +125907,7 @@
       "price_max": null,
       "start_date": "2025-12-09",
       "end_date": "2026-12-10",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "89b5a26eb8a3",
@@ -126392,7 +126392,7 @@
       "price_max": null,
       "start_date": "2026-12-11",
       "end_date": "2026-12-13",
-      "status": "upcoming",
+      "status": "ongoing",
       "open_hours": null,
       "venue": {
         "id": "db60c3bc1f2a",
@@ -126592,7 +126592,7 @@
       "price_max": null,
       "start_date": "2026-12-11",
       "end_date": "2026-12-27",
-      "status": "upcoming",
+      "status": "ongoing",
       "open_hours": null,
       "venue": {
         "id": "db298c003733",
@@ -128055,7 +128055,7 @@
       "price_max": null,
       "start_date": "2026-12-04",
       "end_date": "2026-12-10",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "fa66fa67ffb6",
@@ -129696,7 +129696,7 @@
       "price_max": null,
       "start_date": "2026-12-11",
       "end_date": "2026-12-24",
-      "status": "upcoming",
+      "status": "ongoing",
       "open_hours": null,
       "venue": {
         "id": "fa66fa67ffb6",
@@ -130076,7 +130076,7 @@
           "description": "キム・ジョンア 写真展 SUBWAY BLUES 2026.12.16(水)～12.21(月) 11:00 -18:00 opening 12.16 pm 4 ギャラリーインデックス ソウル市鍾路区仁寺洞길45、3階"
         }
       },
-      "poster_image_url": "https://storage.googleapis.com/cr-resource/image/ed49522b808e2b35b83a8975a3dad0f7/galleryindex/650/8a6b0461133e30fc48f8ced7f622d037.jpg?_1796887803",
+      "poster_image_url": "https://storage.googleapis.com/cr-resource/image/ed49522b808e2b35b83a8975a3dad0f7/galleryindex/650/8a6b0461133e30fc48f8ced7f622d037.jpg?_1796979569",
       "description": "김정아 사진전SUBWAY BLUES2026.12.16(수)~12.21(월)11:00 -18:00opening 12.16 pm4갤러리 인덱스서울시 종로구 인사동길45, 3층",
       "medium": "photo",
       "exhibition_type": "curated",
@@ -131027,7 +131027,7 @@
       "price_max": null,
       "start_date": "2026-12-11",
       "end_date": "2026-12-27",
-      "status": "upcoming",
+      "status": "ongoing",
       "open_hours": null,
       "venue": {
         "id": "50bfb163ce9a",
@@ -132476,6 +132476,570 @@
       },
       "artists": [],
       "source_url": "https://www.tokyoartbeat.com/events/-/Art-Fair-Beppu-Spring-2027/Amu/2027-01-30",
+      "featured": false,
+      "popularity_score": null
+    },
+    {
+      "id": "eddb9b296955",
+      "source": "tokyo_art_beat",
+      "title": "岩合光昭 「GORONGOSA ―復活する野生―」",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "title": "이와고 미츠아키 'GORONGOSA ―부활하는 야생―'",
+          "description": "본전은 캐논 마케팅 자바라가 기획 및 제작하고 WWF 자일본이 판매하는 '2027 캘린더' 사진전입니다. 동물 사진작가 이와고 미츠아키 씨가 아프리카 동남부 모잠비크의 고롱고사 국립공원(GORONGOSA)에서 내전으로 인한 절멸 위기에서 부활한 야생동물을 촬영한 작품 약 20점을 소개합니다. 캘린더 수록 작품 외에도 본전을 위해 새로 촬영한 신작도 전시합니다.\n\n[관련 이벤트]\n토크 이벤트\n일시: 2027년 1월 30일 17:00~\n장소: 도쿄·시나가와 CANON S TOWER 3층 CANON HALL S (사전 예약 필요)\n※이벤트 상세 및 신청 방법은 공식 홈페이지에서 확인해 주세요."
+        },
+        "en": {
+          "title": "Mitsuaki Iwago \"GORONGOSA: The Rebirth of the Wild\"",
+          "description": "This exhibition is a photography exhibition for the \"2027 Calendar,\" planned and produced by Canon Marketing Japan and sold by WWF Japan. It features about 20 works by animal photographer Mitsuaki Iwago, who captured wildlife that recovered from the brink of extinction due to civil war in Gorongosa National Park in southeastern Africa, Mozambique. In addition to works featured in the calendar, newly shot works for this exhibition will also be displayed.\n\n[Related Event]\nTalk Event\nDate and Time: January 30, 2027, from 17:00\nVenue: CANON HALL S, 3rd Floor, CANON S TOWER, Shinagawa, Tokyo (Advance registration required)\n*Please check the official website for event details and application methods."
+        }
+      },
+      "poster_image_url": "https://cdn.prod.tabdev.net/asset_files/uploaded/2026-12/917d8683/fe25ae82-0687-42f9-8a6f-dfc59ce4ff84.jpg",
+      "description": "本展は、キヤノンマーケティングジャパンが企画制作を手掛け、WWFジャパンが販売する「2027カレンダー」の写真展です。動物写真家 岩合光昭氏がアフリカ南東部・モザンビークの国立公園ゴロンゴーザ（GORONGOSA）で、内戦による絶滅の危機から復活した野生動物を撮影した作品約20点を紹介します。カレンダー掲載作品のほか、本展のために撮りおろした新作も展示します。\n\n[関連イベント]\nトークイベント\n日時: 2027年1月30日17:00〜\n会場: 東京・品川 CANON S TOWER 3階 CANON HALL S（要事前申込み）\n※イベント詳細・お申し込み方法は公式ホームページよりご確認ください。",
+      "medium": "photo",
+      "exhibition_type": "solo",
+      "genre_tags": [],
+      "fee_type": "free",
+      "price_min": null,
+      "price_max": null,
+      "start_date": "2027-01-27",
+      "end_date": "2027-03-04",
+      "status": "upcoming",
+      "open_hours": null,
+      "venue": {
+        "id": "264da55cd4ca",
+        "name": "オープンギャラリー1・2",
+        "lang": "ja",
+        "tr": {
+          "ko": {
+            "name": "오픈 갤러리 1・2"
+          },
+          "en": {
+            "name": "Open Gallery 1・2"
+          }
+        },
+        "region": "天王洲、品川",
+        "district": null,
+        "lat": 35.62571436431203,
+        "lng": 139.74076925334083
+      },
+      "artists": [
+        {
+          "id": "7d9df4aeaf3b",
+          "name": "岩合光昭",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "이와고 미츠아키"
+            },
+            "en": {
+              "name": "Mitsuaki Iwago"
+            }
+          }
+        }
+      ],
+      "source_url": "https://www.tokyoartbeat.com/events/-/Mitsuaki-Iwago-Gorongosa/2-E174-B58/2027-01-27",
+      "featured": false,
+      "popularity_score": null
+    },
+    {
+      "id": "a0aa065306a2",
+      "source": "tokyo_art_beat",
+      "title": "「『small MUJI』展 ―日用品のたのしみ方―」",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "title": "「'small MUJI'전 ―일용품을 즐기는 방법―」",
+          "description": "무인도를 전개하는 주식회사 료힌케이카쿠는 '무인도 긴자' 내의 ATELIER MUJI GINZA에서 2027년 1월 18일(월)부터 5월 9일(일)까지 기획전 'small MUJI'전 ―일용품을 즐기는 방법―을 개최합니다. 본전은 미니어처 사진가이자 미타테 작가인 다나카 다쓰야 씨와 함께 무인도의 상품을 사용하여 친숙한 일용품을 다양한 일상의 풍경으로 빗댄 작품을 소개하는 전람회입니다. 2019년 헬싱키(핀란드)를 기점으로 지금까지 도쿄 등 전 세계 7도시를 순회해 온 'small MUJI'전의 집대성으로서 다시 한번 도쿄·긴자에서 개최합니다. 일용품을 평소와는 다른 관점에서 다시 바라보고 '미타테'라는 표현을 통해 일용품의 새로운 매력과 즐기는 방법을 제안합니다. 이번 전람회에서는 기존 작품 외에도 신작 거대 디오라마 〈마을의 이목구비, 전부 무인〉을 전시합니다.\n\n전시장에서는 헬싱키, 긴자, 오사카, 싱가포르, 베이징, 뉴욕, 홍콩 등 각지의 문화와 삶을 만나면서 탄생한 '그 땅다운 풍경'을 일용품으로 표현한 디오라마와 함께 순회 여행을 되돌아봅니다. 친숙한 일용품이 거리와 자연, 다양한 삶의 풍경으로 변하는 작품을 통해 평소 무심코 사용하던 것 속에서 새로운 발견과 장난기를 발견하는 즐거움을 전달합니다. 신작 거대 디오라마 〈마을의 이목구비, 전부 무인〉은 무인도 상품을 1,600점 이상 사용하여 2m×5m 크기로 도쿄의 거리를 표현한 작품입니다. 2023년 긴자 전람회에서는 긴자의 거리를 재현했지만, 이번에는 도쿄 전체로 시점을 넓혀 도쿄 스카이트리, 시부야 스크램블 교차로, 가몬·나카미세 등 도쿄의 다양한 명소와 거리 풍경을 응축하고 있습니다. 앞쪽에서 안쪽으로 갈수록 상품의 크기를 점차 작게 배치하여 원근감이 있는 풍경을 만들어냈으며, 작품 속에 숨겨진 도쿄의 명소를 찾는 것도 즐거움 중 하나입니다. 이외에도 신작을 포함한 무인도 상품으로 삶을 표현한 작품과 각 도시의 디오라마 작품도 다수 소개합니다."
+        },
+        "en": {
+          "title": "\"'small MUJI' Exhibition: How to Enjoy Daily Goods\"",
+          "description": "Ryohin Keikaku Co., Ltd., which operates MUJI, will hold the special exhibition \"'small MUJI' Exhibition: How to Enjoy Daily Goods\" at ATELIER MUJI GINZA inside \"MUJI Ginza\" from Monday, January 18 to Sunday, May 9, 2027. This exhibition, created in collaboration with miniature photographer and mitate artist Tatsuya Tanaka, introduces works that use MUJI products to liken familiar daily goods to various everyday landscapes. Starting from Helsinki, Finland in 2019, this exhibition is held once again in Ginza, Tokyo, as the culmination of the \"small MUJI\" exhibition that has toured seven cities worldwide, including Tokyo. It re-examines daily goods from a different perspective than usual and proposes new charms and ways to enjoy daily goods through the expression of \"mitate\" (metaphorical assemblage). In addition to previous works, this exhibition features a new gigantic diorama titled 〈Town Landmarks, All MUJI〉.\n\nAt the venue, visitors can look back on the tour's journey along with dioramas expressing \"landscapes unique to the land\" born from encounters with the culture and daily life of various locations, including Helsinki, Ginza, Osaka, Singapore, Beijing, New York, and Hong Kong. Through works where familiar daily goods transform into streets, nature, and various lifestyle landscapes, the exhibition conveys the joy of finding new discoveries and playfulness in things usually used without a second thought. The new gigantic diorama, 〈Town Landmarks, All MUJI〉, is a work measuring 2m x 5m that depicts the streets of Tokyo using over 1,600 MUJI products. While the 2023 exhibition in Ginza recreated the streets of Ginza, this time the perspective is expanded to Tokyo as a whole, condensing various famous spots and streetscapes of Tokyo such as Tokyo Skytree, Shibuya Scramble Crossing, and Kaminarimon-Nakamise. By placing products in gradually smaller sizes from the front to the back, a scenery with depth is created, and searching for hidden Tokyo landmarks within the work is part of the fun. In addition, many other works depicting daily life using MUJI products, including new works and diorama works from various cities, will be introduced."
+        }
+      },
+      "poster_image_url": "https://cdn.prod.tabdev.net/asset_files/uploaded/2026-12/b6ffdce3/cb97de86-d8cf-40e2-8202-7cc624b0e3e1.jpg",
+      "description": "無印良品を展開する株式会社良品計画は、「無印良品 銀座」内のATELIER MUJI GINZAにて、2027年1月18日（月）から5月9日（日）まで、企画展「『small MUJI』展 ―日用品のたのしみ方―」を開催します。本展は、ミニチュア写真家・見立て作家の田中達也氏とともに、無印良品の商品を用いて、身近な日用品をさまざまな日常の風景に見立てた作品を紹介する展覧会です。2019年のヘルシンキ（フィンランド）を起点に、これまで東京など世界7都市を巡回してきた『small MUJI』展の集大成として、再び東京・銀座で開催します。日用品をいつもとは違う視点から見つめ直し、「見立て」という表現を通して、日用品の新たな魅力や楽しみ方を提案します。今回の展覧会では、これまでの作品のほか、新作の巨大ジオラマ〈まちの目印、ぜんぶ無印〉を展示します。\n\n会場では、ヘルシンキ、銀座、大阪、シンガポール、北京、ニューヨーク、香港と、各地の文化や暮らしと出会うことで生まれた「その土地らしい風景」を日用品で表現したジオラマとともに、巡回の旅を振り返ります。身近な日用品が街や自然、さまざまな暮らしの風景へと変わる作品を通じて、普段何気なく使っているものの中に、新たな発見や遊び心を見いだす楽しさを伝えます。新作の巨大ジオラマ〈まちの目印、ぜんぶ無印〉は、無印良品の商品を1,600点以上使用し、2m×5mの大きさで東京の街を表現した作品です。2023年の銀座での展覧会では銀座の街を再現しましたが、今回は東京全体へと視点を広げ、東京スカイツリーや渋谷スクランブル交差点、雷門・仲見世など、東京のさまざまな名所や街の風景を凝縮しています。手前から奥に向かって商品の大きさを徐々に小さく配置することで奥行きのある景色をつくり出しており、作品に隠れた東京の名所を探すのも楽しみのひとつです。このほか、新作を含む無印良品の商品で暮らしを表現した作品や各都市のジオラマ作品も多数紹介します。",
+      "medium": "photo",
+      "exhibition_type": "solo",
+      "genre_tags": [],
+      "fee_type": "free",
+      "price_min": null,
+      "price_max": null,
+      "start_date": "2027-01-18",
+      "end_date": "2027-05-09",
+      "status": "upcoming",
+      "open_hours": null,
+      "venue": {
+        "id": "c8d315cf633e",
+        "name": "ATELIER MUJI GINZA",
+        "lang": "en",
+        "tr": {
+          "ko": {
+            "name": "ATELIER MUJI GINZA"
+          },
+          "ja": {
+            "name": "ATELIER MUJI GINZA"
+          }
+        },
+        "region": "銀座、丸の内",
+        "district": null,
+        "lat": 35.67328570869451,
+        "lng": 139.7655380058127
+      },
+      "artists": [
+        {
+          "id": "598ce84a3f31",
+          "name": "田中達也",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "다나카 타츠야"
+            },
+            "en": {
+              "name": "Tatsuya Tanaka"
+            }
+          }
+        }
+      ],
+      "source_url": "https://www.tokyoartbeat.com/events/-/Small-Muji-Exhibition-Enjoying-Everyday-Items/E7-C4-D807/2027-01-18",
+      "featured": false,
+      "popularity_score": null
+    },
+    {
+      "id": "8ba95aaa02ef",
+      "source": "tokyo_art_beat",
+      "title": "ジェニファー・ジェラルド 「Word is precious means」",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "title": "제니퍼 제럴드 「Word is precious means」",
+          "description": "「Word is precious means to express ourselves. It's very useful handkerchief for your vivid life.」\n(노브랜드 손수건 패키지에 적힌 문구)\n\nLavender Opener Chair에서는 제니퍼 제럴드에 의한 아상블라주 시리즈를 전시합니다. 작품은 네 가지 소재로 구성되어 있습니다. 빛의 사진, 다이아몬드풍 이어링, 빈티지 손수건, 그리고 그 패키지입니다. 선물로서의 손수건이 계급의 표식이 되는 것은 소재의 가격 때문만은 아닙니다. 소재에 따라 흡수성이 다르고, 스타일뿐만 아니라 실용을 위해 손수건을 사용하는 사람에게는 그 흡수성이야말로 중요하기 때문입니다.\n본 전시는 Studio GROSS에서의『Tu quoque Manual』 런칭과 병행하여 진행되며, 더불어 이벤트 \"Phases of Play\"를 구성합니다. 2026년 12월 12일·13일 양일간, 두 전시장 사이를 오가며 즐겨보시기 바랍니다."
+        },
+        "en": {
+          "title": "Jennifer Gerard \"Word is precious means\"",
+          "description": "\"Word is precious means to express ourselves. It's very useful handkerchief for your vivid life.\"\n(Text printed on the packaging of an unbranded handkerchief)\n\nLavender Opener Chair presents an assemblage series by Jennifer Gerard. The work is composed of four materials: a photograph of light, diamond-like earrings, a vintage handkerchief, and its packaging. A handkerchief as a gift becomes a marker of class not solely due to the price of the material. Because absorbency varies by material, for those who use handkerchiefs not just for style but for practical purposes, that absorbency is precisely what matters.\nHeld in parallel with the launch of \"Tu quoque Manual\" at Studio GROSS, this exhibition together constitutes the event \"Phases of Play\". We invite you to move back and forth between the two venues over the two days of December 12 and 13, 2026."
+        }
+      },
+      "poster_image_url": null,
+      "description": "「Word is precious means to express ourselves. It's very useful handkerchief for your vivid life.」\n（ノーブランド品のハンカチのパッケージに記された文言）\n\nLavender Opener Chairでは、ジェニファー・ジェラルドによるアッサンブラージュ・シリーズを展示します。作品は四つの素材から構成されています。光の写真、ダイヤモンド風のイヤリング、ヴィンテージのハンカチ、そしてそのパッケージです。贈り物としてのハンカチが階級の印となるのは、素材の価格だけの理由ではありません。素材によって吸水性が異なり、スタイルのためだけでなく実用のためにハンカチを使う人にとって、その吸水性こそが重要だからです。\n本展は、Studio GROSSでの『Tu quoque Manual』ローンチと並行して行われ、あわせてイベント「Phases of Play」を構成します。2026年12月12日・13日の二日間、二つの会場を行き来してみてください。",
+      "medium": "photo",
+      "exhibition_type": "solo",
+      "genre_tags": [],
+      "fee_type": "free",
+      "price_min": null,
+      "price_max": null,
+      "start_date": "2026-12-12",
+      "end_date": "2027-02-08",
+      "status": "upcoming",
+      "open_hours": null,
+      "venue": {
+        "id": "6ce04ed88242",
+        "name": "LAVENDER OPENER CHAIR",
+        "lang": "en",
+        "tr": {
+          "ko": {
+            "name": "LAVENDER OPENER CHAIR"
+          },
+          "ja": {
+            "name": "LAVENDER OPENER CHAIR"
+          }
+        },
+        "region": "東京：その他",
+        "district": null,
+        "lat": 35.74826061774805,
+        "lng": 139.7614125553869
+      },
+      "artists": [
+        {
+          "id": "459471465be8",
+          "name": "ジェニファー・ジェラルド",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "제니퍼 제럴드"
+            },
+            "en": {
+              "name": "Jennifer Gerald"
+            }
+          }
+        }
+      ],
+      "source_url": "https://www.tokyoartbeat.com/events/-/Jennifer-Gelardo-Word-is-precious-means/7783-BBB9/2026-12-12",
+      "featured": false,
+      "popularity_score": null
+    },
+    {
+      "id": "419b6e058a94",
+      "source": "tokyo_art_beat",
+      "title": "松田修 「泗水｜川崎」",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "title": "마쓰다 오사무 「사수｜가와사키」",
+          "description": "「사수｜가와사키」는 당사자성을 바탕으로 현대사회의 주연을 표현해 온 아티스트 마쓰다 오사무에 의한 개인전입니다. 본 전시에서 마쓰다는 인도네시아의 사수(수라바야), 가나가와현 가와사키시, 그리고 자신의 출신지인 효고현 아마가사키시라는 만 가 지역에 공단 지대를 품고 저소득층과 노동자 문화가 숨 쉬는 공업도시 특유의 구조적 유사성에 주목하여, '공업도시 미술'을 구상합니다.\n\n지난 WHITEHOUSE에서의 개인전 「룸펜프로레타리아 ~모작으로 역사를 엮는 헤이헤이호이 프로젝트 ①~」(2025)에서 마쓰다는 100년 전 오카모토 도키에 의한 현존하지 않고 사진만 남아 있는 작품 《룸펜프로레타리아》에 대해 아티스트로서 분석과 해석을 가미하는 '모작'이라는 수단을 제시했습니다. 미술사에서 누락되어 무(無)로 여겨져 온 주연의 이야기와 작품을 현대에 소환하는 이 라디컬한 손길은 단순한 재현을 넘어 역사의 구조와 예술의 공공성을 비추는 시도입니다. 나아가 본 전시에서는 무대가 되는 수라바야, 가와사키 주변의 리얼리티와 노동자의 일상을 면밀히 리서치하고, 그 땅과 사람들의 삶에 잠들어 있는 미의식을 파스티슈를 활용해 소환·구축하는 새로운 시도에 도전합니다. 지역사회의 기록과 삶을 통해 현재와 예리하게 접속함으로써 독자적인 리얼리티를 비추는 마쓰다 오사무의 새로운 전개를 꼭 관람해 주시기 바랍니다."
+        },
+        "en": {
+          "title": "Osamu Matsuda \"Surabaya | Kawasaki\"",
+          "description": "\"Surabaya | Kawasaki\" is a solo exhibition by artist Osamu Matsuda, who has expressed the margins of modern society based on lived experience. In this exhibition, Matsuda envisions \"Industrial City Art\" by focusing on the structural similarities unique to industrial cities—such as Surabaya in Indonesia, Kawasaki City in Kanagawa Prefecture, and Amagasaki City in Hyogo Prefecture (his hometown), all bay-area cities harboring industrial zones and breathing with low-income and working-class cultures.\n\nIn his previous solo exhibition at WHITEHOUSE, \"Lumpenproletariat: Weaving History through Pastiche – Hey-Hey-Hoy Project ①\" (2025), Matsuda presented the method of \"pastiche,\" applying an artist's analysis and interpretation to the work \"Lumpenproletariat\" by Okamoto Toki from 100 years ago, which no longer exists and survives only in photographs. This radical gesture of summoning marginalized stories and works—long omitted from art history and treated as non-existent—into the present is an attempt that goes beyond mere reproduction to illuminate the structures of history and the public nature of art. Furthermore, in this exhibition, he meticulously researches the realities and labor of the surroundings of Surabaya and Kawasaki, taking on a new challenge to summon and construct, using pastiche, the aesthetic consciousness lurking within that land and the lives of its people. We invite you to experience the new developments of Osamu Matsuda, who radiates a distinct reality by sharply connecting with the present through the documentation and lives of local communities."
+        }
+      },
+      "poster_image_url": "https://cdn.prod.tabdev.net/asset_files/uploaded/2026-12/36826012/cbc87445-222d-4459-ae13-af9c29421cda.jpg",
+      "description": "「泗水｜川崎」は、当事者性を基に現代社会の周縁を表現してきたアーティスト、松田修による個展です。本展において松田は、インドネシアの泗水（スラバヤ）、神奈川県川崎市、そして自身の出身地である兵庫県尼崎市という湾岸部に工場地帯を抱え、低所得層や労働者文化が息づく工業都市特有の構造的類似性に着目し、「工業都市美術」を構想します。\n\n前回のWHITEHOUSEでの個展「ルンペンプロレタリア 〜模作で史を編むヘイヘイホイプロジェクト①〜」（2025）において松田は、100年前の岡本唐貴による現存せず写真だけが残された作品《ルンペンプロレタリア》に対し、アーティストとして分析と解釈を施す「模作」という手法を提示しました。美術史から取りこぼされ無とされてきた周縁の物語や作品を現代に召喚するこのラディカルな手つきは、単なる再現を超えて歴史の構造や芸術の公共性を照らす試みです。さらに本展では舞台となるスラバヤ、川崎周辺のリアリティや労働者の営みを綿密にリサーチし、その土地や人々の暮らしに潜む美意識を、パスティーシュを用いつつ召喚・構築する新たな試みに挑みます。地域社会の記録や生活を通じ、現在と鋭く接続することで独自のリアリティを照射する、松田修の新たな展開をぜひご高覧ください。",
+      "medium": "photo",
+      "exhibition_type": "solo",
+      "genre_tags": [],
+      "fee_type": "free",
+      "price_min": null,
+      "price_max": null,
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-11",
+      "status": "upcoming",
+      "open_hours": null,
+      "venue": {
+        "id": "6eefdb12bb46",
+        "name": "青山｜目黒",
+        "lang": "ja",
+        "tr": {
+          "ko": {
+            "name": "아오야마｜메구로"
+          },
+          "en": {
+            "name": "Aoyama | Meguro"
+          }
+        },
+        "region": "恵比寿、代官山、中目黒",
+        "district": null,
+        "lat": 35.63878021517859,
+        "lng": 139.69774022522262
+      },
+      "artists": [
+        {
+          "id": "ea42aacdc1a4",
+          "name": "松田修",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "마츠다 오사무"
+            },
+            "en": {
+              "name": "Osamu Matsuda"
+            }
+          }
+        }
+      ],
+      "source_url": "https://www.tokyoartbeat.com/events/-/Osamu-Matsuda-Surabaya-Kawasaki/51-F0-DCEE/2026-12-12",
+      "featured": false,
+      "popularity_score": null
+    },
+    {
+      "id": "7ed4a08ae55b",
+      "source": "tokyo_art_beat",
+      "title": "「第2回 THE NEW CREATORS Photo & Movie Awards 受賞作品展」",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "title": "제2회 THE NEW CREATORS Photo & Movie Awards 수상작 전시회",
+          "description": "『THE NEW CREATORS』는 소니의 Purpose(존재 이유)인 \"크리에이ティ비티와 테크놀로지의 힘으로, 세상을 감동으로 채운다.\"에 입각하여, 소니 관련 각사들이 그 뜻에 공감한 새로운 재능을 발굴하고 크리에이터와 \"감동\"의 미래를 공창해 나가는 '사진 & 영상 어워드'입니다. 연령이나 경력, 촬영 장비에 제한이 없는 오픈 형식으로, 사진 작품 3개 부문, 영상 작품 3개 부문 총 6개 부문을 마련하여 폭넓은 작품을 공모하였고 수상작이 결정되었습니다. 새로운 표현을 추구하며 누군가의 마음을 울리고 싶다고 열정을 불태우는 크리에이터를 소니가 지향하는 \"감동\"을 물들이는 공창자로 삼고, 함께 새로운 창조에 도전해 나갑니다. 본 전람회에서는 사진 작품, 영상 작품의 상위 입상작을 전시합니다."
+        },
+        "en": {
+          "title": "The 2nd \"THE NEW CREATORS Photo & Movie Awards\" Exhibition of Winning Works",
+          "description": "\"THE NEW CREATORS\" is a photo and video award where Sony-affiliated companies discover new talent resonating with Sony's Purpose—\"Fill the world with emotion, through the power of creativity and technology\"—and co-create the future of \"emotion\" with creators. Set in an open format with no restrictions on age, experience, or shooting equipment, a wide range of works was solicited across a total of six categories (three for photography and three for video), and the winning works have been decided. Embracing creators who pursue new expressions and burn with a passion to move people's hearts as co-creators who color the \"emotion\" Sony aspires to, we will challenge new creations together. This exhibition showcases the top-awarded photographic and video works."
+        }
+      },
+      "poster_image_url": "https://cdn.prod.tabdev.net/asset_files/uploaded/2026-12/59923dcd/4f87c93a-8228-45bf-b253-322a842fe8b2.jpg",
+      "description": "『THE NEW CREATORS』は、ソニーのPurpose（存在意義）である「クリエイティビティとテクノロジーの力で、世界を感動で満たす。」に則り、ソニー関連各社がその想いに共鳴した新しい才能を見出し、クリエイターと“感動”の未来を共創していく、「写真&映像アワード」です。年齢や経験、撮影機材に制限のないオープン形式で、写真作品の3部門、映像作品の3部門の合計6部門を設け、幅広い作品を募集、受賞作品が決定しました。新しい表現を追い求め、誰かの心を震わせたいと情熱を燃やすクリエイターを、ソニーが目指す“感動”を彩る共創者とし、ともに新たな創造に挑戦していきます。本展覧会では写真作品、映像作品の上位入賞作品を展示します。",
+      "medium": "mixed",
+      "exhibition_type": "curated",
+      "genre_tags": [],
+      "fee_type": "free",
+      "price_min": null,
+      "price_max": null,
+      "start_date": "2026-12-25",
+      "end_date": "2027-01-07",
+      "status": "upcoming",
+      "open_hours": null,
+      "venue": {
+        "id": "fa66fa67ffb6",
+        "name": "ソニーイメージングギャラリー 銀座",
+        "lang": "ja",
+        "tr": {
+          "ko": {
+            "name": "소니 이미징 갤러리 긴자"
+          },
+          "en": {
+            "name": "Sony Imaging Gallery Ginza"
+          }
+        },
+        "region": "銀座、丸の内",
+        "district": null,
+        "lat": 35.67081410702651,
+        "lng": 139.76495499698825
+      },
+      "artists": [],
+      "source_url": "https://www.tokyoartbeat.com/events/-/2nd-The-New-Creators-Photo-Movie-Awards-Prize-Winners-Exhibition/61-AB7373/2026-12-25",
+      "featured": false,
+      "popularity_score": null
+    },
+    {
+      "id": "b76eb1e9adc6",
+      "source": "tokyo_art_beat",
+      "title": "「アーティスト・イン・レジデンスさいたま 成果発表展 みえない輪郭 ｜ Invisible Contour」",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "title": "「아티스트 인 레지던스 사이타마 성과발표전 보이지 않는 윤곽 ｜ Invisible Contour」",
+          "description": "\"아티스트 인 레지던스 사이타마\"의 마무리로서, 입주 작가인 고로기 유고 씨(화가)와 시부키 토모히로 씨(미술가) 두 팀에 의한 성과발표전을 개최합니다. 지역에서의 체류를 거쳐 탄생한 표현을 꼭 전시장디에서 만나보세요.\n\n[연계 이벤트]\n아티스트 토크\n일시: 2027년 1월 9일 16:00~17:00\n패널: 고로기 유고, 시부키 토모히로(입주 작가), 오우라 슈(사이타마현립근대미술관 주임학예원), 이노세 사키(입주 장소 \"기타우라와 잇카이\" 오너)\n※이벤트 세부 내용 및 신청 방법은 공식 홈페이지를 통해 확인해 주시기 바랍니다."
+        },
+        "en": {
+          "title": "\"Artist-in-Residence Saitama Results Exhibition: Invisible Contour ｜ Invisible Contour\"",
+          "description": "As the conclusion of \"Artist-in-Residence Saitama,\" we will hold a results exhibition by the two resident artist groups, painter Yugo Korogi and artist Tomohiro Shibuki. Please come and experience the expressions born from their residency in the region.\n\n[Related Event]\nArtist Talk\nDate and Time: January 9, 2027, 16:00–17:00\nSpeakers: Yugo Korogi, Tomohiro Shibuki (resident artists), Shu Oura (Chief Curator, The Museum of Modern Art, Saitama), Saki Inose (owner of residency venue \"Kitaurawa Ikkai\")\n*Please check the official website for event details and application methods."
+        }
+      },
+      "poster_image_url": "https://cdn.prod.tabdev.net/asset_files/uploaded/2026-12/d6aff032/19ae0c2e-2df7-45da-bacb-888c2a334ee1.png",
+      "description": "「アーティスト・イン・レジデンスさいたま」の締め括りとして、滞在アーティストである興梠優護氏（画家）と澁木智宏氏（美術家）の2組による成果発表展を開催します。地域での滞在を経て生まれた表現を、ぜひ会場でご覧ください。\n\n[関連イベント]\nアーティストトーク\n日時: 2027年1月9日16:00〜17:00\n登壇者: 興梠優護、澁木智宏（滞在アーティスト）、大浦周（埼玉県立近代美術館 主任学芸員）、猪瀬早紀（滞在会場「北浦和イッカイ」オーナー）\n※イベント詳細・お申し込み方法は公式ホームページよりご確認ください。",
+      "medium": "mixed",
+      "exhibition_type": "group",
+      "genre_tags": [],
+      "fee_type": "free",
+      "price_min": null,
+      "price_max": null,
+      "start_date": "2026-12-23",
+      "end_date": "2027-01-10",
+      "status": "upcoming",
+      "open_hours": null,
+      "venue": {
+        "id": "03742458d9a5",
+        "name": "埼玉県立近代美術館",
+        "lang": "ja",
+        "tr": {
+          "ko": {
+            "name": "사이타마 현립 근대미술관"
+          },
+          "en": {
+            "name": "The Museum of Modern Art, Saitama"
+          }
+        },
+        "region": "埼玉県",
+        "district": null,
+        "lat": 35.86966756467803,
+        "lng": 139.6430871325007
+      },
+      "artists": [
+        {
+          "id": "985903758211",
+          "name": "興梠優護",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "코로기 유고"
+            },
+            "en": {
+              "name": "Yugo Kohrogi"
+            }
+          }
+        },
+        {
+          "id": "e0803aef6e70",
+          "name": "澁木智宏",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "시부키 토모히로"
+            },
+            "en": {
+              "name": "Tomohiro Shibuki"
+            }
+          }
+        }
+      ],
+      "source_url": "https://www.tokyoartbeat.com/events/-/Invisible-Contour/25-A28-FDD/2026-12-23",
+      "featured": false,
+      "popularity_score": null
+    },
+    {
+      "id": "999a070c974c",
+      "source": "tokyo_art_beat",
+      "title": "桑原弘明 「Scope」",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "title": "구와바라 히로아키 「Scope」"
+        },
+        "en": {
+          "title": "Hiroaki Kuwabara \"Scope\""
+        }
+      },
+      "poster_image_url": "https://cdn.prod.tabdev.net/asset_files/uploaded/2026-12/2700b6bb/fbe47bdb-f51e-411a-9611-df3d26c7a506.png",
+      "description": null,
+      "medium": "mixed",
+      "exhibition_type": "solo",
+      "genre_tags": [],
+      "fee_type": "free",
+      "price_min": null,
+      "price_max": null,
+      "start_date": "2026-12-12",
+      "end_date": "2026-12-26",
+      "status": "upcoming",
+      "open_hours": null,
+      "venue": {
+        "id": "20d71b588edd",
+        "name": "ギャラリー椿 / GT2",
+        "lang": "ja",
+        "tr": {
+          "ko": {
+            "name": "갤러리 츠바키 / GT2"
+          },
+          "en": {
+            "name": "Gallery Tsubaki / GT2"
+          }
+        },
+        "region": "京橋、日本橋",
+        "district": null,
+        "lat": 35.675483525084815,
+        "lng": 139.76848465989343
+      },
+      "artists": [
+        {
+          "id": "89da3d6a331d",
+          "name": "桑原弘明",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "쿠와바라 히로아키"
+            },
+            "en": {
+              "name": "Hiroaki Kuwabara"
+            }
+          }
+        }
+      ],
+      "source_url": "https://www.tokyoartbeat.com/events/-/Hiroaki-Kuwabara-Scope/E8-C31845/2026-12-12",
+      "featured": false,
+      "popularity_score": null
+    },
+    {
+      "id": "adc1c3645ec9",
+      "source": "tokyo_art_beat",
+      "title": "吉野孝行 「Beyond the Lines — 光の境界 —」",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "title": "요시노 다카유키 「Beyond the Lines — 빛의 경계 —」",
+          "description": "사진가 요시노 다카유키(YoshinoPhoto)의 개인전 「Beyond the Lines — 빛의 경계 —」. 이번 전시에서는 모델 MAKI와의 작업 과정에서 탄생한, 빛과 신체의 관계를 탐구하는 13점의 모노크롬 포트레이트 작품을 A2 사이즈로 전시한다. 어두운 공간에 투사된 기하학적 직선과 인물의 유연한 곡선. 빛은 신체의 윤곽을 따라 모양을 바꾸며, 동일한 선이 포즈와 거리, 그림자의 겹침에 따라 다른 표정을 보여준다. 선과 신체, 빛과 그림자가 교차하는 순간을 사진으로 포착하여 그 \"경계\" 너머에 탄생하는 표현을 제시한다. 전시장에서는 관련 사진집 「Beyond the Lines — 빛의 경계 —」의 열람 및 판매도 진행한다."
+        },
+        "en": {
+          "title": "Takayuki Yoshino \"Beyond the Lines — Light's Boundary —\"",
+          "description": "Solo exhibition \"Beyond the Lines — Light's Boundary —\" by photographer Takayuki Yoshino (YoshinoPhoto). This exhibition features 13 A2-sized monochrome portrait works exploring the relationship between light and the body, born from collaborative creation with model MAKI. Geometric straight lines projected into a dark space and the supple curves of the human figure. Light changes shape along the contours of the body, and the same lines reveal different expressions through poses, distances, and overlapping shadows. Capturing the fleeting moment where lines and body, light and shadow intersect, it presents expressions born beyond that \"boundary.\" The related photobook \"Beyond the Lines — Light's Boundary —\" will also be available for viewing and purchase at the venue."
+        }
+      },
+      "poster_image_url": "https://cdn.prod.tabdev.net/asset_files/uploaded/2026-12/8c7de0eb/850d387d-2f44-4a1d-9375-1b30f41b9e7c.jpg",
+      "description": "写真家・吉野孝行（YoshinoPhoto）による個展「Beyond the Lines — 光の境界 —」。本展では、モデル・MAKIとの作品制作から生まれた、光と身体の関係を探るモノクロームのポートレート作品13点をA2サイズで展示する。暗い空間に投影された幾何学的な直線と、人物のしなやかな曲線。光は身体の輪郭に沿って形を変え、同じ線がポーズや距離、影の重なりによって異なる表情を見せる。線と身体、光と影が交差する一瞬を写真として捉え、その「境界」の向こうに生まれる表現を提示する。会場では関連写真集「Beyond the Lines — 光の境界 —」の閲覧・販売も行う。",
+      "medium": "photo",
+      "exhibition_type": "solo",
+      "genre_tags": [],
+      "fee_type": "free",
+      "price_min": null,
+      "price_max": null,
+      "start_date": "2027-01-09",
+      "end_date": "2027-01-17",
+      "status": "upcoming",
+      "open_hours": null,
+      "venue": {
+        "id": "713e8eb98b3c",
+        "name": "Gallery Conceal Shibuya",
+        "lang": "en",
+        "tr": {
+          "ko": {
+            "name": "갤러리 컨실 시부야"
+          },
+          "ja": {
+            "name": "Gallery Conceal Shibuya"
+          }
+        },
+        "region": "渋谷",
+        "district": null,
+        "lat": 35.6575889541363,
+        "lng": 139.69877190509695
+      },
+      "artists": [
+        {
+          "id": "9042f3cb748d",
+          "name": "吉野孝行",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "요시노 타카유키"
+            },
+            "en": {
+              "name": "Takayuki Yoshino"
+            }
+          }
+        }
+      ],
+      "source_url": "https://www.tokyoartbeat.com/events/-/Takayuki-Yoshino-Beyond-the-Lines-Boundaries-of-Light/8-A47-C58-E/2027-01-09",
+      "featured": false,
+      "popularity_score": null
+    },
+    {
+      "id": "8de73bcedfc8",
+      "source": "tokyo_art_beat",
+      "title": "遠藤文香 「羊たちのゆくえ ― 光と沈黙のあいだで」",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "title": "엔도 아야카 「양들의 행방 ― 빛과 침묵 사이에서」",
+          "description": "긴자 츠타야 서점에서는 사진작가 엔도 아야카의 개인전 《양들의 행방 ― 빛과 침묵 사이에서 Between light and silence, where the sheep go》를 2026년 12월 19일(토)부터 2027년 1월 13일(수)까지 매장 내 아트 스페이스 'FOAM CONTEMPORARY'에서 개최합니다.\n\n엔도 아야카는 자연, 동물, 산, 돌 등을 피사체로 삼아 독자적인 색채 표현을 활용한 사진 작업을 선보이고 있습니다. 자신의 기억과 신체 감각을 대조하며 색채와 질감을 재구성함으로써, 현실의 풍경이면서도 백일몽이나 신화를 연상시키는 이미지를 만들어냅니다. 작업의 기저에 있는 것은 자연과 인공의 관계에 대한 물음과 자연물에서 생명과 영성(靈性)을 찾아내는 시선입니다. 대상에 빛을 비추어 그 내면에 숨겨진 본질을 포착하려는 창작 과정에는 기도와도 같은 감각이 저변에 흐르고 있습니다.\n\n이번 전시에서는 엔도가 런던 체류 중 스코틀랜드의 스카이섬을 향해 여행했을 때 촬영한 신작들을 발표합니다. 오래된 자연 전승이 살아 숨 쉬는 땅의 밤 초원에서 헤드라이트 불빛에 떠오른 양들과의 만남을 기점으로, 인간이 자연 속에서 의미와 상징을 찾고자 하는 행위와 그곳에 내재된 질문을 응시합니다."
+        },
+        "en": {
+          "title": "Ayaka Endo \"Where the Sheep Go — Between Light and Silence\"",
+          "description": "Ginza Tsutaya Books is pleased to host photographer Ayaka Endo's solo exhibition \"Where the Sheep Go — Between Light and Silence\" from Saturday, December 19, 2026, to Wednesday, January 13, 2027, at the in-store art space FOAM CONTEMPORARY.\n\nAyaka Endo produces photographic works using a unique approach to color, with subjects such as nature, animals, mountains, and stones. By reconstructing colors and textures in alignment with her own memories and physical sensations, she creates imagery that feels both like a real landscape and yet reminiscent of a daydream or mythology. At the foundation of her work lies an inquiry into the relationship between the nature and the artificial, alongside a gaze that discovers life and spirituality within natural objects. Running through her creative process—which shines light on subjects to capture the essence lurking within—is a sense akin to prayer.\n\nIn this exhibition, Endo presents a new body of work photographed during her stay in London while traveling toward the Isle of Skye in Scotland. Starting from her encounter with sheep emerging in the headlights on a night meadow in a land steeped in ancient natural folklore, she explores the human endeavor to find meaning and symbols within nature, and the questions that lie hidden therein."
+        }
+      },
+      "poster_image_url": "https://cdn.prod.tabdev.net/asset_files/uploaded/2026-12/17af1aab/fc4a181f-485a-4529-93ae-c33900c7c997.webp",
+      "description": "銀座 蔦屋書店では、写真家・遠藤文香の個展「羊たちのゆくえ ― 光と沈黙のあいだで Between light and silence, where the sheep go」を、2026年12月19日（土）～2027年1月13日（水）の期間、店内アートスペース「FOAM CONTEMPORARY」にて開催します。\n\n遠藤文香は、自然や動物、山、石などを被写体に、独自の色彩表現を用いた写真作品を制作しています。自身の記憶や身体感覚とすり合わせながら色彩や質感を再構成することで、現実の風景でありながら、白昼夢や神話を思わせるイメージを生み出します。作品の根底にあるのは、自然と人工の関係への問いと、自然物に生命や精神性を見出す眼差しです。対象に光を当て、その内側に潜む本質を捉えようとする制作には、祈りにも似た感覚が通底しています。\n\n本展では、遠藤がロンドン滞在中にスコットランドのスカイ島を目指して旅をした際に撮影した新作群を発表します。古い自然伝承が息づく土地の、夜の草原で、ヘッドライトの光に浮かび上がった羊たちとの出会いを起点に、人間が自然の中に意味や象徴を見出そうとする営みと、そこに潜む問いを見つめます。",
+      "medium": "photo",
+      "exhibition_type": "solo",
+      "genre_tags": [],
+      "fee_type": "free",
+      "price_min": null,
+      "price_max": null,
+      "start_date": "2026-12-19",
+      "end_date": "2027-01-13",
+      "status": "upcoming",
+      "open_hours": null,
+      "venue": {
+        "id": "27e2b9524e0d",
+        "name": "FOAM CONTEMPORARY",
+        "lang": "en",
+        "tr": {
+          "ko": {
+            "name": "FOAM CONTEMPORARY"
+          },
+          "ja": {
+            "name": "FOAM CONTEMPORARY"
+          }
+        },
+        "region": "銀座、丸の内",
+        "district": null,
+        "lat": 35.6695954454607,
+        "lng": 139.76403218650822
+      },
+      "artists": [
+        {
+          "id": "1077d680fea1",
+          "name": "遠藤文香",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "엔도 아야카"
+            },
+            "en": {
+              "name": "Ayaka Endo"
+            }
+          }
+        }
+      ],
+      "source_url": "https://www.tokyoartbeat.com/events/-/Ayaka-Endo-Between-light-and-silence-where-the-sheep-go/foam-contemporary/2026-12-19",
       "featured": false,
       "popularity_score": null
     }
@@ -146444,6 +147008,153 @@
       "country": "JP",
       "lat": 33.27858600132993,
       "lng": 131.50302954449944,
+      "website": null
+    },
+    {
+      "id": "c8d315cf633e",
+      "name": "ATELIER MUJI GINZA",
+      "lang": "en",
+      "tr": {
+        "ko": {
+          "name": "ATELIER MUJI GINZA"
+        },
+        "ja": {
+          "name": "ATELIER MUJI GINZA"
+        }
+      },
+      "venue_type": "other",
+      "region": "銀座、丸の内",
+      "district": null,
+      "address": null,
+      "country": "JP",
+      "lat": 35.67328570869451,
+      "lng": 139.7655380058127,
+      "website": null
+    },
+    {
+      "id": "6ce04ed88242",
+      "name": "LAVENDER OPENER CHAIR",
+      "lang": "en",
+      "tr": {
+        "ko": {
+          "name": "LAVENDER OPENER CHAIR"
+        },
+        "ja": {
+          "name": "LAVENDER OPENER CHAIR"
+        }
+      },
+      "venue_type": "other",
+      "region": "東京：その他",
+      "district": null,
+      "address": null,
+      "country": "JP",
+      "lat": 35.74826061774805,
+      "lng": 139.7614125553869,
+      "website": null
+    },
+    {
+      "id": "6eefdb12bb46",
+      "name": "青山｜目黒",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "아오야마｜메구로"
+        },
+        "en": {
+          "name": "Aoyama | Meguro"
+        }
+      },
+      "venue_type": "other",
+      "region": "恵比寿、代官山、中目黒",
+      "district": null,
+      "address": null,
+      "country": "JP",
+      "lat": 35.63878021517859,
+      "lng": 139.69774022522262,
+      "website": null
+    },
+    {
+      "id": "03742458d9a5",
+      "name": "埼玉県立近代美術館",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "사이타마 현립 근대미술관"
+        },
+        "en": {
+          "name": "The Museum of Modern Art, Saitama"
+        }
+      },
+      "venue_type": "other",
+      "region": "埼玉県",
+      "district": null,
+      "address": null,
+      "country": "JP",
+      "lat": 35.86966756467803,
+      "lng": 139.6430871325007,
+      "website": null
+    },
+    {
+      "id": "20d71b588edd",
+      "name": "ギャラリー椿 / GT2",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "갤러리 츠바키 / GT2"
+        },
+        "en": {
+          "name": "Gallery Tsubaki / GT2"
+        }
+      },
+      "venue_type": "other",
+      "region": "京橋、日本橋",
+      "district": null,
+      "address": null,
+      "country": "JP",
+      "lat": 35.675483525084815,
+      "lng": 139.76848465989343,
+      "website": null
+    },
+    {
+      "id": "713e8eb98b3c",
+      "name": "Gallery Conceal Shibuya",
+      "lang": "en",
+      "tr": {
+        "ko": {
+          "name": "갤러리 컨실 시부야"
+        },
+        "ja": {
+          "name": "Gallery Conceal Shibuya"
+        }
+      },
+      "venue_type": "gallery",
+      "region": "渋谷",
+      "district": null,
+      "address": null,
+      "country": "JP",
+      "lat": 35.6575889541363,
+      "lng": 139.69877190509695,
+      "website": null
+    },
+    {
+      "id": "27e2b9524e0d",
+      "name": "FOAM CONTEMPORARY",
+      "lang": "en",
+      "tr": {
+        "ko": {
+          "name": "FOAM CONTEMPORARY"
+        },
+        "ja": {
+          "name": "FOAM CONTEMPORARY"
+        }
+      },
+      "venue_type": "other",
+      "region": "銀座、丸の内",
+      "district": null,
+      "address": null,
+      "country": "JP",
+      "lat": 35.6695954454607,
+      "lng": 139.76403218650822,
       "website": null
     }
   ],
@@ -186576,6 +187287,84 @@
         },
         "ja": {
           "name": "小路朋美"
+        }
+      }
+    },
+    {
+      "id": "7d9df4aeaf3b",
+      "name": "岩合光昭",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "이와고 미츠아키"
+        },
+        "en": {
+          "name": "Mitsuaki Iwago"
+        }
+      }
+    },
+    {
+      "id": "459471465be8",
+      "name": "ジェニファー・ジェラルド",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "제니퍼 제럴드"
+        },
+        "en": {
+          "name": "Jennifer Gerald"
+        }
+      }
+    },
+    {
+      "id": "985903758211",
+      "name": "興梠優護",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "코로기 유고"
+        },
+        "en": {
+          "name": "Yugo Kohrogi"
+        }
+      }
+    },
+    {
+      "id": "e0803aef6e70",
+      "name": "澁木智宏",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "시부키 토모히로"
+        },
+        "en": {
+          "name": "Tomohiro Shibuki"
+        }
+      }
+    },
+    {
+      "id": "89da3d6a331d",
+      "name": "桑原弘明",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "쿠와바라 히로아키"
+        },
+        "en": {
+          "name": "Hiroaki Kuwabara"
+        }
+      }
+    },
+    {
+      "id": "9042f3cb748d",
+      "name": "吉野孝行",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "요시노 타카유키"
+        },
+        "en": {
+          "name": "Takayuki Yoshino"
         }
       }
     }
