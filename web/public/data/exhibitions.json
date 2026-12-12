@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T06:00:44.824787+00:00",
+  "generated_at": "2026-12-12T09:26:52.372587+00:00",
   "exhibitions": [
     {
       "id": "aa1868e0dbbf",
@@ -114529,7 +114529,7 @@
       "price_max": null,
       "start_date": "2026-12-01",
       "end_date": "2026-12-11",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "5bd29f245691",
@@ -116466,7 +116466,7 @@
       "price_max": null,
       "start_date": "2026-12-12",
       "end_date": "2027-01-11",
-      "status": "upcoming",
+      "status": "ongoing",
       "open_hours": null,
       "venue": {
         "id": "623588d11799",
@@ -123924,7 +123924,7 @@
       "price_max": null,
       "start_date": "2026-12-12",
       "end_date": "2027-01-10",
-      "status": "upcoming",
+      "status": "ongoing",
       "open_hours": null,
       "venue": {
         "id": "43233f51072a",
@@ -125162,7 +125162,7 @@
           "description": "ソン・ヒョソプ個展\n固有名詞のための備忘録 1章\n2026.12.09(水)~12.14(月)\n11:00 -18:00\nopening 12.09 pm5\nギャラリーインデックス\nソウル市鍾路区仁寺洞ギル45, 3階"
         }
       },
-      "poster_image_url": "https://storage.googleapis.com/cr-resource/image/ed49522b808e2b35b83a8975a3dad0f7/galleryindex/650/8a6b0461133e30fc48f8ced7f622d037.jpg?_1796979568",
+      "poster_image_url": "https://storage.googleapis.com/cr-resource/image/ed49522b808e2b35b83a8975a3dad0f7/galleryindex/650/8a6b0461133e30fc48f8ced7f622d037.jpg?_1797066956",
       "description": "송효섭 개인전고유명사를 위한 비망록 1장2026.12.09(수)~12.14(월)11:00 -18:00opening 12.09 pm5갤러리 인덱스서울시 종로구 인사동길45, 3층",
       "medium": "photo",
       "exhibition_type": "curated",
@@ -126690,7 +126690,7 @@
       "price_max": null,
       "start_date": "2026-12-12",
       "end_date": "2027-03-14",
-      "status": "upcoming",
+      "status": "ongoing",
       "open_hours": null,
       "venue": {
         "id": "8c6a047dd491",
@@ -130076,7 +130076,7 @@
           "description": "キム・ジョンア 写真展 SUBWAY BLUES 2026.12.16(水)～12.21(月) 11:00 -18:00 opening 12.16 pm 4 ギャラリーインデックス ソウル市鍾路区仁寺洞길45、3階"
         }
       },
-      "poster_image_url": "https://storage.googleapis.com/cr-resource/image/ed49522b808e2b35b83a8975a3dad0f7/galleryindex/650/8a6b0461133e30fc48f8ced7f622d037.jpg?_1796979569",
+      "poster_image_url": "https://storage.googleapis.com/cr-resource/image/ed49522b808e2b35b83a8975a3dad0f7/galleryindex/650/8a6b0461133e30fc48f8ced7f622d037.jpg?_1797066958",
       "description": "김정아 사진전SUBWAY BLUES2026.12.16(수)~12.21(월)11:00 -18:00opening 12.16 pm4갤러리 인덱스서울시 종로구 인사동길45, 3층",
       "medium": "photo",
       "exhibition_type": "curated",
@@ -132630,7 +132630,7 @@
       "price_max": null,
       "start_date": "2026-12-12",
       "end_date": "2027-02-08",
-      "status": "upcoming",
+      "status": "ongoing",
       "open_hours": null,
       "venue": {
         "id": "6ce04ed88242",
@@ -132693,7 +132693,7 @@
       "price_max": null,
       "start_date": "2026-12-12",
       "end_date": "2027-01-11",
-      "status": "upcoming",
+      "status": "ongoing",
       "open_hours": null,
       "venue": {
         "id": "6eefdb12bb46",
@@ -132879,7 +132879,7 @@
       "price_max": null,
       "start_date": "2026-12-12",
       "end_date": "2026-12-26",
-      "status": "upcoming",
+      "status": "ongoing",
       "open_hours": null,
       "venue": {
         "id": "20d71b588edd",
@@ -133040,6 +133040,389 @@
         }
       ],
       "source_url": "https://www.tokyoartbeat.com/events/-/Ayaka-Endo-Between-light-and-silence-where-the-sheep-go/foam-contemporary/2026-12-19",
+      "featured": false,
+      "popularity_score": null
+    },
+    {
+      "id": "9c8cd5d6c9e5",
+      "source": "tokyo_art_beat",
+      "title": "「STILL ON FILM」",
+      "lang": null,
+      "tr": {},
+      "poster_image_url": "https://cdn.prod.tabdev.net/asset_files/uploaded/2026-12/69b06aef/af636de2-38b5-42f3-9dae-c74e566d05c7.jpg",
+      "description": "デジタル化が進んでも、フィルムに愛着を持ち、アナログカメラで制作する写真家達がいる。アートアンリミテッドでは、そのような作家を取り上げてきました。T3 Photo Asiaで紹介し、好評を得た3人の写真家のフィルムによる写真表現をとりあげます。マイケル・ケンナはBeautiful Fukushima展で未展示の新作ほか、伊奈英次はEmperor of Japanと陽炎の遠近法、広川智基はTOKYO BORDERの新作ほかを展示します。",
+      "medium": "mixed",
+      "exhibition_type": "group",
+      "genre_tags": [],
+      "fee_type": "free",
+      "price_min": null,
+      "price_max": null,
+      "start_date": "2026-12-09",
+      "end_date": "2026-12-26",
+      "status": "ongoing",
+      "open_hours": null,
+      "venue": {
+        "id": "c6edd85e51f2",
+        "name": "ギャラリー・アートアンリミテッド",
+        "lang": "ja",
+        "tr": {
+          "ko": {
+            "name": "갤러리 아트 언리미티드"
+          },
+          "en": {
+            "name": "Gallery Art Unlimited"
+          }
+        },
+        "region": "六本木、乃木坂",
+        "district": null,
+        "lat": 35.66679278605789,
+        "lng": 139.7273010192391
+      },
+      "artists": [
+        {
+          "id": "9b5c135aa583",
+          "name": "マイケル・ケンナ",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "마이클 케나"
+            },
+            "en": {
+              "name": "Michael Kenna"
+            }
+          }
+        },
+        {
+          "id": "ba3f42c79f9b",
+          "name": "伊奈英次",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "이나 에이지"
+            },
+            "en": {
+              "name": "Eiji Ina"
+            }
+          }
+        },
+        {
+          "id": "fac63e8761eb",
+          "name": "広川智基",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "히로카와 토모키"
+            },
+            "en": {
+              "name": "Hirokawa Tomoki"
+            }
+          }
+        }
+      ],
+      "source_url": "https://www.tokyoartbeat.com/events/-/Still-on-Film/95360-DA8/2026-12-09",
+      "featured": false,
+      "popularity_score": null
+    },
+    {
+      "id": "b056e9fbde3a",
+      "source": "tokyo_art_beat",
+      "title": "稲垣徳文 「旅、ときどきライカ」",
+      "lang": null,
+      "tr": {},
+      "poster_image_url": "https://cdn.prod.tabdev.net/asset_files/uploaded/2026-12/050d346e/781478bc-bf98-4c66-9e42-480bafee5777.jpg",
+      "description": "会期前半と後半で展示替えを予定しています。\n1月4日～1月10日：赤道、ライカシンドロームMEXICO MOSCOW、南極\n1月11日～1月17日：カトマンズにて、シルクロード、パリで王様気分、YOKOHAMA1987",
+      "medium": "mixed",
+      "exhibition_type": "solo",
+      "genre_tags": [],
+      "fee_type": "free",
+      "price_min": null,
+      "price_max": null,
+      "start_date": "2027-01-04",
+      "end_date": "2027-01-17",
+      "status": "upcoming",
+      "open_hours": null,
+      "venue": {
+        "id": "5d573a079256",
+        "name": "Gallery 463",
+        "lang": "en",
+        "tr": {
+          "ko": {
+            "name": "Gallery 463"
+          },
+          "ja": {
+            "name": "Gallery 463"
+          }
+        },
+        "region": "新宿、初台、四ツ谷",
+        "district": null,
+        "lat": 35.69007461890496,
+        "lng": 139.72185528270845
+      },
+      "artists": [
+        {
+          "id": "c6c709cae070",
+          "name": "稲垣徳文",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "이나가키 노리후미"
+            },
+            "en": {
+              "name": "Norifumi Inagaki"
+            }
+          }
+        }
+      ],
+      "source_url": "https://www.tokyoartbeat.com/events/-/Norifumi-Inagaki-Travel-and-Sometimes-Leica/gallery-463/2027-01-04",
+      "featured": false,
+      "popularity_score": null
+    },
+    {
+      "id": "40e1f3712281",
+      "source": "tokyo_art_beat",
+      "title": "「昭和のカメラとレンズの写真展Vol.10 ミランダ＆トプコン」",
+      "lang": null,
+      "tr": {},
+      "poster_image_url": "https://cdn.prod.tabdev.net/asset_files/uploaded/2026-12/f2a41a2b/cf8e72d9-1eb6-41d2-841a-62e5d41e5746.jpeg",
+      "description": "2018年から始まり10回目を迎える「昭和のカメラとレンズの写真展」。今回はミランダとトプコンで撮影された作品の展示をします。出展者16名。",
+      "medium": "photo",
+      "exhibition_type": "group",
+      "genre_tags": [],
+      "fee_type": "free",
+      "price_min": null,
+      "price_max": null,
+      "start_date": "2026-12-24",
+      "end_date": "2026-12-29",
+      "status": "upcoming",
+      "open_hours": null,
+      "venue": {
+        "id": "5d573a079256",
+        "name": "Gallery 463",
+        "lang": "en",
+        "tr": {
+          "ko": {
+            "name": "Gallery 463"
+          },
+          "ja": {
+            "name": "Gallery 463"
+          }
+        },
+        "region": "新宿、初台、四ツ谷",
+        "district": null,
+        "lat": 35.69007461890496,
+        "lng": 139.72185528270845
+      },
+      "artists": [
+        {
+          "id": "dbfa372abd4c",
+          "name": "岩間雅啓",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "이와마 마사히로"
+            },
+            "en": {
+              "name": "Masahiro Iwama"
+            }
+          }
+        },
+        {
+          "id": "c4eb2ea1434b",
+          "name": "神原武昌",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "간바라 다케마사"
+            },
+            "en": {
+              "name": "Takemasa Kambara"
+            }
+          }
+        },
+        {
+          "id": "c7c4619d5e90",
+          "name": "野原秀憲",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "노하라 히데노리"
+            },
+            "en": {
+              "name": "Hidenori Nohara"
+            }
+          }
+        },
+        {
+          "id": "669578a83aa0",
+          "name": "古川荘",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "후루카와소"
+            },
+            "en": {
+              "name": "Furukawasou"
+            }
+          }
+        },
+        {
+          "id": "8e83fcea2f41",
+          "name": "大野克己",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "오노 가쓰미"
+            },
+            "en": {
+              "name": "Katsumi Ohno"
+            }
+          }
+        },
+        {
+          "id": "bcdc5fe4e55e",
+          "name": "藏貫市瑛",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "쿠라누키 시에이"
+            },
+            "en": {
+              "name": "Shiei Kuranuki"
+            }
+          }
+        },
+        {
+          "id": "f340690b4817",
+          "name": "萩谷剛",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "하기야 츠요시"
+            },
+            "en": {
+              "name": "Tsuyoshi Hagiya"
+            }
+          }
+        },
+        {
+          "id": "13be0d31f5ef",
+          "name": "まえだだいすけ",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "마에다 다이스케"
+            },
+            "en": {
+              "name": "Daisuke Maeda"
+            }
+          }
+        },
+        {
+          "id": "0345a168d1f4",
+          "name": "岡田拓",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "오카다 타쿠"
+            },
+            "en": {
+              "name": "Taku Okada"
+            }
+          }
+        },
+        {
+          "id": "5d855c1794af",
+          "name": "寺林日和",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "테라바야시 히요리"
+            },
+            "en": {
+              "name": "Hiyori Terabayashi"
+            }
+          }
+        },
+        {
+          "id": "429c137406c0",
+          "name": "柊サナカ",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "히이라기 사나카"
+            },
+            "en": {
+              "name": "Sanaka Hiiragi"
+            }
+          }
+        },
+        {
+          "id": "c765493552ca",
+          "name": "山下全裸大将",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "야마시타 젠라다이쇼"
+            },
+            "en": {
+              "name": "Zenradasho Yamashita"
+            }
+          }
+        },
+        {
+          "id": "74a77a5b3d47",
+          "name": "影山幹雄",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "카게야마 미키오"
+            },
+            "en": {
+              "name": "Mikio Kageyama"
+            }
+          }
+        },
+        {
+          "id": "9f67f48b7169",
+          "name": "鍋田道雄",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "나베타 미치오"
+            },
+            "en": {
+              "name": "Michio Nabeta"
+            }
+          }
+        },
+        {
+          "id": "fb2f97dac764",
+          "name": "藤原武",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "후지와라 다케시"
+            },
+            "en": {
+              "name": "Takeshi Fujiwara"
+            }
+          }
+        },
+        {
+          "id": "c636900c49b6",
+          "name": "吉野龍二",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "요시노 류지"
+            },
+            "en": {
+              "name": "Ryuji Yoshino"
+            }
+          }
+        }
+      ],
+      "source_url": "https://www.tokyoartbeat.com/events/-/Showa-Era-Cameras-and-Lenses-Vol10/gallery-463/2026-12-24",
       "featured": false,
       "popularity_score": null
     }
@@ -187365,6 +187748,227 @@
         },
         "en": {
           "name": "Takayuki Yoshino"
+        }
+      }
+    },
+    {
+      "id": "ba3f42c79f9b",
+      "name": "伊奈英次",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "이나 에이지"
+        },
+        "en": {
+          "name": "Eiji Ina"
+        }
+      }
+    },
+    {
+      "id": "c6c709cae070",
+      "name": "稲垣徳文",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "이나가키 노리후미"
+        },
+        "en": {
+          "name": "Norifumi Inagaki"
+        }
+      }
+    },
+    {
+      "id": "dbfa372abd4c",
+      "name": "岩間雅啓",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "이와마 마사히로"
+        },
+        "en": {
+          "name": "Masahiro Iwama"
+        }
+      }
+    },
+    {
+      "id": "c4eb2ea1434b",
+      "name": "神原武昌",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "간바라 다케마사"
+        },
+        "en": {
+          "name": "Takemasa Kambara"
+        }
+      }
+    },
+    {
+      "id": "c7c4619d5e90",
+      "name": "野原秀憲",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "노하라 히데노리"
+        },
+        "en": {
+          "name": "Hidenori Nohara"
+        }
+      }
+    },
+    {
+      "id": "669578a83aa0",
+      "name": "古川荘",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "후루카와소"
+        },
+        "en": {
+          "name": "Furukawasou"
+        }
+      }
+    },
+    {
+      "id": "8e83fcea2f41",
+      "name": "大野克己",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "오노 가쓰미"
+        },
+        "en": {
+          "name": "Katsumi Ohno"
+        }
+      }
+    },
+    {
+      "id": "bcdc5fe4e55e",
+      "name": "藏貫市瑛",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "쿠라누키 시에이"
+        },
+        "en": {
+          "name": "Shiei Kuranuki"
+        }
+      }
+    },
+    {
+      "id": "13be0d31f5ef",
+      "name": "まえだだいすけ",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "마에다 다이스케"
+        },
+        "en": {
+          "name": "Daisuke Maeda"
+        }
+      }
+    },
+    {
+      "id": "0345a168d1f4",
+      "name": "岡田拓",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "오카다 타쿠"
+        },
+        "en": {
+          "name": "Taku Okada"
+        }
+      }
+    },
+    {
+      "id": "5d855c1794af",
+      "name": "寺林日和",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "테라바야시 히요리"
+        },
+        "en": {
+          "name": "Hiyori Terabayashi"
+        }
+      }
+    },
+    {
+      "id": "429c137406c0",
+      "name": "柊サナカ",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "히이라기 사나카"
+        },
+        "en": {
+          "name": "Sanaka Hiiragi"
+        }
+      }
+    },
+    {
+      "id": "c765493552ca",
+      "name": "山下全裸大将",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "야마시타 젠라다이쇼"
+        },
+        "en": {
+          "name": "Zenradasho Yamashita"
+        }
+      }
+    },
+    {
+      "id": "74a77a5b3d47",
+      "name": "影山幹雄",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "카게야마 미키오"
+        },
+        "en": {
+          "name": "Mikio Kageyama"
+        }
+      }
+    },
+    {
+      "id": "9f67f48b7169",
+      "name": "鍋田道雄",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "나베타 미치오"
+        },
+        "en": {
+          "name": "Michio Nabeta"
+        }
+      }
+    },
+    {
+      "id": "fb2f97dac764",
+      "name": "藤原武",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "후지와라 다케시"
+        },
+        "en": {
+          "name": "Takeshi Fujiwara"
+        }
+      }
+    },
+    {
+      "id": "c636900c49b6",
+      "name": "吉野龍二",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "요시노 류지"
+        },
+        "en": {
+          "name": "Ryuji Yoshino"
         }
       }
     }
