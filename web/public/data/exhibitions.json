@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T09:26:52.372587+00:00",
+  "generated_at": "2026-12-12T22:33:32.779280+00:00",
   "exhibitions": [
     {
       "id": "aa1868e0dbbf",
@@ -133047,8 +133047,19 @@
       "id": "9c8cd5d6c9e5",
       "source": "tokyo_art_beat",
       "title": "「STILL ON FILM」",
-      "lang": null,
-      "tr": {},
+      "lang": "en",
+      "tr": {
+        "ko": {
+          "title": "「STILL ON FILM」",
+          "description": "디지털화가 진행되어도 필름에 애착을 가지고 아날로그 카메라로 작업하는 사진가들이 있다. 아트 무제한에서는 그러한 작가들을 조명해왔습니다. T3 Photo Asia에서 소개되어 호평을 받은 3명 사진가의 필름을 통한 사진 표현을 다룹니다. 마이ケル 켄나는 Beautiful Fukushima전에서 전시되지 않은 신작 외에, 이나 에이지는 Emperor of Japan과 아지랑이의 원근법을, 히로카와 토모키는 TOKYO BORDER의 신작 외을 전시합니다."
+        },
+        "ja": {
+          "title": "「STILL ON FILM」"
+        },
+        "en": {
+          "description": "Even as digitization progresses, there are photographers who remain attached to film and create work using analog cameras. Art Unlimited has consistently featured such artists. We present the film-based photographic expressions of three photographers who were introduced at T3 Photo Asia and received high acclaim. Michael Kenna will exhibit new works not previously shown in the Beautiful Fukushima exhibition alongside others; Eiji Ina will exhibit Emperor of Japan and Perspective of Haze; and Tomoki Hirokawa will exhibit new works from TOKYO BORDER alongside others."
+        }
+      },
       "poster_image_url": "https://cdn.prod.tabdev.net/asset_files/uploaded/2026-12/69b06aef/af636de2-38b5-42f3-9dae-c74e566d05c7.jpg",
       "description": "デジタル化が進んでも、フィルムに愛着を持ち、アナログカメラで制作する写真家達がいる。アートアンリミテッドでは、そのような作家を取り上げてきました。T3 Photo Asiaで紹介し、好評を得た3人の写真家のフィルムによる写真表現をとりあげます。マイケル・ケンナはBeautiful Fukushima展で未展示の新作ほか、伊奈英次はEmperor of Japanと陽炎の遠近法、広川智基はTOKYO BORDERの新作ほかを展示します。",
       "medium": "mixed",
@@ -133127,8 +133138,17 @@
       "id": "b056e9fbde3a",
       "source": "tokyo_art_beat",
       "title": "稲垣徳文 「旅、ときどきライカ」",
-      "lang": null,
-      "tr": {},
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "title": "이나가키 노리후미 \"여행, 가끔 라이카\"",
+          "description": "전시 기간 전반과 후반으로 나누어 전시 교체를 예정하고 있습니다.\n1월 4일~1월 10일: 적도, 라이카 신드롬 MEXICO MOSCOW, 남극\n1월 11일~1월 17일: 카트만두에서, 실크로드, 파리에서 왕처럼 기분 내기, YOKOHAMA1987"
+        },
+        "en": {
+          "title": "Norifumi Inagaki \"Travel, Sometimes Leica\"",
+          "description": "We plan to rotate the exhibits in the first and second halves of the exhibition period.\nJanuary 4 - January 10: Equator, Leica Syndrome MEXICO MOSCOW, Antarctica\nJanuary 11 - January 17: In Kathmandu, Silk Road, Feeling Like a King in Paris, YOKOHAMA1987"
+        }
+      },
       "poster_image_url": "https://cdn.prod.tabdev.net/asset_files/uploaded/2026-12/050d346e/781478bc-bf98-4c66-9e42-480bafee5777.jpg",
       "description": "会期前半と後半で展示替えを予定しています。\n1月4日～1月10日：赤道、ライカシンドロームMEXICO MOSCOW、南極\n1月11日～1月17日：カトマンズにて、シルクロード、パリで王様気分、YOKOHAMA1987",
       "medium": "mixed",
@@ -133181,8 +133201,17 @@
       "id": "40e1f3712281",
       "source": "tokyo_art_beat",
       "title": "「昭和のカメラとレンズの写真展Vol.10 ミランダ＆トプコン」",
-      "lang": null,
-      "tr": {},
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "title": "「쇼와 시대의 카메라와 렌즈 사진전 Vol.10 미란다 & 토프콘」",
+          "description": "2018년에 시작되어 10회째를 맞이하는 「쇼와 시대의 카메라와 렌즈 사진전」. 이번에는 미란다와 토프콘으로 촬영된 작품을 전시합니다. 출품자 16명."
+        },
+        "en": {
+          "title": "\"Showa-era Cameras and Lenses Photo Exhibition Vol.10 Miranda & Topcon\"",
+          "description": "Starting in 2018 and reaching its 10th edition, the \"Showa-era Cameras and Lenses Photo Exhibition.\" This time, we will exhibit works photographed with Miranda and Topcon. 16 exhibiting photographers."
+        }
+      },
       "poster_image_url": "https://cdn.prod.tabdev.net/asset_files/uploaded/2026-12/f2a41a2b/cf8e72d9-1eb6-41d2-841a-62e5d41e5746.jpeg",
       "description": "2018年から始まり10回目を迎える「昭和のカメラとレンズの写真展」。今回はミランダとトプコンで撮影された作品の展示をします。出展者16名。",
       "medium": "photo",
