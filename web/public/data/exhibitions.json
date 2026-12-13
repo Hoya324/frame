@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T00:55:37.703097+00:00",
+  "generated_at": "2026-12-13T07:39:20.615524+00:00",
   "exhibitions": [
     {
       "id": "aa1868e0dbbf",
@@ -115667,7 +115667,7 @@
       "price_max": null,
       "start_date": "2026-12-07",
       "end_date": "2026-12-12",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "c14ca06b0c47",
@@ -122371,7 +122371,7 @@
       "price_max": null,
       "start_date": "2026-12-07",
       "end_date": "2026-12-12",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "b9dd092bd850",
@@ -122434,7 +122434,7 @@
       "price_max": null,
       "start_date": "2026-12-06",
       "end_date": "2026-12-12",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "ef7b3b9fb87f",
@@ -122886,7 +122886,7 @@
       "price_max": null,
       "start_date": "2026-12-07",
       "end_date": "2026-12-12",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "b421867c34c6",
@@ -125162,7 +125162,7 @@
           "description": "ソン・ヒョソプ個展\n固有名詞のための備忘録 1章\n2026.12.09(水)~12.14(月)\n11:00 -18:00\nopening 12.09 pm5\nギャラリーインデックス\nソウル市鍾路区仁寺洞ギル45, 3階"
         }
       },
-      "poster_image_url": "https://storage.googleapis.com/cr-resource/image/ed49522b808e2b35b83a8975a3dad0f7/galleryindex/650/8a6b0461133e30fc48f8ced7f622d037.jpg?_1797066956",
+      "poster_image_url": "https://storage.googleapis.com/cr-resource/image/ed49522b808e2b35b83a8975a3dad0f7/galleryindex/650/8a6b0461133e30fc48f8ced7f622d037.jpg?_1797146862",
       "description": "송효섭 개인전고유명사를 위한 비망록 1장2026.12.09(수)~12.14(월)11:00 -18:00opening 12.09 pm5갤러리 인덱스서울시 종로구 인사동길45, 3층",
       "medium": "photo",
       "exhibition_type": "curated",
@@ -125362,7 +125362,7 @@
       "price_max": null,
       "start_date": "2026-11-26",
       "end_date": "2026-12-12",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "0ab936137d00",
@@ -130076,7 +130076,7 @@
           "description": "キム・ジョンア 写真展 SUBWAY BLUES 2026.12.16(水)～12.21(月) 11:00 -18:00 opening 12.16 pm 4 ギャラリーインデックス ソウル市鍾路区仁寺洞길45、3階"
         }
       },
-      "poster_image_url": "https://storage.googleapis.com/cr-resource/image/ed49522b808e2b35b83a8975a3dad0f7/galleryindex/650/8a6b0461133e30fc48f8ced7f622d037.jpg?_1797066958",
+      "poster_image_url": "https://storage.googleapis.com/cr-resource/image/ed49522b808e2b35b83a8975a3dad0f7/galleryindex/650/8a6b0461133e30fc48f8ced7f622d037.jpg?_1797146863",
       "description": "김정아 사진전SUBWAY BLUES2026.12.16(수)~12.21(월)11:00 -18:00opening 12.16 pm4갤러리 인덱스서울시 종로구 인사동길45, 3층",
       "medium": "photo",
       "exhibition_type": "curated",
@@ -130819,7 +130819,7 @@
       "price_max": null,
       "start_date": "2026-12-13",
       "end_date": "2026-12-20",
-      "status": "upcoming",
+      "status": "ongoing",
       "open_hours": null,
       "venue": {
         "id": "7bf81267847a",
