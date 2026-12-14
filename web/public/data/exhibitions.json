@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T05:48:38.369490+00:00",
+  "generated_at": "2026-12-14T07:42:25.034474+00:00",
   "exhibitions": [
     {
       "id": "aa1868e0dbbf",
@@ -87173,7 +87173,7 @@
       "price_max": null,
       "start_date": "2026-09-19",
       "end_date": "2026-12-13",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "da9be60df40c",
@@ -91938,7 +91938,7 @@
       "price_max": null,
       "start_date": "2026-10-24",
       "end_date": "2026-12-13",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "fdcfb213236e",
@@ -94795,7 +94795,7 @@
       "price_max": null,
       "start_date": "2026-10-08",
       "end_date": "2026-12-13",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "ef644ed3c3b3",
@@ -99479,7 +99479,7 @@
       "price_max": null,
       "start_date": "2026-09-05",
       "end_date": "2026-12-13",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "39de3af1bbac",
@@ -108349,7 +108349,7 @@
       "price_max": null,
       "start_date": "2026-11-06",
       "end_date": "2026-12-13",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "61cef9d14d10",
@@ -111996,7 +111996,7 @@
       "price_max": null,
       "start_date": "2026-11-28",
       "end_date": "2026-12-13",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "56640e0e6822",
@@ -113364,7 +113364,7 @@
       "price_max": null,
       "start_date": "2026-11-21",
       "end_date": "2026-12-13",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "21a8f07b21ce",
@@ -114401,7 +114401,7 @@
       "price_max": null,
       "start_date": "2026-12-07",
       "end_date": "2026-12-13",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "2da18874aafa",
@@ -114466,7 +114466,7 @@
       "price_max": null,
       "start_date": "2026-12-14",
       "end_date": "2026-12-20",
-      "status": "upcoming",
+      "status": "ongoing",
       "open_hours": null,
       "venue": {
         "id": "2da18874aafa",
@@ -114683,7 +114683,7 @@
       "price_max": null,
       "start_date": "2026-11-27",
       "end_date": "2026-12-13",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "82069e162ab9",
@@ -116340,7 +116340,7 @@
       "price_max": null,
       "start_date": "2026-12-11",
       "end_date": "2026-12-13",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "073fbcdb83aa",
@@ -117536,7 +117536,7 @@
       "price_max": null,
       "start_date": "2026-11-21",
       "end_date": "2026-12-13",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "eccc611ad904",
@@ -118407,20 +118407,18 @@
       "popularity_score": null
     },
     {
-      "id": "d78590e22a3a",
+      "id": "ba85987ad803",
       "source": "totem_pole",
-      "title": "In My Red Shoes",
-      "lang": "en",
+      "title": "赤い靴を履いて / In My Red Shoes",
+      "lang": "ja",
       "tr": {
         "ko": {
-          "title": "내 빨간 신발을 신고",
-          "description": "나카지마 리나 / NAKAJIMA Rina\n\n내 빨간 신발을 신고 / In My Red Shoes\n\n2026.12.15 (화) – 12.27 (일)\n\n개관 12:00 – 19:00 월요일 휴관\n\n어릴 적, 할머니가 빨간 신발을 사주셨다. 나는 그 신발을 매우 좋아해서 슈퍼에 갈 때도 도쿄에 갈 때도 신고 다녔다. 언젠가 신발 코의 빨간색이 벗겨지고, 어느 날부터인가 신지 않게 되었다. 빨간 신발도 그 이후로 신지 않았다. 돌이켜보면 그런 일들이 계속해서 반복되는 것 같다. 스테들러 지우개도, 네잎클로버 가방도, 압화로 만든 책갈피조차도 완전히 잊어버리니 신기하다. 사진을 다시 보니, 내가 한때 소중히 여겼던 것들이 되살아난다. 잊어버려서 미안하다는 마음을 품고, 다시 빨간 신발을 신고 바람을 타고 걸어가자.\n\n나카지마 리나 / NAKAJIMA Rina\n\n2001년 나가노현 이나시 출생\n2021년 전문학교 도쿄 비주얼 아츠 사진학과 졸업\n2024년- GRAF Publishers 소속 활동\n활동\n2020년 3월 개인전 「하찮은 것들」 나가노현 타츠노 아마자케야 an’s\n2021년 3월 그룹전 「투명한 천」 도쿄도 바쿠로초 Roonee 247Fine Arts\n2021년 3월 키치조지 ZINE 페스 참가\n2022년 5월 사진집 『바다와 양파』 발간 GRAF Publishers\n2022년 5월 개인전 「바다와 양파」 도쿄도 신주쿠 서드 디스트릭트 갤러리\n2022년 9월 개인전 「바다와 양파」 나가노현 시모스와 야미야\n2022년 12월 그룹전 「GRAF Publishers 10주년 기념전」 도쿄도 신주쿠 안과 화랑\n2023년 8월 그룹전 「유니버설 뮤직 『Music Time Travel -그 시절 여름으로-』 사진작가 레슬리 키와 학생들의 콜라보레이션전 「여름날의 추억 한 조각」 도쿄도 하라주쿠 creative space harajuku\n2024년 7월 개인전 「DAYLIGHT」 나가노현 이나 산\n2024년 11월 Polycopies 프랑스 파리 참가\n2025년 3월 그룹전 「HOMETOWN」 나가노현 이나시 니시마치 차고\n2025년 11월 ZINE 『꽃 이름을 알 때』 발간 GRAF Publishers\n2025년 11월 그룹전 「어른들의 문화제」 나가노현 이나시 momentom\n2026년 10월 ZINE 『지금도 좋아하는 노래』 발간 GRAF Publishers\n웹사이트http://nakajimarina.com/"
-        },
-        "ja": {
-          "title": "私の赤い靴を履いて"
+          "title": "붉은 신발을 신고 / In My Red Shoes",
+          "description": "中島 里菜 / NAKAJIMA Rina\n\n붉은 신발을 신고 / In My Red Shoes\n\n2026.12.15 (tue) – 12.27 (sun)\n\nOpen 12:00 – 19:00 Closed Mondays\n\n어린 시절, 할머니가 빨간 신발을 사주셨다. 나는 그 신발이 너무나 마음에 들어서 슈퍼에 갈 때도, 도쿄에 갈 때도 신고 갔다. 언젠가 앞코의 빨간색이 벗겨졌고, 언젠가부터 신지 않게 되었다. 빨간 신발도 그 이후로 신지 않았다. 돌이켜보면 그런 일들이 이어지고 반복되기만 하는 것 같다. 스테들러 지우개도, 네잎클로버 가방도, 압화로 만든 책갈피조차도 완전히 잊어버리게 되니 이상한 일이다. 사진을 되돌아보면, 내가 예전에 소중하게 여겼던 것들이 되살아난다. 잊어버려서 미안하다는 마음을 품에 안으며, 다시 빨간 신발을 신고 바람을 타고 걸어 나가자.\n\n中島 里菜 / NAKAJIMA Rina\n\n2001년 나가노현 이나시 출생2021년 전문학교 도쿄 비주얼 아츠 사진학과 졸업2024년- GRAF Publishers 소속 활동2020년3월 개인전 「하찮은 것들」 나가노현 다쓰노 아마자케야 an’s2021년3월 그룹전 「투명한 천」 도쿄도 마쿠로초 Roonee 247Fine Arts2021년3월 기치조지 ZINE 페스 출점2022년5월 사진집 『바다와 양파』 간행 GRAF Publishers2022년5월 개인전 「바다와 양파」 도쿄도 신주쿠 서드 디스트릭트 갤러리2022년9월 개인전 「바다와 양파」 나가노현 시모수와 야미야2022년12월 그룹전 「GRAF Publishers 10주년 기념전」 도쿄도 신주쿠 안카 가로2023년8월 그룹전 유니버설 뮤직 『Music Time Travel-그 시절의 여름으로-』 사진가 레슬리 키와 학생들의 콜라보레이션전 「여름 추억의 한 장」 도쿄도 하라주쿠 creative space harajuku2024년7월 개인전 「DAYLIGHT」 나가노현 이나 산2024년11월 Polycopies 프랑스 파리 출점2025년3월 그룹전 「HOMETOWN」 나가노현 이나시 니시마치 차고2025년11월 ZINE 『꽃 이름을 알 때』 간행 GRAF Publishers2025년11월 그룹전 「어른의 문화제」 나가노현 이나시 momentom2026년10월 ZINE 『지금도 좋아하는 노래』 간행 GRAF PublishersWebsitehttp://nakajimarina.com/"
         },
         "en": {
-          "description": "NAKAJIMA Rina\n\nIn My Red Shoes\n\n2026.12.15 (Tue) – 12.27 (Sun)\n\nOpen 12:00 – 19:00 Closed Mondays\n\nWhen I was little, my grandmother bought me a pair of red shoes. I loved those shoes so much that I wore them everywhere, whether going to the supermarket or to Tokyo. Eventually, the red on the toes peeled off, and one day I stopped wearing them. I haven't worn red shoes since then. Looking back, it feels like such events keep repeating themselves. It's strange how I completely forget things like my Staedtler eraser, my four-leaf clover bag, and even the bookmark I made with pressed flowers. When I look back at photos, things I once cherished come back to life. Embracing the feeling of \"I'm sorry I forgot,\" I'll put on my red shoes again and walk with the wind.\n\nNAKAJIMA Rina\n\nBorn in Ina City, Nagano Prefecture in 2001\nGraduated from Tokyo Visual Arts College, Photography Department in 2021\n2024- Affiliated with GRAF Publishers\nActivities\nMarch 2020 Solo Exhibition \"Trivial Things\" at Amazakeya an's, Tatsuno, Nagano Prefecture\nMarch 2021 Group Exhibition \"Transparent Cloth\" at Roonee 247Fine Arts, Bakurocho, Tokyo\nMarch 2021 Participated in Kichijoji ZINE Fest\nMay 2022 Photo Book \"Sea and Onions\" published by GRAF Publishers\nMay 2022 Solo Exhibition \"Sea and Onions\" at Third District Gallery, Shinjuku, Tokyo\nSeptember 2022 Solo Exhibition \"Sea and Onions\" at Yamiya, Shimosuwa, Nagano Prefecture\nDecember 2022 Group Exhibition \"GRAF Publishers 10th Anniversary Exhibition\" at Gankagarou Gallery, Shinjuku, Tokyo\nAugust 2023 Group Exhibition \"Universal Music 'Music Time Travel -To That Summer-' Collaboration Exhibition with Photographer Leslie Kee and Students 'A Piece of Summer Memory'\" at creative space harajuku, Harajuku, Tokyo\nJuly 2024 Solo Exhibition \"DAYLIGHT\" at San, Ina, Nagano Prefecture\nNovember 2024 Exhibited at Polycopies, Paris, France\nMarch 2025 Group Exhibition \"HOMETOWN\" at Nishimachi Garage, Ina City, Nagano Prefecture\nNovember 2025 ZINE \"When I Know the Name of a Flower\" published by GRAF Publishers\nNovember 2025 Group Exhibition \"Adults' Cultural Festival\" at momentom, Ina City, Nagano Prefecture\nOctober 2026 ZINE \"A Song I Still Love\" published by GRAF Publishers\nWebsitehttp://nakajimarina.com/"
+          "title": "In My Red Shoes / 赤い靴を履いて",
+          "description": "NAKAJIMA Rina / 中島 里菜\n\nIn My Red Shoes / 赤い靴を履いて\n\n2026.12.15 (tue) – 12.27 (sun)\n\nOpen 12:00 – 19:00 Closed Mondays\n\nWhen I was a little child, my grandmother bought me a pair of red shoes. I loved those shoes so much that I wore them everywhere, whether going to the supermarket or to Tokyo. Eventually, the red on the toes peeled off, and one day I stopped wearing them. I haven't worn red shoes since then. Looking back, it feels like such events just keep happening over and over again. It's strange how I completely forget things, even a Staedtler eraser, a four-leaf clover bag, or a bookmark made of pressed flowers. Looking back at photographs brings back the things I once cherished. Embracing the feeling of being sorry for forgetting, let's put on red shoes again and walk on the wind.\n\nNAKAJIMA Rina / 中島 里菜\n\nBorn in Ina City, Nagano Prefecture in 2001. Graduated from Tokyo Visual Arts, Department of Photography in 2021. Affiliated with GRAF Publishers since 2024. Activities: March 2020 Solo Exhibition \"Toru ni Taranai Monomono\", Tatsuno, Nagano, Amazakeya an's; March 2021 Group Exhibition \"Transparent Cloth\", Bakurocho, Tokyo, Roonee 247Fine Arts; March 2021 Kichijoji ZINE Fest, Exhibitor; May 2022 Photobook \"The Sea and Onions\", Published by GRAF Publishers; May 2022 Solo Exhibition \"The Sea and Onions\", Shinjuku, Tokyo, Third District Gallery; September 2022 Solo Exhibition \"The Sea and Onions\", Shimosuwa, Nagano, Yamiya; December 2022 Group Exhibition \"GRAF Publishers 10th Anniversary Exhibition\", Shinjuku, Tokyo, Anka Gallery; August 2022 Group Exhibition, Universal Music \"Music Time Travel - To That Summer -\", Photographer Leslie Kee and Students Collaboration Exhibition \"A Picture of Summer Memories\", Harajuku, Tokyo, creative space harajuku; July 2024 Solo Exhibition \"DAYLIGHT\", Ina, Nagano, San; November 2024 Polycopies, Paris, France, Exhibitor; March 2025 Group Exhibition \"HOMETOWN\", Ina City, Nagano, Nishimachi Garage; November 2025 ZINE \"When Knowing the Name of a Flower\", Published by GRAF Publishers; November 2025 Group Exhibition \"Adults' Cultural Festival\", Ina City, Nagano, momentom; October 2026 ZINE \"A Song I Still Love\", Published by GRAF Publishers. Website http://nakajimarina.com/"
         }
       },
       "poster_image_url": "https://tppg.jp/wp/wp-content/uploads/2026/10/0001.jpg",
@@ -118511,7 +118509,7 @@
       "price_max": null,
       "start_date": "2026-12-08",
       "end_date": "2026-12-13",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "5163e693d1ea",
@@ -118702,7 +118700,7 @@
       "price_max": null,
       "start_date": "2026-12-01",
       "end_date": "2026-12-13",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "35890a070489",
@@ -118763,7 +118761,7 @@
       "price_max": null,
       "start_date": "2026-12-02",
       "end_date": "2026-12-13",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "2a62e9ca0c7d",
@@ -122249,7 +122247,7 @@
       "price_max": null,
       "start_date": "2026-12-02",
       "end_date": "2026-12-13",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "018b6124fde6",
@@ -124189,7 +124187,7 @@
       "price_max": null,
       "start_date": "2026-12-11",
       "end_date": "2026-12-13",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "ac97d40fd2bb",
@@ -125162,7 +125160,7 @@
           "description": "ソン・ヒョソプ個展\n固有名詞のための備忘録 1章\n2026.12.09(水)~12.14(月)\n11:00 -18:00\nopening 12.09 pm5\nギャラリーインデックス\nソウル市鍾路区仁寺洞ギル45, 3階"
         }
       },
-      "poster_image_url": "https://storage.googleapis.com/cr-resource/image/ed49522b808e2b35b83a8975a3dad0f7/galleryindex/650/8a6b0461133e30fc48f8ced7f622d037.jpg?_1797146862",
+      "poster_image_url": "https://storage.googleapis.com/cr-resource/image/ed49522b808e2b35b83a8975a3dad0f7/galleryindex/650/8a6b0461133e30fc48f8ced7f622d037.jpg?_1797233394",
       "description": "송효섭 개인전고유명사를 위한 비망록 1장2026.12.09(수)~12.14(월)11:00 -18:00opening 12.09 pm5갤러리 인덱스서울시 종로구 인사동길45, 3층",
       "medium": "photo",
       "exhibition_type": "curated",
@@ -126392,7 +126390,7 @@
       "price_max": null,
       "start_date": "2026-12-11",
       "end_date": "2026-12-13",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "db60c3bc1f2a",
@@ -126529,7 +126527,7 @@
       "price_max": null,
       "start_date": "2026-12-02",
       "end_date": "2026-12-13",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "0e7b2d973d4e",
@@ -127831,7 +127829,7 @@
       "price_max": null,
       "start_date": "2026-12-05",
       "end_date": "2026-12-13",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "ef5b4b3f1515",
@@ -129271,7 +129269,7 @@
       "price_max": null,
       "start_date": "2026-12-05",
       "end_date": "2026-12-13",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "f46b9eafe809",
@@ -129820,7 +129818,7 @@
       "price_max": null,
       "start_date": "2026-12-04",
       "end_date": "2026-12-13",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "d2e95c70b2bc",
@@ -129945,7 +129943,7 @@
       "price_max": null,
       "start_date": "2026-12-09",
       "end_date": "2026-12-13",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "993660bc4e6d",
@@ -130076,7 +130074,7 @@
           "description": "キム・ジョンア 写真展 SUBWAY BLUES 2026.12.16(水)～12.21(月) 11:00 -18:00 opening 12.16 pm 4 ギャラリーインデックス ソウル市鍾路区仁寺洞길45、3階"
         }
       },
-      "poster_image_url": "https://storage.googleapis.com/cr-resource/image/ed49522b808e2b35b83a8975a3dad0f7/galleryindex/650/8a6b0461133e30fc48f8ced7f622d037.jpg?_1797146863",
+      "poster_image_url": "https://storage.googleapis.com/cr-resource/image/ed49522b808e2b35b83a8975a3dad0f7/galleryindex/650/8a6b0461133e30fc48f8ced7f622d037.jpg?_1797233395",
       "description": "김정아 사진전SUBWAY BLUES2026.12.16(수)~12.21(월)11:00 -18:00opening 12.16 pm4갤러리 인덱스서울시 종로구 인사동길45, 3층",
       "medium": "photo",
       "exhibition_type": "curated",
@@ -131151,7 +131149,7 @@
       "price_max": null,
       "start_date": "2026-12-10",
       "end_date": "2026-12-13",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "49e4a772ff23",
@@ -133452,6 +133450,1170 @@
         }
       ],
       "source_url": "https://www.tokyoartbeat.com/events/-/Showa-Era-Cameras-and-Lenses-Vol10/gallery-463/2026-12-24",
+      "featured": false,
+      "popularity_score": null
+    },
+    {
+      "id": "6a5692af7bba",
+      "source": "acc",
+      "title": "ACC 상호작용예술랩 창제작 특별전시 〈잊어버린 전쟁〉",
+      "lang": "ko",
+      "tr": {
+        "en": {
+          "title": "ACC Interactive Arts Lab Creation and Production Special Exhibition \\u2008The Forgotten War\\u2009",
+          "description": "Apply to view the VR exhibition for the ACC Interactive Arts Lab Creation and Production Special Exhibition, winner of the Special Jury Award at the 2026 SXSW XR Exhibition + \\u203b Reservation windows open sequentially every two weeks starting Monday, Dec. 14 at 12:00. \\u201cThis work reminds us, through direct physical experience and testimony, that war leaves scars on everyone's body and unhealed wounds for generations in every nation. It is a work that presents intense, profound, and deeply humane immersive multiplayer storytelling.\\u201d \\u2014 2026 SXSW Jury Review \\u2008The Forgotten War\\u2009 is a VR convergence art work independently planned, created, and produced by the Asia Culture Center (ACC). It advanced to the XR Experience Exhibition competition at the world's largest content festival, \\u20182026 South by Southwest\\u2019 (hereinafter 2026 SXSW), held in the United States in March 2026, and even captured the \\u2018Special Jury Award\\u2019. This exhibition was prepared to share the emotional resonance of the work and ACC's globally recognized convergence art creation capabilities with a wider audience. Set against the backdrop of the Korean War, this work is based on research into private records (diaries, letters, photographs, drawings, videos, etc.) and interviews left by actual participants of various nationalities (veterans, war correspondents, etc.). By reconstructing a virtual world through technology and artistic imagination, it is a location-based VR real-time interactive work where one encounters characters' memories within virtual space. This is a research, development, creation, and production outcome of the ACC Interactive Arts Lab, co-researched and developed in collaboration with media artist Hayoun Kwon. Through intense interaction that aligns their own movements with the characters' actions, visitors touch figures from the past and access the memories of the other. Walking through a large exhibition space, visitors reconstruct \\u2018thoughts,\\u2019 \\u2018explore\\u2019 situations, cross the boundaries between reality and virtuality, and experience a journey where \\u2018interaction\\u2019 with others' memories begins. The work creates a passage to discover the past through the technology of VR, inviting visitors into a journey following the memories and gazes of forgotten individuals, allowing them to feel together \\u2018here and now\\u2019 the stories confronting \\u2018there and then.\\u201d It is a work imbued with the artistic aspiration of how the convergence of art and technology can generate the experience of empathy that connects the self and the other. Interactive Arts Lab Research and Development The ACC Interactive Arts Lab is a lab-based project that develops convergence content containing original artistic experiments through the convergence of art and cutting-edge technology, creating and producing future-style art. Collaborative Research and Development Artist (Hayoun Kwon) Hayoun Kwon has presented video and media works that question the ambivalent relationship between history and personal memory, and reality and fiction, exploring the relationship between territory and borders, and has expressed these in various formats such as virtual reality, 3D animation, documentaries, and media installations. (Awards and exhibitions at home and abroad including the Tribeca Film Festival, Ars Electronica, New Images Festival, SIGGRAPH, and selection for the National Museum of Modern and Contemporary Art, Korea Artist of the Year)"
+        },
+        "ja": {
+          "title": "ACCインタラクティブ・アーツ・ラボ創作・制作特別展覧会「忘れられた戦争」",
+          "description": "2026 SXSW XR展審査員特別賞受賞 ACCインタラクティブ・アーツ・ラボ創作・制作特別展VR鑑賞のお申し込み + ※ 12.14（月）12:00〜 2週間単位の予約枠を順次オープン 「この作品は、身体で直接体験し証言することで、戦争がすべての人の身体に傷跡を残し、すべての国に世代を超えて癒えない傷を残すという事実を思い起こさせてくれる。強烈で深みがあり、人間味あふれる没入型マルチプレイヤー・ストーリーテリングを披露した作品である。」 - 2026 SXSW審査員団の評 『忘れられた戦争』は、アジア文化殿堂（ACC）が独自に企画・創作・制作したVR融合芸術作品であり、2026年3月に米国で開催された世界最大のコンテンツフェスティバル「2026 サウス・バイ・サウスウエスト（以下、2026 SXSW）」のXR体験展覧会コンペティション部門に進出し、「審査員特別賞」（Special Jury Award）まで獲得した作品である。今回の展覧会は、グローバル舞台で公式に認められたACCの融合芸術の創作・制作能力と、作品の感動をより多くの観覧客と共に分かち合うために用意された展覧会である。 本作品は朝鮮戦争を背景に、実際に参戦した多様な国籍の参戦者（参戦軍人、従軍記者など）が残した個人的な記録（日記、手紙、写真、絵画、映像など）やインタビューに基づき研究を行い、技術と芸術的想像力で仮想世界を再構築し、仮想空間の中で人物の記憶と遭遇するロケーションベースのVRリアルタイム・インタラクティブ作品である。これはACCインタラクティブ・アーツ・ラボの研究開発・創作・制作の成果物であり、メディアアーティストのクォン・ハユン作家と協業して共同研究開発した作品である。観覧客は、自身の動きを人物の動作と一致させる強烈なインタラクションを通じて、過去の人物に接触し、他者の記憶にアクセスすることになる。広い展示空間を歩きながら「思考」を再構築し、状況を「探索」しながら現実と仮想の境界を行き来し、他者の記憶との「相互作用」が始まる旅を経験することになる。 作品は、VRという技術を通じて過去を発見する通路を作り、忘れられた一人ひとりの記憶と視線に沿って進む旅の中に観覧客を招待し、「あの時、あの場所」に直面した物語を「今、ここ」で共に体感させる。芸術と技術の融合が、自分と他者を繋ぐ「共感」という経験をどのように創出することができるかという、芸術的願いが込められた作品である。 インタラクティブ・アーツ・ラボの研究開発 ACCインタラクティブ・アーツ・ラボは、芸術と最先端技術の融合を通じて独自の芸術的実験が込められた融合・複合コンテンツを開発し、未来型芸術を創・制作するラボ基盤のプロジェクトである。 協業研究開発作家（クォン・ハユン） クォン・ハユンは、歴史と個人の記憶、現実と虚構の間の両義的な関係を問い、領土と境界の関係を模索する映像およびメディア作業を披露し、これを仮想現実、3Dアニメーション、ドキュメンタリー、メディアインスタレーションなど多様な形式で表現してきた。（トライベッカ映画祭、アルス・エレクトロニカ、ニュー・イメージズ・フェスティバル、SIGGRAPHなど国内外での受賞および展示、国立現代美術館 今年の作家賞選定）"
+        }
+      },
+      "poster_image_url": "https://www.acc.go.kr/resources/upload/2408/20261208160418_1913947136.jpg",
+      "description": "2026 SXSW XR전시 심사위원 특별상 수상 ACC 상호작용예술랩 창제작 특별전시 VR관람 신청하기 + ※ 12.14.(월) 12:00~ 2주 단위 예약창 순차 오픈 “이 작품은 몸으로 직접 체험하고 증언함으로써 전쟁이 모든 사람의 몸에 상처를 남기고, 모든 국가에 대대로 아물지 않는 상처를 남긴다는 사실을 일깨워준다. 강렬하고 깊이 있는 인간미 넘치는 몰입형 멀티플레이어 스토리텔링을 선보인 작품이다..” - 2026 SXSW 심사위원단 평 <잊어버린 전쟁>은 국립아시아문화전당이 자체 기획 창제작한 VR 융복합예술 작품으로, 지난 2026년 3월 미국에서 열린 세계 최대 콘텐츠 축제 '2026 사우스 바이 사우스웨스트(이하 2026 SXSW)' XR 체험 전시 경쟁부문에 진출, ‘심사위원특별상’(Special Jury Award) 수상까지 거머쥔 작품이다. 이번 전시는 글로벌 무대에서 공식 인정받은 ACC의 융복합 예술 창제작 역량과 작품의 감동을 보다 많은 관람객들과 함께 나누기 위해 마련한 전시이다. 이 작품은 한국 전쟁을 배경으로 실제 참전한 다양한 국적의 참전자들(참전군인, 종군기자 등)이 남긴 사적 기록(일기, 편지, 사진, 그림, 영상 등)과 인터뷰를 바탕으로 연구하여, 기술과 예술적 상상력으로 가상세계를 재구성, 가상공간 속에서 인물의 기억과 조우하는 위치 기반형 VR 실시간 상호작용 작품이다. 이는 ACC 상호작용예술랩의 연구개발 창제작 성과물로, 미디어 아티스트 권하윤 작가와 협업해 공동으로 연구개발한 작품이다. 관람객은 자신의 움직임을 인물의 동작과 일치시키는 강렬한 인터랙션을 통해서 과거의 인물에 접촉하여 타자의 기억에 접속하게 된다. 넒은 전시 공간을 걸으면서 ‘생각’을 재구성하고, 상황을 ‘탐색’하면서 현실과 가상의 경계를 넘나들고, 타인의 기억과 ‘상호 작용’이 시작되는 여정을 경험하게 된다. 작품은 VR이라는 기술로 과거를 발견하는 통로를 만들어, 잊혀진 개개인들의 기억과 시선을 따라가는 여정 속으로 관람객을 초대하여, ‘그때 그곳’을 직면한 이야기를 ‘지금 여기’에서 함께 느끼게 한다. 예술과 기술의 융합이 나와 타자를 연결하는 공감이라는 경험을 어떻게 창출할 수 있을까 하는 예술적 바램이 담겨있는 작품이다. 상호작용예술랩 연구개발 ACC 상호작용예술 랩은 예술과 첨단 기술의 융합을 통해 독창적인 예술적 실험이 담긴 융‧복합 콘텐츠를 개발, 미래형 예술을 창‧제작하는 랩 기반 프로젝트다. 협업 연구개발 작가 (권하윤) 권하윤은 역사와 개인의 기억, 현실과 허구 사이의 양가적 관계를 묻고 영토와 경계의 관계를 탐구하는 영상 및 미디어 작업을 선보이며, 이를 가상현실, 3D애니메이션, 다큐멘터리, 미디어 설치 등 다양한 형식으로 표현해왔다. (트라이베카 영화제, 아르스일렉트로니카, 뉴이미지 페스티벌, 시그라프 등 국내외 수상 및 전시, 국립현대미술관 올해의 작가상 선정)",
+      "medium": "mixed",
+      "exhibition_type": "curated",
+      "genre_tags": [],
+      "fee_type": "free",
+      "price_min": null,
+      "price_max": null,
+      "start_date": "2026-12-18",
+      "end_date": "2027-02-09",
+      "status": "upcoming",
+      "open_hours": null,
+      "venue": {
+        "id": "d2e95c70b2bc",
+        "name": "국립아시아문화전당",
+        "lang": "ko",
+        "tr": {
+          "en": {
+            "name": "National Asia Culture Center"
+          },
+          "ja": {
+            "name": "国立アジア文化殿堂"
+          }
+        },
+        "region": "광주",
+        "district": null,
+        "lat": 35.147057304165,
+        "lng": 126.92003143495
+      },
+      "artists": [],
+      "source_url": "https://www.acc.go.kr/main/exhibition.do?PID=0202&action=Read&bnkey=EM_0000010421",
+      "featured": false,
+      "popularity_score": null
+    },
+    {
+      "id": "9b5b03f1e25f",
+      "source": "mcst_culture",
+      "title": "2026 디지털아트 컬처랩 쇼케이스 《오픈 랩(OPEN LAB)》",
+      "lang": "ko",
+      "tr": {
+        "en": {
+          "title": "2026 Digital Art Culture Lab Showcase 《OPEN LAB》",
+          "description": "The 2026 Digital Art Culture Lab Showcase 《OPEN LAB》 is an exhibition presenting the achievements of a year exploring new creative possibilities within the convergence of digital technology and art. Visitors can experience the results from Project Lab, which supports artists' experimental creation and production; Citizen Lab & Youth Lab, where creators and citizens collaborate; and Research Lab, which explores the potential of open media art platforms.\n\nExpanding beyond the entire G.MAP building, the experiments originating from each lab extend into Gwangju's media art infrastructure, including the Creative Belt and Media Art Waterfall, turning various parts of the city into stages for artistic experimentation.\n\nParticipating Artists (Teams): Kim Minkyung, Myung Jinyoung, Ahn Byeori, Ahn Soyeon, GUDI Lab, Park Studio, Assorted, Doddz Presents, LATENT, LOOM&LOOP, Lythologies, Marc Lee Studio\n\nRelated Programs: Opening Ceremony (Dec 10, 3:00 PM – 6:00 PM, G.MAP), Open Lab Critique (Dec 11, 3:00 PM, Seosoul Museum of Art Multipurpose Hall)"
+        },
+        "ja": {
+          "title": "2026デジタルアート・カルチャーラボ・ショーケース 《OPEN LAB》",
+          "description": "2026デジタルアート 컬처랩 쇼케이스 《오픈 랩(OPEN LAB)》은 디지털 기술과 예술의 융합 속에서 새로운 창작 가능성을 탐색해 온 한 해의 성과를 선보이는 자리입니다. 예술가의 실험적 창·제작을 지원하는 프로젝트랩, 창작자와 시민이 협업하는 시티즌랩&유스랩, 개방형 미디어아트 플랫폼의 가능성을 모색하는 리서치랩의 결과물을 만날 수 있습니다.\n\n각 랩에서 출발한 실험은 G.MAP 전관은 물론 창의벨트, 미디어아트 폭포 등 광주의 미디어아트 인프라로 확장되며, 도시 곳곳이 예술적 실험의 무대가 됩니다.\n\n참여 작가(팀): 김민경, 명진영, 안벼리, 안소연, 지유디아이랩, 박 스튜디오(Park Studio), 아쏘드, Doddz Presents, LATENT, LOOM&LOOP, Lythologies, Marc Lee Studio\n\n연계 프로그램: 개막식(12.10. 오후 3시–6시, G.MAP), 오픈 랩 크리틱(12.11. 오후 3시, 서울시립 서서울미술관 다목적홀)"
+        }
+      },
+      "poster_image_url": "https://www.mcst.go.kr/attachFiles/cultureInfoCourt/monthServ/1797213104971.png",
+      "description": "2026 디지털아트 컬처랩 쇼케이스 《오픈 랩(OPEN LAB)》은 디지털 기술과 예술의 융합 속에서 새로운 창작 가능성을 탐색해 온 한 해의 성과를 선보이는 자리입니다. 예술가의 실험적 창·제작을 지원하는 프로젝트랩, 창작자와 시민이 협업하는 시티즌랩&유스랩, 개방형 미디어아트 플랫폼의 가능성을 모색하는 리서치랩의 결과물을 만날 수 있습니다.\n\n각 랩에서 출발한 실험은 G.MAP 전관은 물론 창의벨트, 미디어아트 폭포 등 광주의 미디어아트 인프라로 확장되며, 도시 곳곳이 예술적 실험의 무대가 됩니다.\n\n참여 작가(팀): 김민경, 명진영, 안벼리, 안소연, 지유디아이랩, 박 스튜디오(Park Studio), 아쏘드, Doddz Presents, LATENT, LOOM&LOOP, Lythologies, Marc Lee Studio\n\n연계 프로그램: 개막식(12.10. 오후 3시–6시, G.MAP), 오픈 랩 크리틱(12.11. 오후 3시, 서울시립 서서울미술관 다목적홀)",
+      "medium": "video",
+      "exhibition_type": "curated",
+      "genre_tags": [],
+      "fee_type": "free",
+      "price_min": null,
+      "price_max": null,
+      "start_date": "2026-12-10",
+      "end_date": "2026-12-30",
+      "status": "ongoing",
+      "open_hours": null,
+      "venue": {
+        "id": "e453312a56de",
+        "name": "광주미디어아트 플랫폼",
+        "lang": "ko",
+        "tr": {
+          "en": {
+            "name": "Gwangju Media Art Platform"
+          },
+          "ja": {
+            "name": "光州メディアアートプラットフォーム"
+          }
+        },
+        "region": "광주",
+        "district": null,
+        "lat": 35.148432154929814,
+        "lng": 126.90928747303161
+      },
+      "artists": [],
+      "source_url": "https://www.mcst.go.kr/site/s_culture/culture/cultureView.jsp?pSeq=79737",
+      "featured": false,
+      "popularity_score": null
+    },
+    {
+      "id": "2a0d08cf1366",
+      "source": "tokyo_art_beat",
+      "title": "三苫ケイト 「歩きたくもないけど座りたくもない」",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "title": "미토마 케이트 「걷고 싶지도 않지만 앉고 싶지도 않다」",
+          "description": "이번에 8 1/2에서는 미토마 케이트 개인전 「걷고 싶지도 않지만, 앉고 싶지도 않다」를 개최합니다. 본 전시에서 작가는 패션 잡지에서 인용한 여성의 초상 사진을 다양한 크기의 상자 표면에 붙인 신작 《present》 시리즈를 발표합니다. 미토마는 예전부터 잡지 오려낸 것들이나 집에서 복사한 사진을 빈 상자에 붙이고, 그 안에 선물을 넣어 친구들에게 주곤 했습니다. 상자의 바깥쪽만 사진으로 덮여 있고, 그 안쪽에는 선물이 담겨 있었습니다. 이번 작품에서는 각 상자에 서로 다른 여성의 얼굴이나 신체의 일부가 붙여져 있습니다. 사진은 상자의 모서리에서 꺾이고, 때로는 여러 이미지가 겹치면서 그 표면을 덮고 있습니다. 여성들은 이쪽을 향해 시선을 보내고 있지만, 상자의 안쪽은 보이지 않는 상태로 남아 있습니다.\n\n[관련 이벤트]\n아티스트 토크\n일시: 2026년 12월 19일 14:00~\n패널: 미토마 케이트, 히로세 토모(게스트 작가)\n※ 이벤트 상세 내용 및 신청 방법은 공식 홈페이지에서 확인해 주세요."
+        },
+        "en": {
+          "title": "Kate Mitoma \"I Don't Want to Walk, Nor Do I Want to Sit\"",
+          "description": "We are pleased to announce the Kate Mitoma solo exhibition, \"I Don't Want to Walk, Nor Do I Want to Sit,\" at 8 1/2. In this exhibition, Mitoma presents her new 《present》 series, featuring portraits of women, cited from fashion magazines, pasted onto the surfaces of boxes of various sizes. Mitoma has long been pasting magazine clippings and copies of photos taken at home onto empty boxes, placing gifts inside them to give to friends. Only the outside of the boxes was covered with photographs, while gifts were placed inside. In this new body of work, different women's faces or parts of their bodies are pasted onto each box. The photographs bend around the corners of the boxes, sometimes overlapping multiple images to cover the surface. The women gaze outward, while the insides of the boxes remain unseen.\n\n[Related Event]\nArtist Talk\nDate and Time: December 19, 2026, from 14:00\nSpeakers: Kate Mitoma, Satoshi Hirose (Guest Artist)\n* Please check the official website for event details and application methods."
+        }
+      },
+      "poster_image_url": "https://cdn.prod.tabdev.net/asset_files/uploaded/2026-12/304f1a2b/c8aec2a7-9265-49d9-901a-676cc646d9c5.png",
+      "description": "この度、8 1/2では、三苫ケイト個展「歩きたくもないけど、座りたくもない」を開催いたします。本展では、作家自身がファッション雑誌から引用してきた女性の肖像写真をさまざまな大きさの箱の表面に貼り付けた新作《present》シリーズを発表します。三苫は以前から、雑誌の切り抜きや自宅でコピーした写真を空き箱に貼り、その中にプレゼントを入れて友人に贈っていました。箱の外側だけが写真で覆われ、その内側には贈り物が入れられていました。今回の作品では、それぞれの箱に異なる女性の顔や身体の一部が貼り付けられています。写真は箱の角で折れ曲がり、ときに複数のイメージが重なりながら、その表面を覆っています。女性たちはこちらに視線を向けていますが、箱の内側は見えないままになっています。\n\n[関連イベント]\nアーティストトーク\n日時: 2026年12月19日14:00〜\n登壇者: 三苫ケイト、廣瀬智（ゲスト作家）\n※イベント詳細・お申し込み方法は公式ホームページよりご確認ください。",
+      "medium": "photo",
+      "exhibition_type": "solo",
+      "genre_tags": [],
+      "fee_type": "free",
+      "price_min": null,
+      "price_max": null,
+      "start_date": "2026-12-19",
+      "end_date": "2027-01-24",
+      "status": "upcoming",
+      "open_hours": null,
+      "venue": {
+        "id": "02eb018e66fd",
+        "name": "8 1/2",
+        "lang": "en",
+        "tr": {
+          "ko": {
+            "name": "8 1/2"
+          },
+          "ja": {
+            "name": "8 1/2"
+          }
+        },
+        "region": "天王洲、品川",
+        "district": null,
+        "lat": 35.60842763236815,
+        "lng": 139.72896034970285
+      },
+      "artists": [
+        {
+          "id": "5385fd13af33",
+          "name": "三苫ケイト",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "미토마 케이트"
+            },
+            "en": {
+              "name": "Kate Mitoma"
+            }
+          }
+        }
+      ],
+      "source_url": "https://www.tokyoartbeat.com/events/-/Keito-Mitoma-Dont-feel-like-walking-dont-feel-like-sitting/8-1-2/2026-12-19",
+      "featured": false,
+      "popularity_score": null
+    },
+    {
+      "id": "a449b7388ea5",
+      "source": "tokyo_art_beat",
+      "title": "「『歴博に眠る写真・映像・絵はがき』・『昭和のくらし』」",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "title": "\"'렉박에 잠든 사진·영상·회화엽서'·'쇼와의 삶'\"",
+          "description": "\"렉박에 잠든 사진·영상·회화엽서\"\n디지털 카메라와 스마트폰의 보급으로 사진은 우리에게 친숙한 존재가 되었습니다. 하지만 50년 전만 해도 카메라는 고가였고 필름은 촬영할 수 있는 매수에 제한이 있었으며, 촬영에는 노출이나 셔터스피드 설정 등 그에 상응하는 지식이 필요했습니다. 그렇기 때문에 현재 남아 있는 오래된 사진에는 찍은 이의 마음이 강하게 드러나 있습니다. 이 사람의 모습을, 이 풍경을 기록하고 싶다는 마음입니다. 이러한 사진을 통해 우리는 촬영 당시의 다양한 정보를 얻을 수 있습니다. 본전시는 박물관에 보관되어 있는 사진, 영상 필름, 그림엽서 등을 전시함으로써 그러한 자료들이 지닌 가치를 재인식하는 계기로 삼고자 하는 것입니다. 동시 개최되는 \"쇼와의 삶\"전과 함께 즐겨 주시기 바랍니다.\n\n\"쇼와의 삶\"\n브라운관 TV와 이층식 세탁기, 다이얼 전화기에 밥상. 지금은 보기 드문 도구들도 쇼와 시대에는 사람들의 삶을 지탱하는 친숙한 존재였습니다. 이번 전시에서는 쇼와 시대의 삶 속에서 실제로 사용되었던 생활 도구를 전시하는 한편, 당시 가정의 모습을 재현하여 실제로 체험해 보실 수 있는 공간도 마련했습니다. 쇼와 시대에 크게 변화한 사람들의 삶을 보고, 만지고, 체험하며 되돌아봄으로써 그리움과 놀라움, 그리고 새로운 발견을 만나게 될 것입니다. 그 시절을 아시는 분도 모르시는 분도, 모쪼록 쇼와 시대의 삶의 숨결을 느끼러 와 주시기 바랍니다."
+        },
+        "en": {
+          "title": "\"'Photographs, Film, and Picture Postcards Asleep in Reihaku' and 'Life in the Showa Era'\"",
+          "description": "\"Photographs, Film, and Picture Postcards Asleep in Reihaku\"\nWith the spread of digital cameras and smartphones, photography has become easily accessible to us. However, until about 50 years ago, cameras were expensive, film had a limited number of exposures, and taking pictures required a certain level of knowledge, such as setting exposure and shutter speed. Therefore, the old photographs that survive today strongly reflect the intentions of the people who took them—the desire to record this person's appearance, this landscape. From such photographs, we can obtain various information about the time they were taken. This exhibition aims to provide an opportunity to re-recognize the value of these materials by displaying photographs, film footage, picture postcards, and more preserved in the museum. Please enjoy it alongside the concurrently held exhibition \"Life in the Showa Era.\"\n\n\"Life in the Showa Era\"\nCathode-ray tube TVs, twin-tub washing machines, rotary dial phones, and low dining tables. Tools that are rarely seen nowadays were once familiar presences that supported people's daily lives during the Showa era. In this exhibition, we showcase everyday tools actually used in Showa-era life, alongside a recreated space of a household from that period where you can experience it firsthand. By looking back at the lives of people that changed dramatically during the Showa era through seeing, touching, and experiencing, you will encounter nostalgia, surprise, and new discoveries. Whether you know that era or not, please come and feel the breath of everyday life in the Showa era."
+        }
+      },
+      "poster_image_url": "https://cdn.prod.tabdev.net/asset_files/uploaded/2026-12/e8ada963/f48955f4-3b79-4f8d-974e-0ff863ca5df6.jpg",
+      "description": "「歴博に眠る写真・映像・絵はがき」\nデジタルカメラやスマートフォンの普及により、写真は私たちにとって手軽な存在になりました。しかし50年ほど前までは、カメラは高価でフィルムには撮影できる枚数に制限があり、撮影には露出やシャッタースピードの設定など、それなりの知識が必要でした。ですから現在残っている古い写真には、写した人の思いが強く表れています。この人の姿を、この風景を記録したい、という思いです。こうした写真からは、撮影された当時の様々な情報を得ることができます。本展は博物館に保管されている写真、映像フィルム、絵はがきなどを展示することにより、それらの資料が持つ価値を改めて認識する機会にしようとするものです。同時開催されている「昭和のくらし」展と併せてお楽しみください。\n\n「昭和のくらし」\nブラウン管テレビや二層式洗濯機、黒電話にちゃぶ台。今ではあまり見かけなくなった道具たちも、昭和の時代には人々の暮らしを支える身近な存在でした。今回の展示では、昭和のくらしの中で実際に使われていた生活道具を展示するとともに、当時の家庭の様子を再現し実際に体験していただける空間もご用意しました。昭和の時代に大きく変化した人々の生活を、見て、触れて、体験しながら振り返ることで、懐かしさや驚き、そして新たな発見に出会えることでしょう。あのころを知る方も知らない方も、ぜひ昭和の暮らしの息づかいを感じにお越しください。",
+      "medium": "mixed",
+      "exhibition_type": "curated",
+      "genre_tags": [],
+      "fee_type": "free",
+      "price_min": null,
+      "price_max": null,
+      "start_date": "2026-12-18",
+      "end_date": "2027-03-07",
+      "status": "upcoming",
+      "open_hours": null,
+      "venue": {
+        "id": "6f874e112b18",
+        "name": "群馬県立歴史博物館",
+        "lang": "ja",
+        "tr": {
+          "ko": {
+            "name": "군마 현립 역사박물관"
+          },
+          "en": {
+            "name": "Gunma Museum of History"
+          }
+        },
+        "region": "群馬県",
+        "district": null,
+        "lat": 36.29845293751889,
+        "lng": 139.07922527001745
+      },
+      "artists": [],
+      "source_url": "https://www.tokyoartbeat.com/events/-/Photographs-Videos-and-Postcards-Sleeping-in-the-National-Museum-of-Japanese-History-Life-in-the-Showa-Era/gunma-prefectural-museum-of-history/2026-12-18",
+      "featured": false,
+      "popularity_score": null
+    },
+    {
+      "id": "8aadc5450918",
+      "source": "tokyo_art_beat",
+      "title": "中島宏樹 「まるがうまくかけない」",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "title": "나카지마 히로키 \"마를 예쁘게 그릴 수 없어\"",
+          "description": "금감 갤러리는 2026년 12월 17일(목)부터 2027년 1월 17일(일)까지 나카지마 히로키 사진전 \"마를 예쁘게 그릴 수 없어\"를 개최합니다. 나카지마 히로키는 카메라맨으로 일하는 한편, 다양한 필름 카메라를 사용하여 암실 작업을 거듭하며 흑백 및 컬러 프린트 작품을 계속해서 제작해 왔습니다. 사진이 지닌 톤을 추구하고 시행착오를 거듭하는 과정에서 자신에게 있어 사진이란 무엇인가를 끊임없이 자문하며 제작해 온 작품들은 포트레이트, 풍경, 꽃 등 모티브도 다양합니다. 이번 전시는 그동안 제작해 온 다양한 시리즈에서 작품을 엄선하여 선보입니다. 작가의 물음에 대한 하나의 대답으로서의 전시는 관람객에게 모종의 답을 제시해 줄지도 모릅니다. 이번 기회에 많은 관람 바랍니다."
+        },
+        "en": {
+          "title": "Hiroki Nakajima \"I Can't Draw a Circle Well\"",
+          "description": "Kinkan Gallery is pleased to present the Hiroki Nakajima photography exhibition \"I Can't Draw a Circle Well\" from Thursday, December 17, 2026, to Sunday, January 17, 2027. While continuing his work as a photographer, Hiroki Nakajima has persistently created monochrome and color print works using various film cameras and repeated darkroom processes. Pursuing the tones inherent in photography and through repeated trial and error, his body of work has been created while constantly questioning what photography means to him, spanning a wide variety of motifs such as portraits, landscapes, and flowers. This exhibition showcases selected works from various series he has created up to now. Presented as a single answer to the artist's inquiry, the exhibition may offer some form of answer to the viewers. We hope you will take this opportunity to view the exhibition."
+        }
+      },
+      "poster_image_url": "https://cdn.prod.tabdev.net/asset_files/uploaded/2026-12/bd7cc9cb/646e2cbb-8c5d-4b60-8384-9ebfc982b462.jpeg",
+      "description": "金柑画廊は、2026年12月17日（木）から2027年1月17日（日）まで、中島宏樹写真展「まるがうまくかけない」を開催いたします。中島宏樹は、カメラマンとして仕事を続ける傍ら、様々なフィルムカメラを用い、暗室での作業を重ねながら、モノクロやカラーのプリント作品を制作し続けてきました。写真の持つトーンを追求し、試行錯誤を繰り返す中で、自身にとっての写真を問い続けながら制作されてきた作品群は、ポートレート、風景、花など、モチーフも多岐にわたります。本展では、これまで制作してきた様々なシリーズから作品を抜粋して展示いたします。作家の問いかけへの一つの答えとしての展示は、鑑賞者に何らかの答えを差し示してくれるかもしれません。この機会にご高覧ください。",
+      "medium": "photo",
+      "exhibition_type": "solo",
+      "genre_tags": [],
+      "fee_type": "free",
+      "price_min": null,
+      "price_max": null,
+      "start_date": "2026-12-17",
+      "end_date": "2027-01-17",
+      "status": "upcoming",
+      "open_hours": null,
+      "venue": {
+        "id": "ee5c613982c1",
+        "name": "金柑画廊",
+        "lang": "ja",
+        "tr": {
+          "ko": {
+            "name": "킨칸 가로"
+          },
+          "en": {
+            "name": "Kinkan Garou"
+          }
+        },
+        "region": "恵比寿、代官山、中目黒",
+        "district": null,
+        "lat": 35.6307591347794,
+        "lng": 139.70127030139764
+      },
+      "artists": [
+        {
+          "id": "bef9e70f70fe",
+          "name": "中島宏樹",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "나카지마 히로키"
+            },
+            "en": {
+              "name": "Hiroki Nakajima"
+            }
+          }
+        }
+      ],
+      "source_url": "https://www.tokyoartbeat.com/events/-/Hiroki-Nakashima-I-Cant-Draw-a-Perfect-Circle/0-A837-B38/2026-12-17",
+      "featured": false,
+      "popularity_score": null
+    },
+    {
+      "id": "a8023813596a",
+      "source": "tokyo_art_beat",
+      "title": "霽月 + 橄欖 「流動＆私の時間を少しだけ」",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "title": "제월 + 감람 \"유동 & 나의 시간을 조금만\"",
+          "description": "본전은 사진가 제월(Jiyue)과 감람(Ganlan)에 의한 2인전이다. 두 작가는 각자의 시선과 생명 감각에서 출발하여, 사진을 매개로 시간, 변화, 기억, 그리고 자기 인식을 둘러싼 대화를 전개한다. 제월의 작품 \"유동\"은 변화의 소용돌이 속에서 개인이 직면하는 선택과 그 선택을 받아들이는 것을 주제로 한다. \"유동은 멈추지 않고, 선택 또한 숨쉰다\"라고 하듯, 유동은 언제나 낭만적인 것만은 아니며, 때로는 스스로 선택하는 방향이기도 하고, 때로는 거스를 수 없는 흐름이기도 하다. 수면의 파문, 겹겹이 겹쳐지는 파도의 층, 그리고 빛과 어둠이 상호 교차하는 양상을 통해 끊임없이 생성되는 상태를 제시한다.\n\n감람의 작품 \"나의 시간을 조금만\"은 오랜 준비, 먼 거리로의 이동, 그리고 대기로부터 출발하여 낮과 밤이 교차하는 순간의 촬영을 시간과 마주하는 하나의 방법으로 위치시킨다. 그 사진은 셔터를 누른 순간에 머무르지 않고, 출발 전의 기대, 그 후의 재방문과 다시 보기가 작품의 시간적 차원을 함께 구성하고 있다. \"나의 시간을 조금만\"이란 시간을 빌리는 것이며, 동시에 하나의 초대이기도 하다. 타인의 영상 속에서 관람객이 자신에게 속한 한때를 얻기를 바라고 있다. 두 작가의 작품은 서로 다른 경로를 가지면서도 같은 전람회 안에서 서로 호응하고 있다. 사진은 여기서 기록인 동시에 세계와 자기를 다시 포착하는 방법이기도 하다. 본전은 영상의 유동과 정돈(정체) 사이에서 변화의 밑바닥에 있는 선택을 느끼고, 일상 속에서 빌려지고 머물러야 마땅한 한때를 체감하기를 바란다."
+        },
+        "en": {
+          "title": "Jiyue + Ganlan \"Liudong & Just a Little Bit of My Time\"",
+          "description": "This exhibition is a two-person show by photographers Jiyue and Ganlan. Starting from their respective perspectives and sense of vitality, both artists use photography as a medium to develop a dialogue surrounding time, change, memory, and self-awareness. Jiyue's work \"Liudong\" focuses on the choices faced by individuals amidst change and the acceptance of those choices. As the statement \"Liudong never stops, and choices also breathe\" suggests, flow is not always romantic; at times it is a self-chosen direction, and at other times an irresistible current. Through ripples on the water's surface, overlapping layers of waves, and the intertwining aspects of light and darkness, the work presents a state of continuous generation.\n\nGanlan's work \"Just a Little Bit of My Time\" begins with lengthy preparation, travel to distant locations, and waiting, positioning the photography of the moment where day and night intersect as a way to confront time. The photographs do not stop at the moment the shutter is released; anticipation before departure, subsequent revisits, and reviewing together constitute the temporal dimension of the work. \"Just a Little Bit of My Time\" is both borrowing time and an invitation. It is a wish for viewers to find a moment belonging to themselves within the imagery of another. While following different paths, the works of both artists resonate with one another within the same exhibition. Here, photography is both a record and a way to re-capture the world and the self. This exhibition hopes that, between the flow and stillness of imagery, viewers will feel the choices underlying change and experience a temporary moment to be borrowed and lingered upon in everyday life."
+        }
+      },
+      "poster_image_url": "https://cdn.prod.tabdev.net/asset_files/uploaded/2026-12/d4607b81/60429f8c-a2bf-4129-a029-984a42a81a27.jpg",
+      "description": "本展は、写真家・霽月（Jiyue）と橄欖（Ganlan）による二人展である。両作家はそれぞれのまなざしと生命感覚から出発し、写真を媒体として、時間、変化、記憶、そして自己認識をめぐる対話を展開する。霽月の作品「流動」は、変化の只中にある個人が直面する選択と、その選択を引き受けることを主題とする。「流動は止まず、選択もまた息づく」とあるように、流動は常にロマンチックなものではなく、時に自ら選び取る方向であり、時には抗いがたい流れでもある。水面の波紋、幾重にも重なり合う波の層、そして光と闇が相互に織り成す様相を通して、絶えず生成し続ける状態を提示する。\n\n橄欖の作品「私の時間を少しだけ」は、長時間の準備、遠方への移動、そして待機から出発し、昼夜の交わる瞬間の撮影を、時間と向き合う一つの方法として位置づける。その写真はシャッターを切った瞬間にとどまらず、出発前の期待、その後の再訪と見返しが、作品の時間的な次元を共に構成している。「私の時間を少しだけ」とは、時間を借りることであり、同時に一つの招きでもある。他者の映像のなかで、観る者が自らに属するひとときを得ることを願っている。両作家の作品は異なる道筋を持ちながら、同じ展覧会のなかで互いに呼応している。写真はここで、記録であると同時に、世界と自己を捉え直す方法でもある。本展は、映像の流動と停頓のあいだで、変化の底にある選択を感じ、日常のなかで借りられ、留められるべき一時を感じ取ることを願っている。",
+      "medium": "mixed",
+      "exhibition_type": "group",
+      "genre_tags": [],
+      "fee_type": "free",
+      "price_min": null,
+      "price_max": null,
+      "start_date": "2026-12-16",
+      "end_date": "2026-12-20",
+      "status": "upcoming",
+      "open_hours": null,
+      "venue": {
+        "id": "993660bc4e6d",
+        "name": "Moon Gallery & Studio",
+        "lang": "en",
+        "tr": {
+          "ko": {
+            "name": "Moon Gallery & Studio"
+          },
+          "ja": {
+            "name": "Moon Gallery & Studio"
+          }
+        },
+        "region": "上野、谷中",
+        "district": null,
+        "lat": 35.7159769657921,
+        "lng": 139.78438448958397
+      },
+      "artists": [
+        {
+          "id": "83f395ff8b60",
+          "name": "霽月",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "제월"
+            },
+            "en": {
+              "name": "Seigetsu"
+            }
+          }
+        },
+        {
+          "id": "365e914ce106",
+          "name": "橄欖",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "감람"
+            },
+            "en": {
+              "name": "Kanran"
+            }
+          }
+        }
+      ],
+      "source_url": "https://www.tokyoartbeat.com/events/-/Jiyue-Ganlan-Flow-A-Little-of-My-Time/moon-gallery-and-studio/2026-12-16",
+      "featured": false,
+      "popularity_score": null
+    },
+    {
+      "id": "7916cda64cb6",
+      "source": "tokyo_art_beat",
+      "title": "「SYNCHRONIZE」",
+      "lang": "en",
+      "tr": {
+        "ko": {
+          "title": "\"SYNCHRONIZE\"",
+          "description": "본 전시는 태국 실라파콘 대학교, 아이치 현립 예술대학, 나고야 예술대학 교원들의 국제 교류전입니다. 서로 다른 문화적 배경과 교육 환경 속에서 예술 활동을 펼치는 8명의 작가가 한자리에 모여 각자의 표현과 연구 성과를 소개합니다. 두 국가, 세 대학의 작가들이 작품을 통해 대화함으로써 서로의 예술적 개성을 재인식하고 상호 이해를 깊게 하는 한편, 새로운 시각과 창조의 가능성을 공유하는 장이 되는 것을 목표로 하고 있습니다."
+        },
+        "ja": {
+          "title": "\"SYNCHRONIZE\""
+        },
+        "en": {
+          "description": "This exhibition is an international exchange exhibition featuring faculty members from Silpakorn University in Thailand, Aichi Prefectural University of Fine Arts and Music, and Nagoya University of Arts. Eight artists, engaging in artistic activities under different cultural backgrounds and educational environments, gather in one place to introduce their respective expressions and research outcomes. By having artists from two countries and three universities engage in dialogue through their works, the exhibition aims to serve as a platform to re-recognize each other's artistic individuality, deepen mutual understanding, and share new perspectives and creative possibilities."
+        }
+      },
+      "poster_image_url": "https://cdn.prod.tabdev.net/asset_files/uploaded/2026-12/87268193/fefb9156-2995-466a-ac83-63ab5d260ff0.jpg",
+      "description": "本展は、タイ・シラパコーン大学、愛知県立芸術大学、名古屋芸術大学の教員による国際交流展です。異なる文化的背景と教育環境のもとで芸術活動を展開する8名の作家が一堂に会し、それぞれの表現や研究成果を紹介します。2つの国、3つの大学の作家が作品を通して対話することで、互いの芸術的個性を再認識し、相互理解を深めるとともに、新たな視点や創造の可能性を共有する場となることを目指しています。",
+      "medium": "mixed",
+      "exhibition_type": "group",
+      "genre_tags": [],
+      "fee_type": "free",
+      "price_min": null,
+      "price_max": null,
+      "start_date": "2026-12-12",
+      "end_date": "2026-12-27",
+      "status": "ongoing",
+      "open_hours": null,
+      "venue": {
+        "id": "8636eee8562b",
+        "name": "愛知県立芸術大学サテライトギャラリーSA・KURA",
+        "lang": "ja",
+        "tr": {
+          "ko": {
+            "name": "아이치현립예술대학 새틀라이트갤러리 SA・KURA"
+          },
+          "en": {
+            "name": "Aichi Prefectural University of the Arts Satellite Gallery SA・KURA"
+          }
+        },
+        "region": "愛知県",
+        "district": null,
+        "lat": 35.1722,
+        "lng": 136.9116
+      },
+      "artists": [
+        {
+          "id": "0e013e6d55b1",
+          "name": "ヤナウィット・クンチャエトーン",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "야나윗 쿤차에톤"
+            },
+            "en": {
+              "name": "Yanawit Kunchaethong"
+            }
+          }
+        },
+        {
+          "id": "fcaa5f61d73a",
+          "name": "ティナコーン・カソンスワン",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "티나꼰 카손수완"
+            },
+            "en": {
+              "name": "Thinakorn Kasonsorn"
+            }
+          }
+        },
+        {
+          "id": "388a89a334c1",
+          "name": "スクマラ・ニティパッタラーナン",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "수꾸마라 니다팟따라난"
+            },
+            "en": {
+              "name": "Sukumala Nithipattaranan"
+            }
+          }
+        },
+        {
+          "id": "29340476b32b",
+          "name": "アムヌアイ・ヌアラノーン",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "암누아이 누아라농"
+            },
+            "en": {
+              "name": "Amnuay Nualanon"
+            }
+          }
+        },
+        {
+          "id": "aebbed7f17ac",
+          "name": "倉地比沙支",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "구라치 히사시"
+            },
+            "en": {
+              "name": "Hisashi Kurachi"
+            }
+          }
+        },
+        {
+          "id": "04c116a42880",
+          "name": "須田真弘",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "스다 마사히로"
+            },
+            "en": {
+              "name": "Masahiro Suda"
+            }
+          }
+        },
+        {
+          "id": "a0521bfe8cff",
+          "name": "猪狩雅則",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "이가리 마사노리"
+            },
+            "en": {
+              "name": "Masanori Igari"
+            }
+          }
+        },
+        {
+          "id": "f53578ac4a8f",
+          "name": "宮坂恵子",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "미야사카 게이코"
+            },
+            "en": {
+              "name": "Keiko Miyasaka"
+            }
+          }
+        }
+      ],
+      "source_url": "https://www.tokyoartbeat.com/events/-/Synchronize/aua-satellite-gallery-sa-kura/2026-12-12",
+      "featured": false,
+      "popularity_score": null
+    },
+    {
+      "id": "1c844a9405f4",
+      "source": "tokyo_art_beat",
+      "title": "森星 「秘色 – The Silence of Light」",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "title": "모리 히카리 「히소쿠 – The Silence of Light」",
+          "description": "라이카 카메라 코리아 주식회사(라이카 카메라 제이숍 주식회사)는 이번에 모리 히카리에게 있어 첫 번째가 되는 사진전 「히소쿠 – The Silence of Light」를 라이카 갈레리 교토 및 라이카 갈레리 오모테산도에서 개최합니다. 모델로서 국내외에서 활약하는 한편, 자연과 일본 문화에 깊은 관심을 가져온 모리 히카리. 본 전에서는 그녀가 여행지나 일상의 삶 속에서 만난 빛과 색채, 그리고 마음이 움직인 풍경과 순간을 포착한 사진 작품을 전시합니다.\n\n사진전의 타이틀에도 내걸려 있는 '히소쿠(秘色)'란 청자 중 하나를 가리키는 말로, 일본에도 전해져 예로부터 색 이름으로 친숙하게 쓰여 왔습니다. 모리는 이 단어에, 빛과 시간이 교차하는 순간에 잠복하며 보는 이의 마음에 떠오르는 색이라는 독자적인 의미를 겹쳐놓고 있습니다. 덧없이 변해가는 빛, 흔들리는 색채, 그리고 고요함. 모리가 사진을 통해 응시하는 것은 눈앞에 펼쳐지는 풍경인 동시에 그 저편에 있는, 말로는 다 포착할 수 없는 세계이기도 합니다.\n\n카메라를 손에 쥐고 세계와 마주하는 속에서, 바깥을 향해 있던 시선은 머지않아 자신의 내면을 향하게 됩니다. 사진을 찍는 것은 눈에 비치는 것을 기록할 뿐만 아니라, 그 순간에 느낀 감각과 자신과 세계와의 연결을 다시 바라보는 '마음으로 보는 연습'으로 바뀌어 갑니다. 「히소쿠 – The Silence of Light」는 모리 히카리가 사진이라는 표현을 통해 응시하는 빛과 시간, 그리고 생명의 존재를 다룬 첫 번째 사진전입니다."
+        },
+        "en": {
+          "title": "Hikari Mori \"Hisoku – The Silence of Light\"",
+          "description": "Leica Camera Japan Co., Ltd. is pleased to announce the first-ever photography exhibition by Hikari Mori, titled \"Hisoku – The Silence of Light,\" held at Leica Gallery Kyoto and Leica Gallery Omotesando. While active as a model both in Japan and internationally, Hikari Mori has maintained a deep interest in nature and Japanese culture. This exhibition features photographic works capturing the light, colors, landscapes, and fleeting moments she encountered during her travels and daily life.\n\nEntitled \"Hisoku,\" a traditional term originally referring to a type of celadon glaze that has long been cherished in Japan as a color name, the exhibition's title carries a unique meaning layered by Mori: a color that lurks in the intersection of light and time, emerging within the viewer's heart. Ephemerally shifting light, swaying colors, and stillness. What Mori gazes upon through photography is both the landscape spreading out before her eyes and the world beyond it that cannot be fully captured by words.\n\nAs she faces the world with a camera in hand, her gaze, once directed outward, eventually turns inward. Photography is not merely recording what is visible to the eye; it transforms into an \"exercise in seeing with the heart,\" reexamining the sensations felt in those moments and the connection between oneself and the world. \"Hisoku – The Silence of Light\" is Hikari Mori's first photography exhibition exploring light, time, and the existence of life through the medium of photography."
+        }
+      },
+      "poster_image_url": "https://cdn.prod.tabdev.net/asset_files/uploaded/2026-12/d068525a/4e119621-2d69-46bb-80ea-b74d029ad2d9.webp",
+      "description": "ライカカメラジャパン株式会社はこのたび、森星にとって初となる写真展「秘色 – The Silence of Light」を、ライカギャラリー京都およびライカギャラリー表参道にて開催いたします。モデルとして国内外で活躍する一方、自然や日本の文化に深い関心を寄せてきた森星。本展では、彼女が旅先や日々の暮らしのなかで出会った光や色彩、そして心を動かされた風景や瞬間を捉えた写真作品を展示します。\n\n写真展のタイトルにも掲げられている『秘色(ひそく)』とは、青磁のひとつを指す言葉で、日本にも伝わり、古くから色名として親しまれてきました。森はこの言葉に、光と時間が交わる瞬間に潜み、見る者の心に立ち現れる色という独自の意味を重ねています。儚く移ろう光、揺らぐ色彩、そして静けさ。森が写真を通して見つめるのは、目の前に広がる風景であると同時に、その奥にある、言葉では捉えきれない世界でもあるのです。\n\nカメラを手に世界と向き合うなかで、外へと向けられていたまなざしはやがて自身の内側へと向かいます。写真を撮ることは目に映るものを記録するだけでなく、その瞬間に感じた感覚や、自身と世界とのつながりを見つめ直す「心で見る稽古」へと変わっていきます。「秘色 – The Silence of Light」は、森星が写真という表現を通して見つめる光と時間、そして生命の存在をめぐる初の写真展です。",
+      "medium": "photo",
+      "exhibition_type": "solo",
+      "genre_tags": [],
+      "fee_type": "free",
+      "price_min": null,
+      "price_max": null,
+      "start_date": "2026-12-05",
+      "end_date": "2027-03-07",
+      "status": "ongoing",
+      "open_hours": null,
+      "venue": {
+        "id": "1efd2fe0449e",
+        "name": "ライカギャラリー京都",
+        "lang": "ja",
+        "tr": {
+          "ko": {
+            "name": "라이카 갤러리 교토"
+          },
+          "en": {
+            "name": "Leica Gallery Kyoto"
+          }
+        },
+        "region": "京都府",
+        "district": null,
+        "lat": 35.001873926661894,
+        "lng": 135.7746258883953
+      },
+      "artists": [
+        {
+          "id": "543648320db2",
+          "name": "森星",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "모리 히카리"
+            },
+            "en": {
+              "name": "Hikari Mori"
+            }
+          }
+        }
+      ],
+      "source_url": "https://www.tokyoartbeat.com/events/-/Hikari-Mori-The-Silence-of-Light/leica-gallery-kyoto/2026-12-05",
+      "featured": false,
+      "popularity_score": null
+    },
+    {
+      "id": "350d543d6b7a",
+      "source": "tokyo_art_beat",
+      "title": "森星 「秘色 – The Silence of Light」",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "title": "모리 히카리 「히소쿠 – The Silence of Light」",
+          "description": "라이카 카메라 코리아 주식회사(라이카 카메라 제이숍 주식회사)는 이번에 모리 히카리에게 있어 첫 번째가 되는 사진전 「히소쿠 – The Silence of Light」를 라이카 갈레리 교토 및 라이카 갈레리 오모테산도에서 개최합니다. 모델로서 국내외에서 활약하는 한편, 자연과 일본 문화에 깊은 관심을 가져온 모리 히카리. 본 전에서는 그녀가 여행지나 일상의 삶 속에서 만난 빛과 색채, 그리고 마음이 움직인 풍경과 순간을 포착한 사진 작품을 전시합니다.\n\n사진전의 타이틀에도 내걸려 있는 '히소쿠(秘色)'란 청자 중 하나를 가리키는 말로, 일본에도 전해져 예로부터 색 이름으로 친숙하게 쓰여 왔습니다. 모리는 이 단어에, 빛과 시간이 교차하는 순간에 잠복하며 보는 이의 마음에 떠오르는 색이라는 독자적인 의미를 겹쳐놓고 있습니다. 덧없이 변해가는 빛, 흔들리는 색채, 그리고 고요함. 모리가 사진을 통해 응시하는 것은 눈앞에 펼쳐지는 풍경인 동시에 그 저편에 있는, 말로는 다 포착할 수 없는 세계이기도 합니다.\n\n카메라를 손에 쥐고 세계와 마주하는 속에서, 바깥을 향해 있던 시선은 머지않아 자신의 내면을 향하게 됩니다. 사진을 찍는 것은 눈에 비치는 것을 기록할 뿐만 아니라, 그 순간에 느낀 감각과 자신과 세계와의 연결을 다시 바라보는 '마음으로 보는 연습'으로 바뀌어 갑니다. 「히소쿠 – The Silence of Light」는 모리 히카리가 사진이라는 표현을 통해 응시하는 빛과 시간, 그리고 생명의 존재를 다룬 첫 번째 사진전입니다."
+        },
+        "en": {
+          "title": "Hikari Mori \"Hisoku – The Silence of Light\"",
+          "description": "Leica Camera Japan Co., Ltd. is pleased to announce the first-ever photography exhibition by Hikari Mori, titled \"Hisoku – The Silence of Light,\" held at Leica Gallery Kyoto and Leica Gallery Omotesando. While active as a model both in Japan and internationally, Hikari Mori has maintained a deep interest in nature and Japanese culture. This exhibition features photographic works capturing the light, colors, landscapes, and fleeting moments she encountered during her travels and daily life.\n\nEntitled \"Hisoku,\" a traditional term originally referring to a type of celadon glaze that has long been cherished in Japan as a color name, the exhibition's title carries a unique meaning layered by Mori: a color that lurks in the intersection of light and time, emerging within the viewer's heart. Ephemerally shifting light, swaying colors, and stillness. What Mori gazes upon through photography is both the landscape spreading out before her eyes and the world beyond it that cannot be fully captured by words.\n\nAs she faces the world with a camera in hand, her gaze, once directed outward, eventually turns inward. Photography is not merely recording what is visible to the eye; it transforms into an \"exercise in seeing with the heart,\" reexamining the sensations felt in those moments and the connection between oneself and the world. \"Hisoku – The Silence of Light\" is Hikari Mori's first photography exhibition exploring light, time, and the existence of life through the medium of photography."
+        }
+      },
+      "poster_image_url": "https://cdn.prod.tabdev.net/asset_files/uploaded/2026-12/e671ef72/c9d6eadf-30b5-4fff-ae29-3204f5e931e2.webp",
+      "description": "ライカカメラジャパン株式会社はこのたび、森星にとって初となる写真展「秘色 – The Silence of Light」を、ライカギャラリー京都およびライカギャラリー表参道にて開催いたします。モデルとして国内外で活躍する一方、自然や日本の文化に深い関心を寄せてきた森星。本展では、彼女が旅先や日々の暮らしのなかで出会った光や色彩、そして心を動かされた風景や瞬間を捉えた写真作品を展示します。\n\n写真展のタイトルにも掲げられている『秘色（ひそく）』とは、青磁のひとつを指す言葉で、日本にも伝わり、古くから色名として親しまれてきました。森はこの言葉に、光と時間が交わる瞬間に潜み、見る者の心に立ち現れる色という独自の意味を重ねています。儚く移ろう光、揺らぐ色彩、そして静けさ。森が写真を通して見つめるのは、目の前に広がる風景であると同時に、その奥にある、言葉では捉えきれない世界でもあるのです。\n\nカメラを手に世界と向き合うなかで、外へと向けられていたまなざしはやがて自身の内側へと向かいます。写真を撮ることは目に映るものを記録するだけでなく、その瞬間に感じた感覚や、 自身と世界とのつながりを見つめ直す 「心で見る稽古」 へと変わっていきます。「秘色 – The Silence of Light」は、森星が写真という表現を通して見つめる光と時間、そして生命の存在をめぐる 初の写真展です。",
+      "medium": "photo",
+      "exhibition_type": "solo",
+      "genre_tags": [],
+      "fee_type": "free",
+      "price_min": null,
+      "price_max": null,
+      "start_date": "2026-12-11",
+      "end_date": "2027-03-07",
+      "status": "ongoing",
+      "open_hours": null,
+      "venue": {
+        "id": "403afe8b017e",
+        "name": "ライカギャラリー表参道",
+        "lang": "ja",
+        "tr": {
+          "ko": {
+            "name": "라이카 갤러리 오모테산도"
+          },
+          "en": {
+            "name": "Leica Gallery Omotesando"
+          }
+        },
+        "region": "表参道、青山",
+        "district": null,
+        "lat": 35.66618357361654,
+        "lng": 139.7063203718798
+      },
+      "artists": [
+        {
+          "id": "543648320db2",
+          "name": "森星",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "모리 히카리"
+            },
+            "en": {
+              "name": "Hikari Mori"
+            }
+          }
+        }
+      ],
+      "source_url": "https://www.tokyoartbeat.com/events/-/Hikari-Mori-The-Silence-of-Light/leica-gallery-omotesando/2026-12-11",
+      "featured": false,
+      "popularity_score": null
+    },
+    {
+      "id": "095fa29a64b4",
+      "source": "tokyo_art_beat",
+      "title": "「HOLIDAY ART MARKET 2026」",
+      "lang": "en",
+      "tr": {
+        "ko": {
+          "title": "\"HOLIDAY ART MARKET 2026\"",
+          "description": "도쿄 핫초보리의 CENTER에서 올해도 'HOLIDAY ART MARKET 2026'을 개최합니다. 작년에 이어 'GIFT'를 테마로, CENTER와 인연이 있는 작가를 중심으로 한 31개 팀이 참가합니다. 홀리데이 시즌만의 하나뿐인 오너먼트 작품을 비롯해 개성 넘치는 아트 작품과 오리지널 굿즈가 늘어섭니다. 또한, 선물로도 추천하는 아트 굿즈와 CENTER의 신규 머천다이즈도 다수 준비되어 있습니다. 소중한 사람을 위한 선물을 찾거나, 나만의 마음에 드는 아이템을 발견하거나. 다양한 작품과의 만남을 통해 아트와 더 가까워질 수 있는 기회가 되기를 바랍니다. 한 해의 마무리 시점에 꼭 들러 주세요."
+        },
+        "ja": {
+          "title": "「HOLIDAY ART MARKET 2026」"
+        },
+        "en": {
+          "description": "Tokyo Hatchobori's CENTER is pleased to present \"HOLIDAY ART MARKET 2026\" again this year. Following last year's theme of \"GIFT,\" 31 groups centered around artists affiliated with CENTER will participate. The exhibition will feature unique holiday season ornaments, along with an array of expressive art pieces and original goods. In addition, we have prepared a wide selection of art goods recommended as gifts, as well as new merchandise from CENTER. Whether you are looking for a gift for someone special or finding your own favorite, we hope this opportunity will bring art closer to you through encounters with various works. Please drop by to wrap up the year."
+        }
+      },
+      "poster_image_url": "https://cdn.prod.tabdev.net/asset_files/uploaded/2026-12/7fc402ae/4baa75e5-31f3-4ec9-a4d1-f060e90a2660.png",
+      "description": "東京・八丁堀のCENTERにて、今年も『HOLIDAY ART MARKET 2026』を開催いたします。昨年に引き続き「GIFT」をテーマに、CENTERにゆかりのある作家を中心とした31組が参加。ホリデーシーズンならではの一点物のオーナメント作品をはじめ、個性豊かなアート作品やオリジナルグッズが並びます。また、ギフトにもおすすめのアートグッズやCENTERの新作マーチャンダイズも多数ご用意しています。大切な人への贈り物を探したり、自分だけのお気に入りを見つけたり。さまざまな作品との出会いを通じて、アートをより身近に感じていただける機会となれば幸いです。一年の締めくくりに、ぜひお立ち寄りください。",
+      "medium": "mixed",
+      "exhibition_type": "group",
+      "genre_tags": [],
+      "fee_type": "free",
+      "price_min": null,
+      "price_max": null,
+      "start_date": "2026-12-03",
+      "end_date": "2026-12-25",
+      "status": "ongoing",
+      "open_hours": null,
+      "venue": {
+        "id": "75b535c40c0e",
+        "name": "CENTER/EDO",
+        "lang": "en",
+        "tr": {
+          "ko": {
+            "name": "CENTER/EDO"
+          },
+          "ja": {
+            "name": "CENTER/EDO"
+          }
+        },
+        "region": "京橋、日本橋",
+        "district": null,
+        "lat": 35.6762,
+        "lng": 139.777
+      },
+      "artists": [
+        {
+          "id": "099c5a53f6ae",
+          "name": "A.N.D.",
+          "lang": "en",
+          "tr": {
+            "ko": {
+              "name": "A.N.D."
+            },
+            "ja": {
+              "name": "A.N.D."
+            }
+          }
+        },
+        {
+          "id": "c74fdf9cbf70",
+          "name": "石部巧",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "이시베 타쿠미"
+            },
+            "en": {
+              "name": "Ishibe Takumi"
+            }
+          }
+        },
+        {
+          "id": "5a6a9a828a92",
+          "name": "wimp",
+          "lang": "en",
+          "tr": {
+            "ko": {
+              "name": "겁쟁이"
+            },
+            "ja": {
+              "name": "弱虫"
+            }
+          }
+        },
+        {
+          "id": "147fc04c0705",
+          "name": "小川泰",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "오가와 야스"
+            },
+            "en": {
+              "name": "Ogawa Yasu"
+            }
+          }
+        },
+        {
+          "id": "3e57e18a6f84",
+          "name": "荻野竜一",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "오기노 류이치"
+            },
+            "en": {
+              "name": "Ogino Ryuichi"
+            }
+          }
+        },
+        {
+          "id": "320af89d6d71",
+          "name": "小田佑二",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "오다 유지"
+            },
+            "en": {
+              "name": "Oda Yuji"
+            }
+          }
+        },
+        {
+          "id": "ec6eddd2da8a",
+          "name": "GOTHAM STORE",
+          "lang": "en",
+          "tr": {
+            "ko": {
+              "name": "고담 스토어"
+            },
+            "ja": {
+              "name": "GOTHAM STORE"
+            }
+          }
+        },
+        {
+          "id": "8c623f770a71",
+          "name": "Think.",
+          "lang": "en",
+          "tr": {
+            "ko": {
+              "name": "생각."
+            },
+            "ja": {
+              "name": "思考。"
+            }
+          }
+        },
+        {
+          "id": "01c665020ade",
+          "name": "SUI THE TOKYO",
+          "lang": "en",
+          "tr": {
+            "ko": {
+              "name": "SUI THE TOKYO"
+            },
+            "ja": {
+              "name": "SUI THE TOKYO"
+            }
+          }
+        },
+        {
+          "id": "bdcab57193bc",
+          "name": "瀬尾椋生",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "세오 료세이"
+            },
+            "en": {
+              "name": "Seo Ryosei"
+            }
+          }
+        },
+        {
+          "id": "0c5ded591e37",
+          "name": "ZONSHANG",
+          "lang": "en",
+          "tr": {
+            "ko": {
+              "name": "존샹"
+            },
+            "ja": {
+              "name": "ZONSHANG"
+            }
+          }
+        },
+        {
+          "id": "147b6dc0c925",
+          "name": "chappy",
+          "lang": "en",
+          "tr": {
+            "ko": {
+              "name": "채피"
+            },
+            "ja": {
+              "name": "チャッピー"
+            }
+          }
+        },
+        {
+          "id": "26fe72873670",
+          "name": "Chonmaru",
+          "lang": "en",
+          "tr": {
+            "ko": {
+              "name": "천마루"
+            },
+            "ja": {
+              "name": "チョンマル"
+            }
+          }
+        },
+        {
+          "id": "68737798cd0d",
+          "name": "なかおみちお",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "나카오 미치오"
+            },
+            "en": {
+              "name": "Michio Nakao"
+            }
+          }
+        },
+        {
+          "id": "24289bcdc3f1",
+          "name": "ChaNkRo",
+          "lang": "en",
+          "tr": {
+            "ko": {
+              "name": "ChaNkRo"
+            },
+            "ja": {
+              "name": "ChaNkRo"
+            }
+          }
+        },
+        {
+          "id": "977467d669ac",
+          "name": "neevo",
+          "lang": "en",
+          "tr": {
+            "ko": {
+              "name": "neevo"
+            },
+            "ja": {
+              "name": "neevo"
+            }
+          }
+        },
+        {
+          "id": "0ed47f9fe2a2",
+          "name": "野島渓",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "노지마 케이"
+            },
+            "en": {
+              "name": "Kei Nojima"
+            }
+          }
+        },
+        {
+          "id": "97ff402085c7",
+          "name": "BRIDGE SHIP HOUSE",
+          "lang": "en",
+          "tr": {
+            "ko": {
+              "name": "BRIDGE SHIP HOUSE"
+            },
+            "ja": {
+              "name": "BRIDGE SHIP HOUSE"
+            }
+          }
+        },
+        {
+          "id": "1f45614f4b16",
+          "name": "hermippe",
+          "lang": "en",
+          "tr": {
+            "ko": {
+              "name": "hermippe"
+            },
+            "ja": {
+              "name": "hermippe"
+            }
+          }
+        },
+        {
+          "id": "12133f8b42ab",
+          "name": "前田裕",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "마에다 유"
+            },
+            "en": {
+              "name": "Yutaka Maeda"
+            }
+          }
+        },
+        {
+          "id": "57f0ba220057",
+          "name": "前田流星",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "마에다 류세이"
+            },
+            "en": {
+              "name": "Maeda Ryusei"
+            }
+          }
+        },
+        {
+          "id": "8e1f9ed07386",
+          "name": "増田薫",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "마스다 카오루"
+            },
+            "en": {
+              "name": "Kaoru Masuda"
+            }
+          }
+        },
+        {
+          "id": "46abffe864bd",
+          "name": "マツモトダイスケ",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "마츠모토 다이스케"
+            },
+            "en": {
+              "name": "Daisuke Matsumoto"
+            }
+          }
+        },
+        {
+          "id": "c25f575c906d",
+          "name": "間峠武蔵",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "마토게 무사시"
+            },
+            "en": {
+              "name": "Musashi Matoge"
+            }
+          }
+        },
+        {
+          "id": "f7b4115c31a8",
+          "name": "モトクロス斉藤",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "모토크로스 사이토"
+            },
+            "en": {
+              "name": "Motocross Saito"
+            }
+          }
+        },
+        {
+          "id": "ead93922d880",
+          "name": "Yassutaka",
+          "lang": "en",
+          "tr": {
+            "ko": {
+              "name": "야스타카"
+            },
+            "ja": {
+              "name": "Yassutaka"
+            }
+          }
+        },
+        {
+          "id": "0192722a4e45",
+          "name": "山崎由紀子",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "야마자키 유키코"
+            },
+            "en": {
+              "name": "Yukiko Yamazaki"
+            }
+          }
+        },
+        {
+          "id": "955065199928",
+          "name": "ユリ・ゲ郎",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "유리 게로"
+            },
+            "en": {
+              "name": "Yuri Gero"
+            }
+          }
+        },
+        {
+          "id": "b632fbd5c69f",
+          "name": "よシまるシン",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "요시마루 신"
+            },
+            "en": {
+              "name": "Yoshimaru Shin"
+            }
+          }
+        },
+        {
+          "id": "0ce3f939634f",
+          "name": "四本拓也",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "요츠모토 타쿠야"
+            },
+            "en": {
+              "name": "Takuya Yotsumoto"
+            }
+          }
+        },
+        {
+          "id": "99f5ed4caa3e",
+          "name": "441",
+          "lang": "en",
+          "tr": {
+            "ko": {
+              "name": "441"
+            },
+            "ja": {
+              "name": "441"
+            }
+          }
+        },
+        {
+          "id": "f632ad16b837",
+          "name": "LiL",
+          "lang": "en",
+          "tr": {
+            "ko": {
+              "name": "LiL"
+            },
+            "ja": {
+              "name": "LiL"
+            }
+          }
+        }
+      ],
+      "source_url": "https://www.tokyoartbeat.com/events/-/Holiday-Art-Market-2026/center-edo/2026-12-03",
+      "featured": false,
+      "popularity_score": null
+    },
+    {
+      "id": "424ed0c76eab",
+      "source": "totem_pole",
+      "title": "The Return IV",
+      "lang": "en",
+      "tr": {
+        "ko": {
+          "title": "귀가로 IV",
+          "description": "완차오판 / Wan Chaofan\n\n귀가로 IV / The Return IV\n\n2027.1.19 (tue) – 1.31 (sun)\n\nOpen 12:00 – 19:00 Closed Mondays\n\n코로나19 팬데믹의 영향으로 고향에 갈 수 없었던 나는 2023년에 4년 만에 본가로 돌아갔다. 새로운 길에서 차를 타고 있을 때, 차창 밖의 풍경은 낯설기만 했다. 2008년부터 고향에는 고층 주거지가 늘어나고 교외에는 새로운 공업 지대가 생겼으며 신칸센 역도 건설되었다. 하지만 내 고향에 대한 인상은 변함없이 3개의 주도로와 5층짜리 아파트 단지가 늘어선 작은 마을 그대로였다. 고향의 변화를 따라가지 못하는 나는 카메라를 들고 거리를 걸으며, 현재의 마을이 아닌 과거의 모습을 뷰파인더 너머로 찾고 있었다. 사진을 통해 다시 한번 고향과 연결되고 싶었다. 2023년의 귀향은 삼촌의 기일과 겹쳤다. 회족인 나는 기일에 가족과 함께 하얀 키퍼를 썼고, 마을에서 똑같이 키퍼를 쓴 사람들을 보며 어린 시절을 떠올렸다. 마을은 도시와는 달리 거의 변하지 않았다. 회족의 사진을 찍은 후, 나는 민족을 통해 고향 구안현(固安县)과의 유대감을 느꼈다. 고향은 변했지만 그곳에 사는 사람들은 변하지 않았다. 사람과 사람 사이의 연결만이 나와 고향의 끈이 되었다.\n\n완차오판\n\nProfile / Artist Site / Instagram"
+        },
+        "ja": {
+          "title": "The Return IV"
+        },
+        "en": {
+          "description": "Wan Chaofan / 宛超凡\n\nThe Return IV / 帰去来 IV\n\n2027.1.19 (tue) – 1.31 (sun)\n\nOpen 12:00 – 19:00 Closed Mondays\n\nUnable to return home due to the COVID-19 pandemic, I returned to my family home in 2023 for the first time in four years. Riding in a car along a new road, the scenery outside the car window was unfamiliar. Since 2008, my hometown has seen an increase in high-rise housing, new industrial zones built in the suburbs, and the construction of a Shinkansen station. However, my impression of my hometown remained unchanged as a small town lined with three main roads and five-story apartment complexes. Unable to keep up with the changes in my hometown, I walked the streets with a camera, searching through the viewfinder for the past appearance of the town rather than the present one. Through photography, I wanted to reconnect with my hometown once again. My return home in 2023 coincided with the anniversary of my uncle's death. As a Hui Muslim, I wore a white kippa with my family on the memorial day, and seeing people in the village wearing kippas just like it brought back my childhood. Unlike the city, the village had hardly changed. After taking pictures of the Hui people, I felt a connection to my hometown, Gu'an County, through my ethnicity. The hometown had changed, but the people living there had not. Only the connection between people became the bond between me and my hometown.\n\nWan Chaofan\n\nProfile / Artist Site / Instagram"
+        }
+      },
+      "poster_image_url": "https://tppg.jp/wp/wp-content/uploads/2026/11/wan-tppg2701-1.jpg",
+      "description": "宛超凡 / Wan Chaofan\n\n帰去来 IV / The Return IV\n\n2027.1.19 (tue) – 1.31 (sun)\n\nOpen 12:00 – 19:00 Closed Mondays\n\nコロナ禍の影響で帰省できなかった私は、2023年に4年ぶりに実家に戻った。新しい道で車に乗っていると、車窓の外の景色は見慣れないものだった。2008年から、故郷は高層住宅が増え、郊外には新しい工業地帯ができ、新幹線の駅も建設された。しかし、私の故郷の印象は、変わらず3本の主道路と5階建ての団地が並ぶ小さな町のままだった。故郷の変化についていけない私は、カメラを手に街を歩き、現在の町ではなく過去の姿をファインダー越しに探していた。写真を通じて、もう一度故郷と繋がりたかった。2023年の帰郷は、叔父の命日と重なった。回族の私は、命日には家族と共に白いキッパーをかぶり、村で同じようにキッパーをかぶる人々を見て、子供時代を思い出した。村は都市とは違い、ほとんど変わっていなかった。回族の写真を撮った後、私は民族を通じて故郷固安县とのつながりを感じた。故郷は変わったが、そこに住む人々は変わっていなかった。人と人とのつながりだけが、私と故郷との絆となった。\n\n宛超凡\n\nProfile / Artist Site / Instagram",
+      "medium": "photo",
+      "exhibition_type": "solo",
+      "genre_tags": [],
+      "fee_type": "free",
+      "price_min": null,
+      "price_max": null,
+      "start_date": "2027-01-19",
+      "end_date": "2027-01-31",
+      "status": "upcoming",
+      "open_hours": null,
+      "venue": {
+        "id": "5163e693d1ea",
+        "name": "Totem Pole Photo Gallery",
+        "lang": "en",
+        "tr": {
+          "ko": {
+            "name": "토템 폴 포토 갤러리"
+          },
+          "ja": {
+            "name": "Totem Pole Photo Gallery"
+          }
+        },
+        "region": "新宿、初台、四ツ谷",
+        "district": null,
+        "lat": 35.6901810430105,
+        "lng": 139.71638630984123
+      },
+      "artists": [
+        {
+          "id": "c1836de32be3",
+          "name": "宛超凡 / Wan Chaofan",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "완차오판 / Wan Chaofan"
+            },
+            "en": {
+              "name": "Wan Chaofan"
+            }
+          }
+        }
+      ],
+      "source_url": "https://tppg.jp/the-return-iv/",
       "featured": false,
       "popularity_score": null
     }
@@ -147567,6 +148729,69 @@
       "country": "JP",
       "lat": 35.6695954454607,
       "lng": 139.76403218650822,
+      "website": null
+    },
+    {
+      "id": "e453312a56de",
+      "name": "광주미디어아트 플랫폼",
+      "lang": "ko",
+      "tr": {
+        "en": {
+          "name": "Gwangju Media Art Platform"
+        },
+        "ja": {
+          "name": "光州メディアアートプラットフォーム"
+        }
+      },
+      "venue_type": "other",
+      "region": "광주",
+      "district": null,
+      "address": null,
+      "country": "KR",
+      "lat": 35.148432154929814,
+      "lng": 126.90928747303161,
+      "website": null
+    },
+    {
+      "id": "6f874e112b18",
+      "name": "群馬県立歴史博物館",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "군마 현립 역사박물관"
+        },
+        "en": {
+          "name": "Gunma Museum of History"
+        }
+      },
+      "venue_type": "other",
+      "region": "群馬県",
+      "district": null,
+      "address": null,
+      "country": "JP",
+      "lat": 36.29845293751889,
+      "lng": 139.07922527001745,
+      "website": null
+    },
+    {
+      "id": "8636eee8562b",
+      "name": "愛知県立芸術大学サテライトギャラリーSA・KURA",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "아이치현립예술대학 새틀라이트갤러리 SA・KURA"
+        },
+        "en": {
+          "name": "Aichi Prefectural University of the Arts Satellite Gallery SA・KURA"
+        }
+      },
+      "venue_type": "other",
+      "region": "愛知県",
+      "district": null,
+      "address": null,
+      "country": "JP",
+      "lat": 35.1722,
+      "lng": 136.9116,
       "website": null
     }
   ],
@@ -187998,6 +189223,383 @@
         },
         "en": {
           "name": "Ryuji Yoshino"
+        }
+      }
+    },
+    {
+      "id": "5385fd13af33",
+      "name": "三苫ケイト",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "미토마 케이트"
+        },
+        "en": {
+          "name": "Kate Mitoma"
+        }
+      }
+    },
+    {
+      "id": "bef9e70f70fe",
+      "name": "中島宏樹",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "나카지마 히로키"
+        },
+        "en": {
+          "name": "Hiroki Nakajima"
+        }
+      }
+    },
+    {
+      "id": "83f395ff8b60",
+      "name": "霽月",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "제월"
+        },
+        "en": {
+          "name": "Seigetsu"
+        }
+      }
+    },
+    {
+      "id": "365e914ce106",
+      "name": "橄欖",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "감람"
+        },
+        "en": {
+          "name": "Kanran"
+        }
+      }
+    },
+    {
+      "id": "0e013e6d55b1",
+      "name": "ヤナウィット・クンチャエトーン",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "야나윗 쿤차에톤"
+        },
+        "en": {
+          "name": "Yanawit Kunchaethong"
+        }
+      }
+    },
+    {
+      "id": "fcaa5f61d73a",
+      "name": "ティナコーン・カソンスワン",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "티나꼰 카손수완"
+        },
+        "en": {
+          "name": "Thinakorn Kasonsorn"
+        }
+      }
+    },
+    {
+      "id": "388a89a334c1",
+      "name": "スクマラ・ニティパッタラーナン",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "수꾸마라 니다팟따라난"
+        },
+        "en": {
+          "name": "Sukumala Nithipattaranan"
+        }
+      }
+    },
+    {
+      "id": "29340476b32b",
+      "name": "アムヌアイ・ヌアラノーン",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "암누아이 누아라농"
+        },
+        "en": {
+          "name": "Amnuay Nualanon"
+        }
+      }
+    },
+    {
+      "id": "aebbed7f17ac",
+      "name": "倉地比沙支",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "구라치 히사시"
+        },
+        "en": {
+          "name": "Hisashi Kurachi"
+        }
+      }
+    },
+    {
+      "id": "04c116a42880",
+      "name": "須田真弘",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "스다 마사히로"
+        },
+        "en": {
+          "name": "Masahiro Suda"
+        }
+      }
+    },
+    {
+      "id": "a0521bfe8cff",
+      "name": "猪狩雅則",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "이가리 마사노리"
+        },
+        "en": {
+          "name": "Masanori Igari"
+        }
+      }
+    },
+    {
+      "id": "f53578ac4a8f",
+      "name": "宮坂恵子",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "미야사카 게이코"
+        },
+        "en": {
+          "name": "Keiko Miyasaka"
+        }
+      }
+    },
+    {
+      "id": "543648320db2",
+      "name": "森星",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "모리 히카리"
+        },
+        "en": {
+          "name": "Hikari Mori"
+        }
+      }
+    },
+    {
+      "id": "099c5a53f6ae",
+      "name": "A.N.D.",
+      "lang": "en",
+      "tr": {
+        "ko": {
+          "name": "A.N.D."
+        },
+        "ja": {
+          "name": "A.N.D."
+        }
+      }
+    },
+    {
+      "id": "ec6eddd2da8a",
+      "name": "GOTHAM STORE",
+      "lang": "en",
+      "tr": {
+        "ko": {
+          "name": "고담 스토어"
+        },
+        "ja": {
+          "name": "GOTHAM STORE"
+        }
+      }
+    },
+    {
+      "id": "0c5ded591e37",
+      "name": "ZONSHANG",
+      "lang": "en",
+      "tr": {
+        "ko": {
+          "name": "존샹"
+        },
+        "ja": {
+          "name": "ZONSHANG"
+        }
+      }
+    },
+    {
+      "id": "24289bcdc3f1",
+      "name": "ChaNkRo",
+      "lang": "en",
+      "tr": {
+        "ko": {
+          "name": "ChaNkRo"
+        },
+        "ja": {
+          "name": "ChaNkRo"
+        }
+      }
+    },
+    {
+      "id": "977467d669ac",
+      "name": "neevo",
+      "lang": "en",
+      "tr": {
+        "ko": {
+          "name": "neevo"
+        },
+        "ja": {
+          "name": "neevo"
+        }
+      }
+    },
+    {
+      "id": "0ed47f9fe2a2",
+      "name": "野島渓",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "노지마 케이"
+        },
+        "en": {
+          "name": "Kei Nojima"
+        }
+      }
+    },
+    {
+      "id": "97ff402085c7",
+      "name": "BRIDGE SHIP HOUSE",
+      "lang": "en",
+      "tr": {
+        "ko": {
+          "name": "BRIDGE SHIP HOUSE"
+        },
+        "ja": {
+          "name": "BRIDGE SHIP HOUSE"
+        }
+      }
+    },
+    {
+      "id": "12133f8b42ab",
+      "name": "前田裕",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "마에다 유"
+        },
+        "en": {
+          "name": "Yutaka Maeda"
+        }
+      }
+    },
+    {
+      "id": "8e1f9ed07386",
+      "name": "増田薫",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "마스다 카오루"
+        },
+        "en": {
+          "name": "Kaoru Masuda"
+        }
+      }
+    },
+    {
+      "id": "f7b4115c31a8",
+      "name": "モトクロス斉藤",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "모토크로스 사이토"
+        },
+        "en": {
+          "name": "Motocross Saito"
+        }
+      }
+    },
+    {
+      "id": "ead93922d880",
+      "name": "Yassutaka",
+      "lang": "en",
+      "tr": {
+        "ko": {
+          "name": "야스타카"
+        },
+        "ja": {
+          "name": "Yassutaka"
+        }
+      }
+    },
+    {
+      "id": "955065199928",
+      "name": "ユリ・ゲ郎",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "유리 게로"
+        },
+        "en": {
+          "name": "Yuri Gero"
+        }
+      }
+    },
+    {
+      "id": "b632fbd5c69f",
+      "name": "よシまるシン",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "요시마루 신"
+        },
+        "en": {
+          "name": "Yoshimaru Shin"
+        }
+      }
+    },
+    {
+      "id": "0ce3f939634f",
+      "name": "四本拓也",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "요츠모토 타쿠야"
+        },
+        "en": {
+          "name": "Takuya Yotsumoto"
+        }
+      }
+    },
+    {
+      "id": "99f5ed4caa3e",
+      "name": "441",
+      "lang": "en",
+      "tr": {
+        "ko": {
+          "name": "441"
+        },
+        "ja": {
+          "name": "441"
+        }
+      }
+    },
+    {
+      "id": "f632ad16b837",
+      "name": "LiL",
+      "lang": "en",
+      "tr": {
+        "ko": {
+          "name": "LiL"
+        },
+        "ja": {
+          "name": "LiL"
         }
       }
     }
