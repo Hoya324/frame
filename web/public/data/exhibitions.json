@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T18:01:05.459236+00:00",
+  "generated_at": "2026-12-17T22:20:46.418623+00:00",
   "exhibitions": [
     {
       "id": "aa1868e0dbbf",
@@ -121185,24 +121185,24 @@
       "popularity_score": null
     },
     {
-      "id": "77f633b7a17c",
-      "source": "tokyo_art_beat",
-      "title": "佐藤仁重 「欧州紀行 - A Journey Through Europe -」",
+      "id": "694b2463c2f5",
+      "source": "fujifilm_square",
+      "title": "佐藤仁重写真展「欧州紀行 - A Journey Through Europe -」",
       "lang": "ja",
       "tr": {
         "ko": {
-          "title": "사토 시게오 「유럽 기행 - A Journey Through Europe -」",
-          "description": "Shadow＆Brightness, 빛과 그림자를 테마로 유럽의 길모퉁이를 걸으며 풍토를 느끼고 마주친 풍경을 담아냅니다. 시간이 흘러 지금도 남아있는 풍경은 매력적입니다. 사진은 만남입니다. 날이 밝기 전부터 카메라와 함께 거리로 나서 그 시간에만 맛볼 수 있는 색감을 즐깁니다. 섬세한 빛으로 그려지는 한 장면을 후지필름의 아름다운 프린트로 감상해 보세요."
+          "title": "사토 히로에 사진전 \"유럽기행 - A Journey Through Europe -\"",
+          "description": "Shadow＆Brightness, 빛과 그림자를 주제로 유럽의 거리를 걸으며 풍토를 느끼고 마주한 광경을 담아냅니다. 세월이 흘러 지금도 여전히 남아 있는 광경은 매력적입니다. 사진은 만남입니다. 날이 밝기 전부터 카메라와 함께 거리로 나가, 그 시간에만 맛볼 수 있는 색감을 즐깁니다. 섬세한 빛으로 그려지는 원스씬을 후지필름의 아름다운 프린트로 만끽해 보세요."
         },
         "en": {
-          "title": "Shigeo Sato \"Oushuu Kikou - A Journey Through Europe -\"",
-          "description": "Walking through the streets of Europe with the theme of \"Shadow & Brightness,\" light and shadow, feeling the local atmosphere, and capturing the scenes encountered. The scenes that remain even after time has passed are captivating. Photography is about encounters. Heading out into the city with a camera before dawn, I enjoy the colors that can only be experienced at that time. Please enjoy a single scene depicted with delicate light, presented in beautiful Fujifilm prints."
+          "title": "Hiroe Sato Photography Exhibition \"A Journey Through Europe - 欧州紀行 -\"",
+          "description": "Shadow & Brightness: Walking through the streets of Europe with the theme of light and shadow, feeling the local climate, and capturing the scenes I encountered. Scenes that persist through time remain charming. Photography is an encounter. Heading out into the streets with my camera even before dawn, I enjoy the hues that can only be experienced at that hour. Please enjoy the scenes drawn with delicate light through Fujifilm's beautiful prints."
         }
       },
-      "poster_image_url": "https://cdn.prod.tabdev.net/asset_files/uploaded/2026-11/4f4824bb/4739d7b4-832a-486e-a08f-09105c06c01e.png",
+      "poster_image_url": "https://fujifilmsquare.jp/assets/img/photo_event_261218_03_mv.jpg",
       "description": "Shadow＆Brightness、光と影をテーマにヨーロッパの街角を歩き、風土を感じ、出会った光景を写し留めます。時を経て今もなお残る光景は魅力的です。写真は出会い。夜が明ける前からカメラと共に街へ繰り出し、その時間にしか味わえない色合いを楽しみます。繊細な光で描かれるワンシーンを、富士フイルムの美しいプリントで味わってください。",
       "medium": "photo",
-      "exhibition_type": "solo",
+      "exhibition_type": "curated",
       "genre_tags": [],
       "fee_type": "free",
       "price_min": null,
@@ -121210,23 +121210,23 @@
       "start_date": "2026-12-18",
       "end_date": "2026-12-24",
       "status": "upcoming",
-      "open_hours": null,
+      "open_hours": "10:00－19:00（最終日は19:00まで、入館は終了10分前まで） 会期中無休",
       "venue": {
-        "id": "3f88230e73b4",
-        "name": "FUJIFILM SQUARE",
-        "lang": "en",
+        "id": "d8d9c7e67b31",
+        "name": "フジフイルム スクエア",
+        "lang": "ja",
         "tr": {
           "ko": {
-            "name": "FUJIFILM SQUARE"
+            "name": "후지필름 스퀘어"
           },
-          "ja": {
-            "name": "FUJIFILM SQUARE"
+          "en": {
+            "name": "Fujifilm Square"
           }
         },
-        "region": "六本木、乃木坂",
+        "region": "東京",
         "district": null,
-        "lat": 35.66529994563692,
-        "lng": 139.73020230812872
+        "lat": 35.665607,
+        "lng": 139.7304444
       },
       "artists": [
         {
@@ -121243,7 +121243,7 @@
           }
         }
       ],
-      "source_url": "https://www.tokyoartbeat.com/events/-/Yoshie-Sato-A-Journey-Through-Europe/511-CB489/2026-12-18",
+      "source_url": "https://fujifilmsquare.jp/exhibition/261218_03.html",
       "featured": false,
       "popularity_score": null
     },
@@ -121846,7 +121846,7 @@
       "price_max": null,
       "start_date": "2026-12-04",
       "end_date": "2026-12-16",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "23129cff8bfd",
@@ -123010,7 +123010,7 @@
       "price_max": null,
       "start_date": "2026-12-11",
       "end_date": "2026-12-16",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "afe71f7d0299",
@@ -130133,7 +130133,7 @@
       "price_max": null,
       "start_date": "2026-12-17",
       "end_date": "2027-03-14",
-      "status": "upcoming",
+      "status": "ongoing",
       "open_hours": "화-일 10:00-18:00 / 월요일 휴관",
       "venue": {
         "id": "9d723341ee22",
@@ -131660,7 +131660,7 @@
       "price_max": null,
       "start_date": "2026-12-10",
       "end_date": "2026-12-16",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "88cb1cebd561",
@@ -133702,7 +133702,7 @@
       "price_max": null,
       "start_date": "2026-12-17",
       "end_date": "2027-01-17",
-      "status": "upcoming",
+      "status": "ongoing",
       "open_hours": null,
       "venue": {
         "id": "ee5c613982c1",
@@ -135551,7 +135551,7 @@
       "price_max": null,
       "start_date": "2026-12-17",
       "end_date": "2026-12-19",
-      "status": "upcoming",
+      "status": "ongoing",
       "open_hours": null,
       "venue": {
         "id": "0ab936137d00",
@@ -135726,7 +135726,7 @@
       "price_max": null,
       "start_date": "2026-12-17",
       "end_date": "2026-12-23",
-      "status": "upcoming",
+      "status": "ongoing",
       "open_hours": null,
       "venue": {
         "id": "88cb1cebd561",
@@ -135761,6 +135761,118 @@
         }
       ],
       "source_url": "https://www.tokyoartbeat.com/events/-/Herbie-Yamaguchi-The-Sound-of-the-Shutter-a-Prayer-for-Tomorrows-Happiness/idem-photo-gallery-sirius/2026-12-17",
+      "featured": false,
+      "popularity_score": null
+    },
+    {
+      "id": "640975d65f54",
+      "source": "photo_sema",
+      "title": "《눈을 감으면》",
+      "lang": "ko",
+      "tr": {
+        "en": {
+          "title": "《When I Close My Eyes》",
+          "description": "The Seoul Museum of Photography is opening its 2026 thematic exhibition, \"When I Close My Eyes.\"\n\nWhat do you see when you close your eyes? On the inside of your eyelids, afterimages of the light you just saw spread out, scenes from long ago come to mind, and landscapes of places you have never visited are sometimes drawn. Around 1826, Nicéphore Niépce of France exposed a pewter plate coated with bitumen inside a camera obscura to the light outside the window for a long time. The oldest surviving photograph is closer to a trace of light slowly accumulating and settling on a plate while the sun crossed the sky, rather than a landscape someone gazed at for a fleeting moment. Two hundred years since then, photography has come to record stars invisible to the naked eye and calculate scattered signals to construct scenes, and we have come to call any stopped scene a \"photograph.\"\n\nOriginating from the Seoul Museum of Art's 2026 agendas of \"creation\" and \"technology,\" \"When I Close My Eyes\" retraces the various meanings layered into the single word \"photography\" through the photographic practices of seven artists. From the physical action of light on a photosensitive surface, to an observation device capturing the invisible, images constructed by calculating signals and surfaces, and the material transformation of turning photos into images through fabric, thread, and scent, in front of the artists' works, questions about photography shift from \"What is visible (in the photograph)?\" to \"How was it made (photograph)?\", and once again to \"What does (the photograph) leave behind?\"\n\nThe exhibition starts in a dark room where light becomes a trace, passes through the boundaries of the invisible world and reality, and finally closes the eyes to approach photography with other senses. What is a photograph, and what are we looking at right now? And what will photography of the next 200 years remember? We hope this will be a time to think about the way photography operates through the working worlds of the seven artists, including works, films, and records."
+        },
+        "ja": {
+          "title": "《目を閉じれば》",
+          "description": "ソウル市立写真美術館にて、2026年のテーマ企画展「目を閉じれば」を開催いたします。\n\n目を閉じれば何が見えるでしょうか？まぶたの裏にはたいま見た光の残像が広がり、遠い日の光景が思い浮かべられ、行ったことのない場所の風景が描かれることもあります。1826年頃、フランスのニセフォール・ニエプス（Nicéphore Niépce）は、カメラ・オブスキュラの中にアスファルト（歴青）を塗った白錫板を長い時間、窓の外の光に露光させました。現存する最古の写真とは、誰かが一瞬眺めた風景というよりは、太陽が空を横切る間に板の上に光がゆっくりと蓄積され、定着した痕跡に近いものです。それから200年、写真は肉眼で見えない星を記録し、散らばった信号を計算して情景を作り出すに至り、私たちは静止した場面であれば何であれ「写真」と呼ぶようになりました。\n\n2026年のソウル市立美術館の議題である「創作」と「技術」を出発点とする「目を閉じれば」は、「写真」という一つの単語に折り重なった多様な意味を、7人の作家の写真実践を通じて振り返ります。光が感光面に起こす物理的作用、目に見えないものを捉える観測装置、信号と表面を計算して構築するイメージ、布や糸、香りを経て写真をイメージへと変える物質の変容など、作家たちの作品を前にして、写真に対する問いは「（写真に）何が見えるのか」から「（写真が）どのように作られたのか」へ、そして再び「（写真は）何を残すのか」へと移行していきます。\n\n展覧会は、光が痕跡となる暗い部屋から始まり、見えない世界と事実の境界を通り過ぎ、最後には目を閉じて別の感覚で写真に近づきます。写真とは何か、私たちは今何を見ているのでしょうか？そして次の200年の写真は、何を記憶することになるのでしょうか？作品やフィルム、記録など、7人の作家たちの制作世界を通じて、写真が作動する仕組みについて考える時間となれば幸いです。"
+        }
+      },
+      "poster_image_url": "https://sema.seoul.go.kr/common/imgFileView?FILE_ID=1040074",
+      "description": "서울시립 사진미술관에서 2026년 주제 기획전 《눈을 감으면》을 개막합니다.\n\n눈을 감으면 무엇이 보일까요?눈꺼풀 안쪽에는 방금 본 빛의 잔상이 번지고, 오래전 장면이 떠오르며, 가 본 적 없는 곳의 풍경이 그려지기도 합니다. 1826년 무렵 프랑스의 니세포르 니엡스Nicephore Niepce는 카메라 옵스큐라 안에 역청瀝靑을 바른 백랍판을 오랜 시간 창밖의 빛에 노출시켰습니다. 현존하는 가장 오래된 사진은 누군가 한순간 바라본 풍경이라기보다, 해가 하늘을 가로지르는 동안 판 위에 빛이 천천히 쌓여 정착된 흔적에 가깝습니다. 그로부터 200년, 사진은 맨눈으로 볼 수 없는 별을 기록하고, 흩어진 신호를 계산해 장면을 지어 내기에 이르렀고 우리는 멈춰 있는 장면이라면 무엇이든 ‘사진’이라 부르게 되었습니다.\n\n2026년 서울시립미술관의 의제 ‘창작’과 ‘기술’에서 출발한 《눈을 감으면》은 사진이란 한 단어에 포개진 여러 의미를 일곱 작가의 사진적 실천을 통해 되짚어 봅니다. 빛이 감광면에 일으키는 물리적 작용, 보이지 않는 것을 붙잡는 관측 장치, 신호와 표면을 계산해 짓는 이미지, 천과 실과 향을 거치며 사진을 이미지로 바꾸는 물질의 변형 등 작가들의 작업 앞에서 사진에 대한 질문은 ‘(사진에서) 무엇이 보이는가’에서 ‘(사진이) 어떻게 만들어졌는가’로, 다시 ‘(사진은) 무엇을 남기는가’로 옮겨 갑니다.\n\n전시는 빛이 흔적이 되는 어두운 방에서 출발해, 보이지 않는 세계와 사실의 경계를 지나, 마지막에는 눈을 감고 다른 감각으로 사진에 다가갑니다. 사진이란 무엇이며, 우리는 지금 무엇을 보고 있는 걸까요? 그리고 다음 200년의 사진은 무엇을 기억하게 될까요? 작품과 필름·기록 등 일곱 작가들의 작업 세계를 통해 사진이 작동하는 방식에 대해 생각해 보는 시간이 되시길 바랍니다.",
+      "medium": "photo",
+      "exhibition_type": "curated",
+      "genre_tags": [],
+      "fee_type": "free",
+      "price_min": null,
+      "price_max": null,
+      "start_date": "2026-12-18",
+      "end_date": "2027-04-04",
+      "status": "upcoming",
+      "open_hours": null,
+      "venue": {
+        "id": "0923603ff7b6",
+        "name": "서울시립 사진미술관",
+        "lang": "ko",
+        "tr": {
+          "en": {
+            "name": "Seoul Museum of Photography"
+          },
+          "ja": {
+            "name": "ソウル市立写真美術館"
+          }
+        },
+        "region": null,
+        "district": null,
+        "lat": 37.6555150225578,
+        "lng": 127.048947814686
+      },
+      "artists": [],
+      "source_url": "https://sema.seoul.go.kr/kr/whatson/exhibition/detail?exNo=1616117",
+      "featured": false,
+      "popularity_score": null
+    },
+    {
+      "id": "315196d49021",
+      "source": "tokyo_art_beat",
+      "title": "水島智子 「父のメガネ/昨日どれだけ泣いたとしても」",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "title": "미즈시마 토모코 \"아버지의 안경/어제 얼마나 울었다고 해도\"",
+          "description": "[관련 이벤트]\n토크\n일시: 2026년 12월 20일 14:00~15:00\n※이벤트 상세 및 신청 방법은 공식 홈페이지에서 확인해 주세요."
+        },
+        "en": {
+          "title": "Tomoko Mizushima \"Father's Glasses/No Matter How Much I Cried Yesterday\"",
+          "description": "[Related Event]\nTalk\nDate and time: December 20, 2026, 14:00–15:00\n* Please check the official website for event details and application methods."
+        }
+      },
+      "poster_image_url": "https://cdn.prod.tabdev.net/asset_files/uploaded/2026-12/7a9307a5/af512d07-8446-47c4-a39b-72c8e53e8d40.avif",
+      "description": "[関連イベント]\nトーク\n日時: 2026年12月20日14:00〜15:00\n※イベント詳細・お申し込み方法は公式ホームページよりご確認ください。",
+      "medium": "mixed",
+      "exhibition_type": "solo",
+      "genre_tags": [],
+      "fee_type": "free",
+      "price_min": null,
+      "price_max": null,
+      "start_date": "2026-12-17",
+      "end_date": "2026-12-27",
+      "status": "ongoing",
+      "open_hours": null,
+      "venue": {
+        "id": "10849331c937",
+        "name": "OGU MAG",
+        "lang": "en",
+        "tr": {
+          "ko": {
+            "name": "OGU MAG"
+          },
+          "ja": {
+            "name": "OGU MAG"
+          }
+        },
+        "region": "東京：その他",
+        "district": null,
+        "lat": 35.74187638979451,
+        "lng": 139.76654576374148
+      },
+      "artists": [
+        {
+          "id": "f2d6161bc376",
+          "name": "水島智子",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "미즈시마 토모코"
+            },
+            "en": {
+              "name": "Tomoko Mizushima"
+            }
+          }
+        }
+      ],
+      "source_url": "https://www.tokyoartbeat.com/events/-/Tomoko-Mizushima-My-Fathers-Glasses-No-Matter-How-Much-I-Cried-Yesterday/504-CB5-A2/2026-12-17",
       "featured": false,
       "popularity_score": null
     }
@@ -191094,6 +191206,19 @@
         },
         "en": {
           "name": "Hitoki Koyama"
+        }
+      }
+    },
+    {
+      "id": "f2d6161bc376",
+      "name": "水島智子",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "미즈시마 토모코"
+        },
+        "en": {
+          "name": "Tomoko Mizushima"
         }
       }
     }
