@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T19:55:44.206803+00:00",
+  "generated_at": "2026-12-18T22:03:17.535620+00:00",
   "exhibitions": [
     {
       "id": "aa1868e0dbbf",
@@ -105674,7 +105674,7 @@
       "price_max": null,
       "start_date": "2026-11-24",
       "end_date": "2026-12-17",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "264da55cd4ca",
@@ -115238,7 +115238,7 @@
       "price_max": null,
       "start_date": "2026-12-18",
       "end_date": "2026-12-19",
-      "status": "upcoming",
+      "status": "ongoing",
       "open_hours": null,
       "venue": {
         "id": "c5a7c83a3daa",
@@ -121209,7 +121209,7 @@
       "price_max": null,
       "start_date": "2026-12-18",
       "end_date": "2026-12-24",
-      "status": "upcoming",
+      "status": "ongoing",
       "open_hours": "10:00－19:00（最終日は19:00まで、入館は終了10分前まで） 会期中無休",
       "venue": {
         "id": "d8d9c7e67b31",
@@ -122947,7 +122947,7 @@
       "price_max": null,
       "start_date": "2026-12-18",
       "end_date": "2026-12-27",
-      "status": "upcoming",
+      "status": "ongoing",
       "open_hours": null,
       "venue": {
         "id": "afe71f7d0299",
@@ -125009,7 +125009,7 @@
       "price_max": null,
       "start_date": "2026-12-04",
       "end_date": "2026-12-17",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "8bc60f268986",
@@ -128484,7 +128484,7 @@
       "price_max": null,
       "start_date": "2026-12-04",
       "end_date": "2026-12-17",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": "10:00－19:00（最終日は16:00まで、入館は終了10分前まで） 会期中無休",
       "venue": {
         "id": "d8d9c7e67b31",
@@ -131562,7 +131562,7 @@
       "price_max": null,
       "start_date": "2026-12-18",
       "end_date": "2027-02-02",
-      "status": "upcoming",
+      "status": "ongoing",
       "open_hours": null,
       "venue": {
         "id": "0c280c625181",
@@ -131611,7 +131611,7 @@
       "price_max": null,
       "start_date": "2026-12-18",
       "end_date": "2027-01-26",
-      "status": "upcoming",
+      "status": "ongoing",
       "open_hours": null,
       "venue": {
         "id": "264da55cd4ca",
@@ -131803,14 +131803,16 @@
       "lang": "ja",
       "tr": {
         "ko": {
-          "title": "Rensis HO 사진전"
+          "title": "Rensis HO 사진전",
+          "description": "Rensis HO 사진전\n\nMa : Ryuichi Sakamoto 1998\n\n2027년 1월 6일(화) - 1월 20일(화)\n\n마부치 프린트\n\nCopyright (c) Rensis HO All Rights Reserved\n\n홍콩에서 도쿄로, 그리고 도쿄·주가쿠로. 2027년 1월에 탄생 75주년을 맞이하는 사카모토 류이치의 탄생지인 이 땅에서, 홍콩의 DEVEDO(출판사)와 갤러리 쇼부의 공동 기획에 의해, 1998년에 촬영된 사카모토 류이치의 사진전을 개최하게 되었습니다. 모든 것은 1998년 1월, 사카모토 류이치가 홍콩의 '선샤인(타운라우)'이라 불리는 번화가 상가 중 한 구석에 있는 사진 스튜디오를 방문한 것으로부터 시작됩니다. 1978년에 YMO(옐로 마직 오케스트라)로서 데뷔해, 1980년대부터 1990년대에 걸쳐 영화 음악을 다루며 세계적인 평가를 뒷받침한 사카모토 류이치. 당시 46세였던 그는 앨범 「Discord」의 홍콩에서의 프로모션을 위해 홍콩을 방문해, 잡지 「MAGPAPER」의 취재를 받았습니다.\n언제나 새로운 표현을 추구하며, 갱신의 존재감을 내뿜고 있는 사카모토. 하지만, 홍콩의 사진가 렌시스·호(Rensis Ho)의 렌즈가 포착한 것은, 밤거리에서 익명으로 모인, 꾸밈없는 한 사람의 인간으로서의 태도였습니다. 소박한 배경만이 의도된 스튜디오에는, 정돈된 피사체도 조명도 없었습니다. 바쁘게 렌즈를 바라보는 태도, 불안정하게 흔들리는 몸짓, 담배를 거칠게 뿜어내는 모습, 그리고 사진가의 의도와 엇갈리는 태도. 사카모토는 카메라 앞에서, 더없이 가식 없는 정보를 보여주고 있었습니다. 바쁘고 힘든 내부의 표정을 바꾸는 것을 큰일로 여겨 온 그는, 파파라치 구역 이상으로 가버린 지금도, 그날의 출입을 꼿꼿이 응시하고 있습니다.\n1998년의 취재 축적 이래, 오랜 시간 그 전모를 알려질 일이 없었던 이 사진들은, 2025년에 홍콩의 사진 출판사 DEVEDO에서 공개되어, 바야흐로 하나의 사진집으로서 새로운 발걸음을 내디뎠습니다. 그것은 미공개된 포트레이트의 첫 공개에 그치지 않고, 사카모토 류이치와 홍콩이라는 도시와의 기록이, 시간을 넘어 교차해 모이는 것이기도 합니다. 우리는 이러한 사진을, 사카모토 류이치가 홍콩에 남긴 알려지지 않은 음률, 「Hong Kong Music Note」로서 바칩니다. 아날로그 레코드를 모티브로 한 사진집은, 36페이지의 블랙 레코드, 24인치의 포스터, 그리고 음악의 주위를 연못을 파는 12인치의 레코드 판으로 구성되어 있습니다.\n이 디자인에는, 사카모토의 앨범 「Discord」에의 오마주와 함께, 북클럭사인의 아트 디렉터·Benny Au으로부터, 동앨범의 자켓을 손에 쥔 모·주카쿠아키라에의 묵념이 담겨 있습니다. 북클럭사인의 표정을 감싸는 사카모토의 마부치는, 그 익명성과 대담함, 자연과의 일체화에 얽매이지 않는 전위적인 세련을 기원하고 있습니다.\n\n■ 개구 ╸ MA 본전의 준비를 권하는 가운데, 일본의 「마(間)」라고 하는 서글픔을 구상화했습니다. 「마」와 「일(日)」에서 말하는 「마」라는 문자는, 문·문 사이에서 문이 살짝 열려 스며드는 정경을 떠올리게 합니다. 「마」란, 시간이나 공간에 태어나는 영감이며, 닫히고 아무것도 없는 것을 감상하는 것은 아닙니다. 음과 음의 사이에 있는 연못도 또한, 음악을 구성하는 커다란 관람입니다. 사카모토 류이치의 음악에는, 그렇게 공간의 내부에 정수가 솟아오르고, 끝없이 끝이 그들의 순례를 자아내듯 하는 시간이 흘러가고 있습니다.\n\n「Ryuichi Sakamoto | seeing sound, hearing time」 전시에 대해서, 이번의 도쿄에서의 전람회는, 조용한 이전의 것과 같은 존재감입니다. 본전에서는, 렌시스·호 자신이 인화한 자루·실버·프린트를 전시해 드립니다. 일점일점의 포트레이트에 심은 아득한 시간. 그 공간에 눈을 감게 하면, 1998년의 찰나, 홍콩의 선샤인의 일각에 흘러들고 있던 덧없는 날들이, 시간을 넘어 스며들어 오는 듯합니다.\n\n■ DEVEDO(출판사)\n사진 큐레이터이며, 홍콩의 사진 플랫폼 「PhotogStory」의 창립자이기도 한 HAU Tung-Pui에 의해, 2025년에 설치된 홍콩의 사진 출판사. 사진집의 제작·유통에 더해, 전람회나 토크 이벤트를 통해서, 사진 문학의 보급과 교류의 장소를 조성하고 있습니다."
         },
         "en": {
-          "title": "Rensis HO Photo Exhibition"
+          "title": "Rensis HO Photo Exhibition",
+          "description": "Rensis HO Exhibition\n\nMa : Ryuichi Sakamoto 1998\n\nJanuary 6, 2027 (Tue) - January 20, 2027 (Tue)\n\nMabuchi Print\n\nCopyright (c) Rensis HO All Rights Reserved\n\nFrom Hong Kong to Hong Kong, and then to Tokyo / Shogaku. In this place where the Sakamoto Ryuichi Foundation will celebrate its 75th anniversary in January 2027, we are pleased to hold a photographic exhibition of Sakamoto Ryuichi taken in 1998, co-organized by Hong Kong's DEVEDO (publisher) and Gallery Shobu. Everything began in January 1998 when Sakamoto Ryuichi visited a photographic studio located in a corner of a commercial shopping arcade in Hong Kong known as the \"Sunshine (Town Lau).\" Sakamoto Ryuichi debuted in 1978 as a member of YMO (Yellow Magic Orchestra), and from the 1980s to the 1990s, he engaged in film scoring and received worldwide acclaim. At the time, aged 46, he visited Hong Kong for the promotion of his album \"Discord\" and was interviewed by the magazine \"MAGPAPER.\"\nSakamoto was always pursuing new expressions and maintaining a sense of renewal. However, what the lens of Hongkongnese photographer Rensis Ho captured was his attitude as an ordinary person who gathered anonymously in the nightlife. The studio, where only a simple background was intended, had neither arranged subjects nor lighting. His attitude of gazing at the lens in a rush, his unstable body gestures, the way he roughly blew out smoke, and his attitude clashing with the photographer's intention. Sakamoto was showing startlingly unpretentious information in front of the camera. The photographer, who had made a great deal of changing the inner expressions of the busy, still observes the comings and goings of that day with composure even now that the paparazzi era has passed above.\nSince the accumulation of interviews in 1998, these photographs, which had long been unknown in their entirety, were published in 2025 by Hong Kong's photographic publishing house DEVEDO, and have newly taken a step forward as a single book of photographs. It is not only the first publication of unpublished portraits, but also a record of the cities of Sakamoto Ryuichi and Hong Kong crossing and gathering beyond time. We dedicate these photographs as an unknown melody left by Sakamoto Ryuichi in Hong Kong, entitled \"Hong Kong Music Note.\" The photobook, motivated by an analog record, is composed of a 36-page black record, a 24-inch poster, and a 12-inch record board that digs a pond around the music.\nThis design contains an homage to Sakamoto's album \"Discord,\" along with a prayer to Mo Shogaku-akira, who snatched the jacket of the same album from the book-clock designer Benny Au. The Mabuchi of Sakamoto wrapping the expression of the bookish clock desires an avant-garde refinement that is not caught by its anonymity, grandeur, and family settlement.\n\n■ Open ◗ While preparing the MA main book, we instigated the regret called Japan's \"Ma (interval).\" The words \"Ma\" and \"Ri\" originating from \"Ma\" and \"Ri\" recall the time and situation where light enters and seeps from the interval of the door. \"Ma\" is a space born in time and space, and it is not to appreciate that there is nothing and fixed. The interval also exists in the lingering sound of sound and music, which is a great view to organize music. In the music of Sakamoto Ryuichi, such an inner part of the space is swollen, and a time when the echoes endlessly retell their procession flows.\n\nRegarding the \"Ryuichi Sakamoto | seeing sound, hearing time\" exhibition, this time's exhibition in Tokyo is a presence like a quiet previous era. In this book, Rensis Ho himself will exhibit the gelatin silver print he printed himself. A distant time put into each and every portrait. When we close our eyes to that space, the ephemeral days that were flowing into a corner of Hong Kong's Sunshine in the instant of 1998 seem to seep across time.\n\n■ DEVEDO (Publisher)\nHong Kong's photographic publishing house established in 2025 by HAU Tung-Pui, who is a photography curator and also the founder of Hong Kong's photography platform \"PhotogStory.\" In addition to the description and purchasing of photobooks, it promotes the spread of photographic literature and the place of exchange through exhibitions and talk events."
         }
       },
       "poster_image_url": "http://www.tosei-sha.jp/TOSEI-NEW-HP/jpg/EXHIBITIONS/PAST/2027/2701/2701.jpg",
-      "description": null,
+      "description": "Rensis HO蜀咏悄螻�\n\nMa : Ryuichi Sakamoto 1998\n\n2027蟷ｴ1譛�6譌･�ｼ域ｰｴ�ｼ� - 1譛�20譌･�ｼ域ｰｴ�ｼ�\n\n驫�蝪ｩ繝励Μ繝ｳ繝�\n\nCopyright (c) Rensis HO All Rights Reserved\n\n鬥呎ｸｯ縺九ｉ蜿ｰ蛹励∈縲√◎縺励※譚ｱ莠ｬ繝ｻ荳ｭ驥弱∈縲�2027蟷ｴ1譛医↓逕溯ｪ�75蟷ｴ繧定ｿ弱∴繧句揩譛ｬ鮴堺ｸ�縺檎函縺ｾ繧後◆縺薙�ｮ蝨ｰ縺ｧ縲�鬥呎ｸｯ縺ｮDEVEDO�ｼ磯｡ｯ蠖ｱ蝣ゑｼ峨→繧ｮ繝｣繝ｩ繝ｪ繝ｼ蜀ｬ髱偵�ｮ蜈ｱ蜷御ｼ∫判縺ｫ繧医ｊ縲�1998蟷ｴ縺ｫ謦ｮ蠖ｱ縺輔ｌ縺溷揩譛ｬ鮴堺ｸ�縺ｮ蜀咏悄螻輔ｒ髢句ぎ縺�縺溘＠縺ｾ縺吶�� 縺吶∋縺ｦ縺ｯ1998蟷ｴ1譛医�∝揩譛ｬ鮴堺ｸ�縺碁ｦ呎ｸｯ縺ｮ蜚先･ｼ�ｼ医ヨ繝ｳ繝ｩ繧ｦ�ｼ峨→蜻ｼ縺ｰ繧後ｋ髮�蜷井ｽ丞ｮ�縺ｮ荳�隗偵↓縺ゅｋ蜀咏悄繧ｹ繧ｿ繧ｸ繧ｪ繧定ｨｪ繧後◆縺薙→縺九ｉ蟋九∪繧翫∪縺吶��1978蟷ｴ縺ｫYMO�ｼ医う繧ｨ繝ｭ繝ｼ繝ｻ繝槭ず繝�繧ｯ繝ｻ繧ｪ繝ｼ繧ｱ繧ｹ繝医Λ�ｼ峨→縺励※繝�繝薙Η繝ｼ縺励��1980蟷ｴ莉｣縺九ｉ1990蟷ｴ莉｣縺ｫ縺九¢縺ｦ譏�逕ｻ髻ｳ讌ｽ繧帝�壹§縺ｦ荳也阜逧�縺ｪ隧穂ｾ｡繧堤佐蠕励＠縺溷揩譛ｬ鮴堺ｸ�縲ょｽ捺凾46豁ｳ縺�縺｣縺溷ｽｼ縺ｯ縲√い繝ｫ繝舌Β縲札iscord縲上�ｮ豬ｷ螟也沿縺ｮ繝励Ο繝｢繝ｼ繧ｷ繝ｧ繝ｳ縺ｮ縺溘ａ縺ｫ鬥呎ｸｯ繧定ｨｪ繧後��髮題ｪ後�皿AGPAPER縲上�ｮ蜿匁攝繧貞女縺代∪縺励◆縲� 蟶ｸ縺ｫ譁ｰ縺溘↑陦ｨ迴ｾ繧定ｿｽ豎ゅ＠縲∫峡閾ｪ縺ｮ蟄伜惠諢溘ｒ謾ｾ縺｣縺ｦ縺�縺溷揩譛ｬ縲ゅ＠縺九＠縲�鬥呎ｸｯ縺ｮ蜀咏悄螳ｶ繝ｬ繝ｳ繧ｷ繧ｹ繝ｻ繝帙�ｼ�ｼ�Rensis Ho�ｼ峨�ｮ繝ｬ繝ｳ繧ｺ縺梧拷縺医◆縺ｮ縺ｯ縲∫黄髱吶°縺ｧ遏･諤ｧ縺ｫ貅�縺｡縺溘��鬟ｾ繧峨↑縺�荳�莠ｺ縺ｮ莠ｺ髢薙→縺励※縺ｮ蟋ｿ縺ｧ縺励◆縲らｰ｡邏�縺ｪ閭梧勹縺�縺代′逕ｨ諢上＆繧後◆繧ｹ繧ｿ繧ｸ繧ｪ縺ｫ縺ｯ縲∵ｱｺ繧√ｉ繧後◆貍泌�ｺ繧ょ床譛ｬ繧ゅ≠繧翫∪縺帙ｓ縺ｧ縺励◆縲ゅ∪縺｣縺吶＄縺ｫ繝ｬ繝ｳ繧ｺ繧定ｦ九▽繧√ｋ蟋ｿ縲∫┌騾�菴懊↓讓ｪ縺溘ｏ繧句ｧｿ縲�鬮ｪ繧偵°縺堺ｸ翫£繧倶ｻ戊拷縲√◎縺励※蜀咏悄螳ｶ縺ｮ諢帷堪縺ｨ謌ｯ繧後ｋ蟋ｿ縲ょ揩譛ｬ縺ｯ繧ｫ繝｡繝ｩ縺ｮ蜑阪〒縲√＃縺剰�ｪ辟ｶ縺ｪ陦ｨ諠�繧定ｦ九○縺ｦ縺�縺ｾ縺励◆縲り｢ｫ蜀吩ｽ薙�ｮ蜀�髱｢繧呈拷縺医ｋ縺薙→繧貞､ｧ蛻�縺ｫ縺励※縺阪◆繝帙�ｼ縺ｯ縲∝屁蜊贋ｸ也ｴ�莉･荳翫′邨後▲縺滉ｻ翫ｂ縲√◎縺ｮ譌･縺ｮ蜃ｺ莨壹＞繧帝ｮｮ譏弱↓隕壹∴縺ｦ縺�縺ｾ縺吶�� 1998蟷ｴ縺ｮ髮題ｪ梧軸霈我ｻ･譚･縲�髟ｷ縺�髢薙◎縺ｮ蜈ｨ雋後′遏･繧峨ｌ繧九％縺ｨ縺ｮ縺ｪ縺九▲縺溘％繧後ｉ縺ｮ蜀咏悄縺ｯ縲�2025蟷ｴ縺ｫ鬥呎ｸｯ縺ｮ蜀咏悄蟆る摩譖ｸ蠎優EVEDO�ｼ磯｡ｯ蠖ｱ蝣ゑｼ峨〒蜈ｬ髢九＆繧後�√ｄ縺後※荳�蜀翫�ｮ蜀咏悄髮�縺ｨ縺励※譁ｰ縺溘↑縺九◆縺｡繧貞ｾ励∪縺励◆縲ゅ◎繧後�ｯ縲∵悴蜈ｬ髢九�ｮ繝昴�ｼ繝医Ξ繝ｼ繝医�ｮ蜀咲匱隕九↓縺ｨ縺ｩ縺ｾ繧峨★縲∝揩譛ｬ鮴堺ｸ�縺ｨ鬥呎ｸｯ縺ｨ縺�縺�驛ｽ蟶ゅ→縺ｮ險俶�ｶ縺後�∵凾繧定ｶ翫∴縺ｦ蜀阪�ｳ髻ｿ縺榊粋縺�縺薙→縺ｧ繧ゅ≠繧翫∪縺吶�らｧ√◆縺｡縺ｯ縺薙ｌ繧峨�ｮ蜀咏悄繧偵�∝揩譛ｬ鮴堺ｸ�縺碁ｦ呎ｸｯ縺ｫ谿九＠縺溽衍繧峨ｌ縺悶ｋ髻ｳ隨ｦ縲粂ong Kong Music Note縲阪→縺励※謐峨∴縺ｾ縺励◆縲ゅい繝翫Ο繧ｰ繝ｬ繧ｳ繝ｼ繝峨ｒ逹�諠ｳ貅舌→縺励◆蜀咏悄髮�縺ｯ縲�36繝壹�ｼ繧ｸ縺ｮ繝悶ャ繧ｯ繝ｬ繝�繝医��24繧､繝ｳ繝√�ｮ繝昴せ繧ｿ繝ｼ縲√◎縺励※髻ｳ讌ｽ縺ｮ莉｣繧上ｊ縺ｫ髱吝ｯゅｒ螳ｿ縺�12繧､繝ｳ繝√�ｮ繝ｬ繧ｳ繝ｼ繝臥乢縺ｧ讒区�舌＆繧後※縺�縺ｾ縺吶�� 縺薙�ｮ繝�繧ｶ繧､繝ｳ縺ｫ縺ｯ縲∝揩譛ｬ縺ｮ繧｢繝ｫ繝舌Β縲札iscord縲上∈縺ｮ繧ｪ繝槭�ｼ繧ｸ繝･縺ｨ縺ｨ繧ゅ↓縲√ヶ繝�繧ｯ繝�繧ｶ繧､繝翫�ｼ縺ｮ繝吶ル繝ｼ繝ｻ繧｢繧ｦ�ｼ�Benny Au�ｼ峨°繧峨�∝酔繧｢繝ｫ繝舌Β縺ｮ繧ｸ繝｣繧ｱ繝�繝医ｒ謇九′縺代◆謨�繝ｻ荳ｭ蟲ｶ闍ｱ讓ｹ縺ｸ縺ｮ謨ｬ諢上′霎ｼ繧√ｉ繧後※縺�縺ｾ縺吶�ゅヶ繝�繧ｯ繝ｬ繝�繝医�ｮ陦ｨ邏吶ｒ鬟ｾ繧句揩譛ｬ縺ｮ驫�鬮ｪ縺ｯ縲√◎縺ｮ遏･諤ｧ縺ｨ螟ｧ閭�縺輔�∵里蟄倥�ｮ譫�邨�縺ｿ縺ｫ縺ｨ繧峨ｏ繧後↑縺�蜑崎｡帷噪縺ｪ邊ｾ逾槭ｒ雎｡蠕ｴ縺励※縺�縺ｾ縺吶�� 笆�髢� 窶� MA 譛ｬ螻輔�ｮ貅門ｙ繧帝�ｲ繧√ｋ縺ｪ縺九〒縲∵律譛ｬ縺ｮ縲碁俣�ｼ医∪�ｼ峨�阪→縺�縺�讎ょｿｵ繧呈Φ襍ｷ縺励∪縺励◆縲ゅ�碁摩縲阪→縲梧律縲阪°繧画�舌ｋ縲碁俣縲阪→縺�縺�譁�蟄励�ｯ縲�髢�縺ｮ髫咎俣縺九ｉ蜈峨′蟾ｮ縺苓ｾｼ繧�諠�譎ｯ繧呈�昴ｏ縺帙∪縺吶�ゅ�碁俣縲阪→縺ｯ縲∵凾髢薙ｄ遨ｺ髢薙↓逕溘∪繧後ｋ菴咏區縺ｧ縺ゅｊ縲∵ｱｺ縺励※菴輔ｂ縺ｪ縺�縺薙→繧呈э蜻ｳ縺吶ｋ繧ゅ�ｮ縺ｧ縺ｯ縺ゅｊ縺ｾ縺帙ｓ縲る浹縺ｨ髻ｳ縺ｮ縺ゅ＞縺�縺ｫ縺ゅｋ髱吝ｯゅｂ縺ｾ縺溘��髻ｳ讌ｽ繧呈ｧ区�舌☆繧句､ｧ蛻�縺ｪ隕∫ｴ�縺ｧ縺吶�ょ揩譛ｬ鮴堺ｸ�縺ｮ髻ｳ讌ｽ縺ｫ縺ｯ縲√◎縺�縺励◆菴咏區縺ｮ縺ｪ縺九↓諢滓ュ縺悟ｮｿ繧翫�∬�ｴ縺剰��縺瑚�ｪ繧峨�ｮ蜻ｼ蜷ｸ繧貞叙繧頑綾縺吶ｈ縺�縺ｪ譎る俣縺梧ｵ√ｌ縺ｦ縺�縺ｾ縺吶�� 縲山yuichi Sakamoto | seeing sound, hearing time縲丞ｱ輔↓蟇ｾ縺励※縲∽ｻ雁屓縺ｮ譚ｱ莠ｬ縺ｧ縺ｮ螻戊ｦｧ莨壹�ｯ縲�髱吶°縺ｪ蜑榊･乗峇縺ｮ繧医≧縺ｪ蟄伜惠縺ｧ縺吶�� 譛ｬ螻輔〒縺ｯ縲√Ξ繝ｳ繧ｷ繧ｹ繝ｻ繝帙�ｼ閾ｪ霄ｫ縺梧焔辟ｼ縺阪＠縺溘ぞ繝ｩ繝√Φ繝ｻ繧ｷ繝ｫ繝舌�ｼ繝ｻ繝励Μ繝ｳ繝医ｒ螻慕､ｺ縺�縺溘＠縺ｾ縺吶�ゆｸ�譫壻ｸ�譫壹�ｮ繝昴�ｼ繝医Ξ繝ｼ繝医↓豬√ｌ繧矩撕縺九↑譎る俣縲ゅ◎縺ｮ菴咏區縺ｫ閠ｳ繧呈ｾ�縺ｾ縺帙ｋ縺ｨ縲�1998蟷ｴ縺ｮ蜀ｬ縲�鬥呎ｸｯ縺ｮ蜚先･ｼ縺ｮ荳�螳､縺ｫ豬√ｌ縺ｦ縺�縺滄撕隰舌↑譌句ｾ九′縲∵凾繧定ｶ翫∴縺ｦ閨ｴ縺薙∴縺ｦ縺上ｋ繧医≧縺ｧ縺吶�� 笆�DEVEDO�ｼ磯｡ｯ蠖ｱ蝣ゑｼ� 蜀咏悄繧ｭ繝･繝ｬ繝ｼ繧ｿ繝ｼ縺ｧ縺ゅｊ縲�鬥呎ｸｯ縺ｮ蜀咏悄繝励Λ繝�繝医ヵ繧ｩ繝ｼ繝�縲訓hotogStory縲阪�ｮ蜑ｵ險ｭ閠�縺ｧ繧ゅ≠繧記AU Tung-Pui縺ｫ繧医▲縺ｦ縲�2025蟷ｴ縺ｫ險ｭ遶九＆繧後◆鬥呎ｸｯ縺ｮ蜀咏悄蟆る摩譖ｸ蠎励�ょ�咏悄髮�縺ｮ邏ｹ莉九�ｻ雋ｩ螢ｲ縺ｫ蜉�縺医�∝ｱ戊ｦｧ莨壹ｄ繝医�ｼ繧ｯ繧､繝吶Φ繝医ｒ騾壹§縺ｦ縲∝�咏悄譁�蛹悶�ｮ逋ｺ菫｡縺ｨ莠､豬√�ｮ蝣ｴ繧呈署萓帙＠縺ｦ縺�繧九��",
       "medium": "photo",
       "exhibition_type": "curated",
       "genre_tags": [],
@@ -131839,7 +131841,7 @@
         "lng": 139.6628774
       },
       "artists": [],
-      "source_url": "http://www.tosei-sha.jp/TOSEI-NEW-HP/html/EXHIBITIONS/j_2701_Rensis%20Ho.html",
+      "source_url": "http://www.tosei-sha.jp/TOSEI-NEW-HP/html/EXHIBITIONS/j_2701_rensis_ho.html",
       "featured": false,
       "popularity_score": null
     },
@@ -133492,7 +133494,7 @@
       "price_max": null,
       "start_date": "2026-12-18",
       "end_date": "2027-02-09",
-      "status": "upcoming",
+      "status": "ongoing",
       "open_hours": null,
       "venue": {
         "id": "d2e95c70b2bc",
@@ -133653,7 +133655,7 @@
       "price_max": null,
       "start_date": "2026-12-18",
       "end_date": "2027-03-07",
-      "status": "upcoming",
+      "status": "ongoing",
       "open_hours": null,
       "venue": {
         "id": "6f874e112b18",
@@ -135789,7 +135791,7 @@
       "price_max": null,
       "start_date": "2026-12-18",
       "end_date": "2027-04-04",
-      "status": "upcoming",
+      "status": "ongoing",
       "open_hours": null,
       "venue": {
         "id": "0923603ff7b6",
@@ -135873,6 +135875,277 @@
         }
       ],
       "source_url": "https://www.tokyoartbeat.com/events/-/Tomoko-Mizushima-My-Fathers-Glasses-No-Matter-How-Much-I-Cried-Yesterday/504-CB5-A2/2026-12-17",
+      "featured": false,
+      "popularity_score": null
+    },
+    {
+      "id": "18a50ba05ebc",
+      "source": "mcst_culture",
+      "title": "2026 성동구 근현대 사진이야기",
+      "lang": "ko",
+      "tr": {
+        "en": {
+          "title": "2026 Seongdong-gu Modern and Contemporary Photography Story"
+        },
+        "ja": {
+          "title": "2026年 城東区 近現代写真物語"
+        }
+      },
+      "poster_image_url": "https://www.mcst.go.kr/attachFiles/cultureInfoCourt/monthServ/1797481550031.jpg",
+      "description": null,
+      "medium": "photo",
+      "exhibition_type": "curated",
+      "genre_tags": [],
+      "fee_type": "free",
+      "price_min": null,
+      "price_max": null,
+      "start_date": "2026-12-15",
+      "end_date": "2026-12-23",
+      "status": "ongoing",
+      "open_hours": "09:30 ~ 17:30",
+      "venue": {
+        "id": "a5c05a8890e9",
+        "name": "소월아트홀(성동문화회관)",
+        "lang": "ko",
+        "tr": {
+          "en": {
+            "name": "Sowol Art Hall (Seongdong Culture Center)"
+          },
+          "ja": {
+            "name": "ソウォルアートホール（城東文化会館）"
+          }
+        },
+        "region": "서울",
+        "district": null,
+        "lat": 37.5593657621977,
+        "lng": 127.036122300081
+      },
+      "artists": [],
+      "source_url": "https://www.mcst.go.kr/site/s_culture/culture/cultureView.jsp?pSeq=80035",
+      "featured": false,
+      "popularity_score": null
+    },
+    {
+      "id": "5863a6c572e2",
+      "source": "mcst_culture",
+      "title": "2026 관악 예술창작 지원사업 〈젊은 예술가의 창작노트〉 성과공유회",
+      "lang": "ko",
+      "tr": {
+        "en": {
+          "title": "2026 Gwanak Arts Creation Support Project \"Young Artists' Creative Notes\" Outcome Sharing Exhibition",
+          "description": "2026 Gwanak Arts Creation Support Project Outcome Sharing Exhibition \"Young Artists' Creative Notes\" \"Young Artists' Creative Notes\" is an arts creation support project by the Gwanak Cultural Foundation designed to broaden the creative foundation of young artists and help them deeply explore their own work through records of the creative process. This year, twenty artists active in various fields such as painting, sculpture, crafts, dance, theater, music, film, picture books, and media art participated. This exhibition focuses on the creative process, which is typically difficult to encounter through finished works alone. Whether realized as a completed work or pursued through new concepts and experiments, each process leaves its own unique record. The first floor introduces the artists and their respective creative projects, showcasing a variety of creative process materials such as materials and tools, photographs and sketches, and records of research and experiments. On the second floor, visitors can open and read the creative notes written by the artists themselves, and leave replies containing their own thoughts and experiences in response to the questions encountered during the creative process. What do artists focus on, and in what ways do they materialize their ideas? We invite you to follow the records left by twenty artists and take a close look at the process of how art is created and the stories contained within."
+        },
+        "ja": {
+          "title": "2026年 観岳芸術創作支援事業 成果共有会〈若い芸術家の創作ノート〉",
+          "description": "2026年観岳芸術創作支援事業成果共有会〈若い芸術家の創作ノート〉 「若い芸術家の創作ノート」は、観岳文化財団が青年芸術家の創作基盤を広げ、創作過程の記録を通じて自身の作業を深く探求できるよう支援する芸術創作支援事業です。今年は絵画や彫刻、工芸、舞踊、演劇、音楽、映画、絵本、メディアアートなど様々な分野で活動する20人の芸術家が参加しました。本展は、普段完成された作品を通じてはなかなか触れることのできない創作の過程に注目します。作品として具現化された作業も、新たな構想や実験を続ける作業も、それぞれの過程でそれぞれの記録を残します。1階では芸術家とそれぞれの創作プロジェクトを紹介し、材料や道具、写真とスケッチ、調査と実験の記録など、多様な創作過程の資料を披露します。2階では芸術家たちが自ら執筆した創作ノートを開いて読み、創作過程で直面した質問に自分の考えや経験を込めて返事を残すことができます。芸術家は何に関心を置き、どのような方法で自分の考えを具体化していくのでしょうか。20人の芸術家が残した記録をたどりながら、芸術が作られる過程とその中に込められた物語をゆっくりとご覧ください。"
+        }
+      },
+      "poster_image_url": "https://www.mcst.go.kr/attachFiles/cultureInfoCourt/monthServ/1797481582407.jpg",
+      "description": "2026 관악 예술창작 지원사업 성과공유회 〈젊은 예술가의 창작노트〉 「젊은 예술가의 창작노트」는 관악문화재단이 청년 예술인의 창작 기반을 넓히고, 창작 과정에 대한 기록을 통해 자신의 작업을 깊이 있게 탐구할 수 있도록 지원하는 예술창작 지원사업입니다. 올해는 회화와 조각, 공예, 무용, 연극, 음악, 영화, 그림책, 미디어아트 등 다양한 분야에서 활동하는 스무 명의 예술가가 참여했습니다. 이번 전시는 평소 완성된 작품을 통해서는 쉽게 접하기 어려운 창작의 과정에 주목합니다. 작품으로 구현된 작업도, 새로운 구상과 실험을 이어가는 작업도 각자의 과정에서 저마다의 기록을 남깁니다. 1층에서는 예술가와 각자의 창작 프로젝트를 소개하고, 재료와 도구, 사진과 스케치, 조사와 실험의 기록 등 다양한 창작 과정 자료를 선보입니다. 2층에서는 예술가들이 직접 작성한 창작노트를 펼쳐 읽고, 창작 과정에서 마주한 질문에 자신의 생각과 경험을 담아 답장을 남길 수 있습니다. 예술가는 무엇에 관심을 두고, 어떤 방식으로 자신의 생각을 구체화해 나갈까요. 스무 명의 예술가가 남긴 기록을 따라가며 예술이 만들어지는 과정과 그 안에 담긴 이야기를 천천히 들여다보시기 바랍니다.",
+      "medium": "mixed",
+      "exhibition_type": "curated",
+      "genre_tags": [],
+      "fee_type": "free",
+      "price_min": null,
+      "price_max": null,
+      "start_date": "2026-12-08",
+      "end_date": "2026-12-20",
+      "status": "ongoing",
+      "open_hours": "화~토 10:00~21:00 / 일 10:00~18:00",
+      "venue": {
+        "id": "dba9fc5f825c",
+        "name": "관천로 문화플랫폼 S1472",
+        "lang": "ko",
+        "tr": {
+          "en": {
+            "name": "Gwancheon-ro Culture Platform S1472"
+          },
+          "ja": {
+            "name": "関川路文化プラットフォーム S1472"
+          }
+        },
+        "region": "서울",
+        "district": null,
+        "lat": 37.4841043299874,
+        "lng": 126.925778054302
+      },
+      "artists": [],
+      "source_url": "https://www.mcst.go.kr/site/s_culture/culture/cultureView.jsp?pSeq=80034",
+      "featured": false,
+      "popularity_score": null
+    },
+    {
+      "id": "171cf1bdbb3d",
+      "source": "tokyo_art_beat",
+      "title": "佐藤新 「犬写真展」",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "title": "사토 아라타 「개 사진전」",
+          "description": "가시와시에서 개 전문 사진관 '오이누사마'를 운영하는 사진작가 사토 아라타 씨의 개 사진전. 개와 반려인의 소중한 순간을 기록한 가족 사진. 희귀 견종을 포함한 미공개 작품 40점 전시.\n\n[관련 이벤트]\n반려동물 사진 촬영법 강좌\n일시: 1월 9일~1월 11일 매일 11:00~12:00\n요금: 1000엔\n※이벤트 상세 내용 및 신청 방법은 공식 홈페이지를 확인해 주세요."
+        },
+        "en": {
+          "title": "Arata Sato \"Dog Photography Exhibition\"",
+          "description": "An exhibition of dog photography by Arata Sato, a photographer who runs \"Oinusama,\" a specialized dog photo studio in Kashiwa City. Family portraits capturing the irreplaceable moments between dogs and their owners. Featuring 40 previously unreleased works, including rare dog breeds.\n\n[Related Event]\nPet Photography Techniques Lecture\nDate and Time: January 9 – January 11, 11:00 AM – 12:00 PM daily\nFee: 1000 yen\n*Please check the official website for event details and application methods."
+        }
+      },
+      "poster_image_url": "https://cdn.prod.tabdev.net/asset_files/uploaded/2026-12/446800a1/c5195dc0-a6c3-49af-bf2e-a690796f7294.jpg",
+      "description": "柏市内で犬専門写真館「お犬さま」を営む写真家佐藤新さんの犬の写真展。犬と飼い主のかけがえのない瞬間を記録した家族写真。希少犬種を含む未公開作品40点を展示。\n\n[関連イベント]\nペット写真撮り方講座\n日時: 1月9日～1月11日 各日とも11:00～12:00\n料金: 1000円\n※イベント詳細・お申し込み方法は公式ホームページよりご確認ください。",
+      "medium": "photo",
+      "exhibition_type": "solo",
+      "genre_tags": [],
+      "fee_type": "free",
+      "price_min": null,
+      "price_max": null,
+      "start_date": "2027-01-08",
+      "end_date": "2027-01-12",
+      "status": "upcoming",
+      "open_hours": null,
+      "venue": {
+        "id": "f474b7d5e7d3",
+        "name": "柏市民ギャラリー",
+        "lang": "ja",
+        "tr": {
+          "ko": {
+            "name": "가시와 시민갤러리"
+          },
+          "en": {
+            "name": "Kashiwa City Gallery"
+          }
+        },
+        "region": "千葉県",
+        "district": null,
+        "lat": 35.86046,
+        "lng": 139.972
+      },
+      "artists": [
+        {
+          "id": "4818fd8dd6ee",
+          "name": "佐藤新",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "사토 아라타"
+            },
+            "en": {
+              "name": "Arata Sato"
+            }
+          }
+        }
+      ],
+      "source_url": "https://www.tokyoartbeat.com/events/-/Arata-Sato-Exhibition/kashiwa-public-gallery/2027-01-08",
+      "featured": false,
+      "popularity_score": null
+    },
+    {
+      "id": "872018b42f32",
+      "source": "tokyo_art_beat",
+      "title": "柳楽航平 「原野再読」",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "title": "야기라 고헤이 「원야 재독」",
+          "description": "시마네현 오키의 섬에서 태어나 구시로를 거점으로 활동하는 사진작가이자 고등학교 교사인 야기라 고헤이(1994-). 도토의 대자연과 동물의 생명을 응시한 역동적인 사진 작품들을 소개합니다."
+        },
+        "en": {
+          "title": "Kohei Nagira \"Rereading the Wilderness\"",
+          "description": "Born on Oki Island in Shimane Prefecture and based in Kushiro, Kohei Nagira (1994-) is a photographer and high school teacher. We introduce his dynamic photographic works that gaze upon the nature and animal life of eastern Hokkaido."
+        }
+      },
+      "poster_image_url": "https://cdn.prod.tabdev.net/asset_files/uploaded/2026-12/cb1fe7bf/3aa5c4ae-ee51-4a79-bc12-a63ce12d0bcc.jpg",
+      "description": "島根県隠岐の島に生まれ、釧路を拠点に活動する写真家であり高校教員である柳楽航平（1994-）。道東の自然や動物の命を見つめた躍動感あふれる写真作品を紹介します。",
+      "medium": "photo",
+      "exhibition_type": "solo",
+      "genre_tags": [],
+      "fee_type": "free",
+      "price_min": null,
+      "price_max": null,
+      "start_date": "2027-01-26",
+      "end_date": "2027-03-07",
+      "status": "upcoming",
+      "open_hours": null,
+      "venue": {
+        "id": "2ef637d00819",
+        "name": "北海道立釧路芸術館",
+        "lang": "ja",
+        "tr": {
+          "ko": {
+            "name": "홋카이도립 구시로 예술관"
+          },
+          "en": {
+            "name": "Hokkaido Museum of Modern Art, Kushiro"
+          }
+        },
+        "region": "北海道",
+        "district": null,
+        "lat": 42.98289746730619,
+        "lng": 144.37983120909823
+      },
+      "artists": [
+        {
+          "id": "686ed8b86f58",
+          "name": "柳楽航平",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "야기라 고헤이"
+            },
+            "en": {
+              "name": "Kohei Nagira"
+            }
+          }
+        }
+      ],
+      "source_url": "https://www.tokyoartbeat.com/events/-/Kohei-Nagira-Reframed-Elsewhere/422-DB5-AD/2027-01-26",
+      "featured": false,
+      "popularity_score": null
+    },
+    {
+      "id": "4a7a8ec46152",
+      "source": "tokyo_art_beat",
+      "title": "「ももちゃん芸術祭2027 みて、しゃべって、すきになる！」",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "title": "「모모짱 예술제 2027 보고, 이야기하고, 좋아지게!」",
+          "description": "이번 전시는 수다를 대환영합니다. 눈으로 본 것, 느낀 것을 말로 표현해 봄으로써 작품을 더 좋아하게 될지도 몰라요. 체험을 통해 어린이와 가족, 어른까지 누구나 폭넓게 즐기실 수 있습니다."
+        },
+        "en": {
+          "title": "\"Momo-chan Art Festival 2027: Look, Talk, and Fall in Love!\"",
+          "description": "Conversation is very welcome at this exhibition. By putting what you see and feel into words, you might come to love the artwork even more. Through hands-on experiences, children, families, and adults alike can enjoy the exhibition."
+        }
+      },
+      "poster_image_url": "https://cdn.prod.tabdev.net/asset_files/uploaded/2026-12/8e08da4f/e2f1f042-c167-4638-a437-9e5fe9ca5d80.jpg",
+      "description": "この展覧会は、おしゃべり大歓迎。目で見たこと、感じたことを言葉にしてみることで、作品のことがもっと好きになるかも。体験をとおして子どもやファミリー、大人まで幅広くお楽しみいただけます。",
+      "medium": "mixed",
+      "exhibition_type": "curated",
+      "genre_tags": [],
+      "fee_type": "free",
+      "price_min": null,
+      "price_max": null,
+      "start_date": "2027-01-05",
+      "end_date": "2027-03-07",
+      "status": "upcoming",
+      "open_hours": null,
+      "venue": {
+        "id": "2ef637d00819",
+        "name": "北海道立釧路芸術館",
+        "lang": "ja",
+        "tr": {
+          "ko": {
+            "name": "홋카이도립 구시로 예술관"
+          },
+          "en": {
+            "name": "Hokkaido Museum of Modern Art, Kushiro"
+          }
+        },
+        "region": "北海道",
+        "district": null,
+        "lat": 42.98289746730619,
+        "lng": 144.37983120909823
+      },
+      "artists": [],
+      "source_url": "https://www.tokyoartbeat.com/events/-/Momo-chan-Art-Festival-2027-Look-Talk-and-Fall-in-Love/422-DB5-AD/2027-01-05",
       "featured": false,
       "popularity_score": null
     }
@@ -150177,6 +150450,90 @@
       "country": "JP",
       "lat": 35.70972,
       "lng": 139.6652,
+      "website": null
+    },
+    {
+      "id": "a5c05a8890e9",
+      "name": "소월아트홀(성동문화회관)",
+      "lang": "ko",
+      "tr": {
+        "en": {
+          "name": "Sowol Art Hall (Seongdong Culture Center)"
+        },
+        "ja": {
+          "name": "ソウォルアートホール（城東文化会館）"
+        }
+      },
+      "venue_type": "other",
+      "region": "서울",
+      "district": null,
+      "address": null,
+      "country": "KR",
+      "lat": 37.5593657621977,
+      "lng": 127.036122300081,
+      "website": null
+    },
+    {
+      "id": "dba9fc5f825c",
+      "name": "관천로 문화플랫폼 S1472",
+      "lang": "ko",
+      "tr": {
+        "en": {
+          "name": "Gwancheon-ro Culture Platform S1472"
+        },
+        "ja": {
+          "name": "関川路文化プラットフォーム S1472"
+        }
+      },
+      "venue_type": "other",
+      "region": "서울",
+      "district": null,
+      "address": null,
+      "country": "KR",
+      "lat": 37.4841043299874,
+      "lng": 126.925778054302,
+      "website": null
+    },
+    {
+      "id": "f474b7d5e7d3",
+      "name": "柏市民ギャラリー",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "가시와 시민갤러리"
+        },
+        "en": {
+          "name": "Kashiwa City Gallery"
+        }
+      },
+      "venue_type": "other",
+      "region": "千葉県",
+      "district": null,
+      "address": null,
+      "country": "JP",
+      "lat": 35.86046,
+      "lng": 139.972,
+      "website": null
+    },
+    {
+      "id": "2ef637d00819",
+      "name": "北海道立釧路芸術館",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "홋카이도립 구시로 예술관"
+        },
+        "en": {
+          "name": "Hokkaido Museum of Modern Art, Kushiro"
+        }
+      },
+      "venue_type": "other",
+      "region": "北海道",
+      "district": null,
+      "address": null,
+      "country": "JP",
+      "lat": 42.98289746730619,
+      "lng": 144.37983120909823,
       "website": null
     }
   ],
@@ -191219,6 +191576,32 @@
         },
         "en": {
           "name": "Tomoko Mizushima"
+        }
+      }
+    },
+    {
+      "id": "4818fd8dd6ee",
+      "name": "佐藤新",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "사토 아라타"
+        },
+        "en": {
+          "name": "Arata Sato"
+        }
+      }
+    },
+    {
+      "id": "686ed8b86f58",
+      "name": "柳楽航平",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "야기라 고헤이"
+        },
+        "en": {
+          "name": "Kohei Nagira"
         }
       }
     }
