@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T19:32:29.275269+00:00",
+  "generated_at": "2026-12-22T23:05:17.287899+00:00",
   "exhibitions": [
     {
       "id": "aa1868e0dbbf",
@@ -96325,7 +96325,7 @@
       "price_max": null,
       "start_date": "2026-10-10",
       "end_date": "2026-12-21",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "d81344293d93",
@@ -117058,7 +117058,7 @@
       "price_max": null,
       "start_date": "2026-11-19",
       "end_date": "2026-12-21",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "e0958f6f5315",
@@ -119197,7 +119197,7 @@
       "price_max": null,
       "start_date": "2026-12-08",
       "end_date": "2026-12-21",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "e5c7ef943a0f",
@@ -123378,7 +123378,7 @@
       "price_max": null,
       "start_date": "2026-12-10",
       "end_date": "2026-12-21",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "5d573a079256",
@@ -125311,7 +125311,7 @@
       "price_max": null,
       "start_date": "2026-12-16",
       "end_date": "2026-12-21",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "bcf24b2b7b2c",
@@ -130097,7 +130097,7 @@
       "price_max": null,
       "start_date": "2026-12-16",
       "end_date": "2026-12-21",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "0f3240e0adb4",
@@ -131512,7 +131512,7 @@
       "price_max": null,
       "start_date": "2026-12-22",
       "end_date": "2027-01-19",
-      "status": "upcoming",
+      "status": "ongoing",
       "open_hours": null,
       "venue": {
         "id": "e5c7ef943a0f",
@@ -131901,7 +131901,7 @@
         "lng": 126.984865059281
       },
       "artists": [],
-      "source_url": "http://www.maruartcenter.co.kr/default/exhibit/exhibit02.php?com_board_basic=read_form&com_board_idx=1030&sub=02&com_board_id=11&com_board_id=11",
+      "source_url": "http://www.maruartcenter.co.kr/default/exhibit/exhibit01.php?com_board_basic=read_form&com_board_idx=1062&sub=01&com_board_id=10&com_board_id=10",
       "featured": false,
       "popularity_score": null
     },
@@ -132079,7 +132079,7 @@
       "price_max": null,
       "start_date": "2026-12-22",
       "end_date": "2027-01-03",
-      "status": "upcoming",
+      "status": "ongoing",
       "open_hours": null,
       "venue": {
         "id": "092fc371410d",
@@ -136443,6 +136443,725 @@
         }
       ],
       "source_url": "https://www.tokyoartbeat.com/events/-/Chikako-Perez-Wearing-Scent/smp-gallery/2026-12-17",
+      "featured": false,
+      "popularity_score": null
+    },
+    {
+      "id": "58f4dbce8c00",
+      "source": "local_venues",
+      "title": "sun, a little more, I think",
+      "lang": "en",
+      "tr": {
+        "ko": {
+          "title": "sun, a little more, I think"
+        },
+        "ja": {
+          "title": "sun, a little more, I think",
+          "description": "sun, a little more, I think\n\nイ・サンヒョン個展\n\n2026.12.23 ~ 2026.12.31\n\n作家｜イ・サンヒョン\n\nテキスト｜キム・ナヨン\n\nデザイン｜キム・ソイ\n\n記録撮影｜チュ・ギボム\n\n設置協力｜キム・ドンジン\n\n後援｜文化体育観光部、韓国文化芸術委員会、仁川文化財団\n\n本展は、昨年11月に仁川のshhhで開催された《a little more sun, I think》に続く2度目の展覧会であり、仁川の干拓地や都市の郊外を長く歩きながら、風景を構成する事物たちの形質と関係を探求してきたイ・サンヒョンの絵画作品を披露する。前回の仁川展で、作家かつて失敗した絵画を描き直して重ね、立て、掛けてみたとしたら、今回のソウル展ではその一瞬前、すなわち数ある風景の中で何を見てそれが1枚の絵になると推測したのかを見つめる。\n\n2つの展覧会は、「見る」ことと「描く」ことの条件であり、亀裂と乾燥の条件でもある太陽に向けた挨拶の言葉を少しずつ変えて名前を分け合う。乾いた大地のひび割れを見えるようにする陽光は、少し前までその大地を乾かしていたはずだ。そのため今回は、挨拶の言葉の真ん中にあった太陽を一番前に移した。\n\n〈sunburn〉と〈five more minutes〉には、この太陽のアンビバレントな心が込められている。干拓地の乾いた大地、開発地郊外の残骸、古い壁の浮き上がった塗料や割れたセメントのように、人工物と自然物が入り交じった表面を、作家は写真転写と手作業による塗り重ねを経て、突板を貼るかのように画面に重ね合わせる。15のパネルからなる〈sliver divination〉は、「かけらの占い」というタイトルのように、風景の前で自身の絵画の運を占う心を推し量る。2幅の絵画〈two tales of Seeking and Losing〉では、画面の真ん中に置かれた1枚のカードの周囲を風景から渡ってきた染みが漂い、その風景が直面するもう一つの運命を思い起こさせる。\n\n風景の表面を一枚ずつ剥がして覗き込む間、絵画の表面にはむしろ一枚ずつ何かが塗り重ねられていく。《sun, a little more, I think》は、剥がれる塗料や乾いた大地の亀裂、画面を分かつパネルの境界の間で、風景のリアリティと絵画のリアリティが互いに似ていく事情を見つめる。そして、風景を乾かすことと絵画を乾かすことが、結局は同じ世界の出来事であることを語る。"
+        },
+        "en": {
+          "description": "sun, a little more, I think\n\nLee Sanghyun Solo Exhibition\n\n2026.12.23 ~ 2026.12.31\n\nArtist | Lee Sanghyun\n\nText | Kim Nayeon\n\nDesign | Kim Soyi\n\nArchival Photography | Joo Kibum\n\nInstallation Assistance | Kim Dongjin\n\nSponsor | Ministry of Culture, Sports and Tourism, Arts Council Korea, Incheon Foundation for Arts and Culture\n\nFollowing 《a little more sun, I think》 held at shhh in Incheon last November, this second exhibition presents the painting works of Lee Sanghyun, who has long walked the reclaimed lands and urban outskirts of Incheon to explore the characteristics and relationships of the objects that form the landscape. Whereas the previous Incheon exhibition involved the artist redrawing, overlapping, erecting, and hanging paintings that had once failed, the Seoul exhibition examines a preceding moment—namely, what was seen among countless landscapes and what led him to surmise that it would become a single painting.\n\nTaking their names by slightly altering a greeting to the sun—which serves as a condition for both 'seeing' and 'drawing,' as well as for cracking and drying—the two exhibitions share their titles. The sunlight that reveals the cracks in the dry earth must have been drying that earth until recently. Therefore, this time, the sun, which was in the middle of the greeting, has been moved to the very front.\n\n〈sunburn〉 and 〈five more minutes〉 capture this ambivalent sentiment of the sun. The artist overlays surfaces where artificial and natural elements intertwine—such as the dry earth of reclaimed land, debris on the outskirts of development areas, and peeling paint and cracked cement on old walls—onto the canvas through photo transfer and hand-touching, much like applying wood veneer. Composed of 15 panels, 〈sliver divination〉 reflects a mind that foretells the fortune of its own paintings in front of the landscape, much like its title meaning 'fragment divination.' In the diptych painting 〈two tales of Seeking and Losing〉, stains drifting over from the landscape hover around a single card placed in the center of the canvas, evoking another destiny that the landscape will encounter.\n\nWhile stripping away the surface of the landscape layer by layer to peer inside, something is instead layered onto the surface of the painting piece by piece. 《sun, a little more, I think》 examines how the reality of the landscape and the reality of the painting grow to resemble one another amidst peeling paint, cracks in the dry earth, and the boundaries of the panels dividing the canvas. It speaks to how the things that dry out the landscape and those that dry out the painting are ultimately matters of the same world."
+        }
+      },
+      "poster_image_url": "https://the-ref.kr/link-image.png",
+      "description": "sun, a little more, I think\n\n이상현 개인전\n\n2026.12.23 ~ 2026.12.31\n\n작가ㅣ이상현\n\n글ㅣ김나연\n\n디자인ㅣ김소이\n\n기록 촬영ㅣ주기범\n\n설치 도움ㅣ김동진\n\n후원ㅣ문화체육관광부, 한국문화예술위원회, 인천문화재단\n\n이번 전시는 지난 11월 인천 shhh에서 열린 《a little more sun, I think》에 이은 두 번째 전시로, 인천의 간척지와 도시 외곽을 오래 걸으며 풍경을 이루는 사물들의 형질과 관계를 탐구해 온 이상현의 회화 작업을 선보인다. 앞선 인천 전시에서 작가가 한때 실패했던 그림들을 다시 그려 포개고, 세우고, 걸어 보았다면, 이번 서울 전시에서는 그보다 앞선 순간, 곧 수많은 풍경 가운데 무엇을 보고 그것이 한 장의 그림이 되리라 짐작했는지를 살핀다.\n\n두 전시는 ‘보기’와 ‘그리기’의 조건이자 균열과 건조의 조건이기도 한 태양을 향한 인사말을 조금씩 바꾸어 이름을 나눠 가진다. 마른 땅의 금을 볼 수 있게 하는 볕은 얼마 전까지 그 땅을 말리고 있었을 것이다. 그래서 이번에는 인사말 한가운데 있던 태양을 맨 앞으로 옮겼다.\n\n〈sunburn〉과 〈five more minutes〉에는 이 태양의 양가적인 마음이 담겨 있다. 간척지의 마른 땅, 개발지 외곽의 잔해, 오래된 벽에 들뜬 페인트와 갈라진 시멘트처럼 인공물과 자연물이 뒤엉킨 표면들을, 작가는 사진 전사와 손의 덧칠을 거쳐 무늬목을 붙이듯 화면에 포갠다. 15개의 패널로 이루어진 〈sliver divination〉은 ‘조각 점’이라는 뜻의 제목처럼, 풍경 앞에서 제 그림의 운을 점치는 마음을 헤아린다. 두 폭의 회화 〈two tales of Seeking and Losing〉에서는 화면 한복판에 놓인 카드 한 장 주변을 풍경에서 건너온 얼룩들이 맴돌며, 그 풍경이 맞닥뜨릴 또 다른 운명을 떠올리게 한다.\n\n풍경의 표면을 한 꺼풀씩 벗겨 들여다보는 동안, 그림의 표면에는 오히려 한 꺼풀씩 무언가가 덧입혀진다. 《sun, a little more, I think》는 벗겨지는 페인트와 마른 땅의 균열, 화면을 가르는 패널의 경계 사이에서 풍경의 리얼리티와 회화의 리얼리티가 서로 닮아 가는 사정을 살핀다. 그리고 풍경을 마르게 하는 것과 그림을 마르게 하는 것이 결국 같은 세계의 일임을 이야기한다.",
+      "medium": "photo",
+      "exhibition_type": "curated",
+      "genre_tags": [],
+      "fee_type": "free",
+      "price_min": null,
+      "price_max": null,
+      "start_date": "2026-12-23",
+      "end_date": "2026-12-31",
+      "status": "upcoming",
+      "open_hours": null,
+      "venue": {
+        "id": "0ab936137d00",
+        "name": "더레퍼런스",
+        "lang": "ko",
+        "tr": {
+          "en": {
+            "name": "The Reference"
+          },
+          "ja": {
+            "name": "ザ・レファレンス"
+          }
+        },
+        "region": "서울",
+        "district": null,
+        "lat": 37.5822928450685,
+        "lng": 126.971805868932
+      },
+      "artists": [],
+      "source_url": "https://the-ref.kr/exhibition.detail.php?wr_id=120",
+      "featured": false,
+      "popularity_score": null
+    },
+    {
+      "id": "41a7d667403f",
+      "source": "mcst_culture",
+      "title": "2026 특별기획전 《김수근과 친구들 : 사진, 그리고 공간》",
+      "lang": "ko",
+      "tr": {
+        "en": {
+          "title": "2026 Special Exhibition 《Kim Sudeok and Friends: Photography and Space》"
+        },
+        "ja": {
+          "title": "2026年特別企画展《キム・スグンと仲間たち：写真、そして空間》"
+        }
+      },
+      "poster_image_url": "https://www.mcst.go.kr/attachFiles/cultureInfoCourt/monthServ/1797900959594.jpg",
+      "description": null,
+      "medium": "photo",
+      "exhibition_type": "curated",
+      "genre_tags": [],
+      "fee_type": "free",
+      "price_min": null,
+      "price_max": null,
+      "start_date": "2026-12-18",
+      "end_date": "2027-02-28",
+      "status": "ongoing",
+      "open_hours": "화-일 10:00-19:00 / 월요일 휴관",
+      "venue": {
+        "id": "49eae210c9b2",
+        "name": "구미시문화예술회관",
+        "lang": "ko",
+        "tr": {
+          "en": {
+            "name": "Gumi City Culture and Arts Center"
+          },
+          "ja": {
+            "name": "亀미市文化芸術会館"
+          }
+        },
+        "region": "경북",
+        "district": null,
+        "lat": 36.1184149330716,
+        "lng": 128.348953633852
+      },
+      "artists": [],
+      "source_url": "https://www.mcst.go.kr/site/s_culture/culture/cultureView.jsp?pSeq=80180",
+      "featured": false,
+      "popularity_score": null
+    },
+    {
+      "id": "b7dfdbfef406",
+      "source": "mcst_culture",
+      "title": "2026 청주시립미술관 미디어 프로젝트 《한우리: 포털》",
+      "lang": "ko",
+      "tr": {
+        "en": {
+          "title": "2026 Cheongju Museum of Art Media Project 《Hanwoori: Portal》"
+        },
+        "ja": {
+          "title": "2026年清州市立美術館メディアプロジェクト《ハンウリ：ポータル》"
+        }
+      },
+      "poster_image_url": "https://www.mcst.go.kr/attachFiles/cultureInfoCourt/monthServ/1797900981695.jpg",
+      "description": null,
+      "medium": "video",
+      "exhibition_type": "curated",
+      "genre_tags": [],
+      "fee_type": "partial",
+      "price_min": 0,
+      "price_max": 1000,
+      "start_date": "2026-11-17",
+      "end_date": "2027-02-09",
+      "status": "ongoing",
+      "open_hours": "3-10월 10:00-19:00 / 11-2월 10:00-18:00 / 매주 월요일 휴관",
+      "venue": {
+        "id": "f2fcdfb1ba2f",
+        "name": "청주시립미술관",
+        "lang": "ko",
+        "tr": {
+          "en": {
+            "name": "Cheongju Museum of Art"
+          },
+          "ja": {
+            "name": "清州市立美術館"
+          }
+        },
+        "region": "충북",
+        "district": null,
+        "lat": 36.6346945025721,
+        "lng": 127.478286244012
+      },
+      "artists": [],
+      "source_url": "https://www.mcst.go.kr/site/s_culture/culture/cultureView.jsp?pSeq=80179",
+      "featured": false,
+      "popularity_score": null
+    },
+    {
+      "id": "fe2f5b8d32a1",
+      "source": "mcst_culture",
+      "title": "[네오아트센터 기획전] 어느 한 컬렉터의 소장전",
+      "lang": "ko",
+      "tr": {
+        "en": {
+          "title": "[Neo Art Center Special Exhibition] A Collector's Collection",
+          "description": "Opening simultaneously in Hall 4 of the Neo Art Center, the special exhibition 《A Collector's Collection》 is drawing significant attention for bringing together 28 carefully selected collection pieces by 16 masters representing the history of modern and contemporary Korean art in a single venue.\n\nThis collection exhibition unveils 4 works by world-renowned video artist Nam June Paik, including 〈March 11–20, 1963〉 (color lithography from Atelier Mourlot, Paris, and 2 photo lithographs from Gallery Hyundai WOW), and 4 works by 'waterdrop painter' Kim Tschang-yeul, including the 〈Recurrence〉 color lithography series produced at Atelier Mourlot in Paris and the embossed print 〈Untitled〉. In addition, heavyweight names in the Korean art scene will be extensively featured, such as master of Korean colors Lee Dai-won's representative work 〈Farm〉 (2 A.P. editions), Unbo Kim Ki-chang's ink and wash painting 〈Rooster〉 (1995), and Cheongjeon Lee Sang-beom's 1954 work 〈Illustration for the Unification of the World〉.\n\nFurthermore, 3 silkscreen works by 'magician of color' Jeon Hyuk-lim, alongside major print editions by Lee Kang-so, Kwak Hoon, Kim Gu-rim, Kim Bong-tae, Cho Sung-mook, and Lee Sook-ja, will be exhibited. A solid collection bridging original artworks and rare prints will be presented, including Kim Won's 〈Snow Valley〉 (1979), Choi Ssang-joong's 〈Chojeong-ri Landscape〉 (1991) capturing the ambiance of Chojeong-ri in Cheongju, Kim Sang-won's 5-piece oil painting series of Seoraksan and Daewangam, and Jeong Chang-hoon's celadon porcelain relief 〈Magpie and Tiger〉 and polychrome woodblock print 〈Contemplation - Seeing with the Heart〉.\n\n-\n\nHall 4: 《A Collector's Collection》 (16 artists, 28 works included in the catalog)\n\nKwak Hoon, Kim Gu-rim, Kim Bong-tae, Kim Sang-won, Kim Won, Kim Tschang-yeul, Nam June Paik, Unbo Kim Ki-chang, Lee Kang-so, Lee Dai-won, Lee Sook-ja, Jeon Hyuk-lim, Jeong Chang-hoon, Cho Sung-mook, Cheongjeon Lee Sang-beom, Choi Ssang-joong"
+        },
+        "ja": {
+          "title": "[ネオアートセンター企画展] あるコレクターの所蔵展",
+          "description": "ネオアートセンター第4館で同時開幕する特別展《あるコレクターの所蔵展》は、韓国の近現代美術史を代表する巨匠16人の厳選された所蔵品28点を一堂に鑑賞できるとして大きな注目を集めている。\n\n今回の所蔵展では、世界的ビデオアーティストであるナム・ジュン・パイクの〈1963年3月11～20日〉（パリ・ムルロ工房カラー石版画・ギャラリー現代ワウ写真石版画2点）と、「水滴画家」キム・チャンヨルのパリ・ムルロ工房制作による〈回帰〉カラー石版画シリーズおよび〈無題〉エンボス版画など4点が公開される。また、韓国的色彩の巨匠イ・デウォンの代表作〈農園〉（A.P.エディション2点）、ウンボ・キム・ギチャンの水墨淡彩画〈雄鶏〉（1995年）、チョンジョン・イ・サンボムの1954年作〈統一天下挿絵〉など、韓国画壇の重鎮たちの作品が多数出品される。\n\nこのほかにも、「色彩の魔術師」チョン・ヒョクリムのシルクスクリーン3点と、イ・ガンソ、グァク・フン、キム・グリム、キム・ボンテ、チョ・ソンムク、イ・スクジャの主要版画エディションが展示され、キム・ウォンの〈雪谷〉（1979年）、清州・椒井里の趣を込めたチェ・サンジュンの〈椒井里風景〉（1991年）、キム・サンウォンの雪岳山と大王岩の油彩画連作5点、チョン・チャンフンの青磁象嵌浮き彫り〈カササギとトラ〉や多色木版画〈観 - 心で見る〉など、原画と希少な版画を網羅する充実したコレクションを披露する。\n\n-\n\n第4館《あるコレクターの所蔵展》（16人、図録所収28点）\n\nグァク・フン、キム・グリム、キム・ボンテ、キム・サンウォン、キム・ウォン、キム・チャンヨル、ナム・ジュン・パイク、ウンボ・キム・ギチャン、イ・ガンソ、イ・デウォン、イ・スクジャ、チョン・ヒョクリム、チョン・チャンフン、チョ・ソンムク、チョンジョン・イ・サンボム、チェ・サンジュン"
+        }
+      },
+      "poster_image_url": "https://www.mcst.go.kr/attachFiles/cultureInfoCourt/monthServ/1797914150920.jpg",
+      "description": "네오아트센터 4관에서 동시 개막하는 특별전 《어느 한 컬렉터의 소장전》은 한국 근현대미술사를 대표하는 거장 16명의 엄선된 소장품 28점을 한자리에서 감상할 수 있어 큰 주목을 끈다.\n\n이번 소장전에서는 세계적인 비디오 아티스트 백남준의 〈1963년 3월 11~20일〉(파리 무를로 공방 컬러 석판화·갤러리 현대와우 사진 석판화 2점)과 ‘물방울 화백’ 김창열의 파리 무를로 공방 제작 〈회귀〉 컬러 석판화 연작 및 〈무제〉 엠보싱 형압 판화 등 4점이 공개된다. 또한 한국적 색채의 거장 이대원의 대표작 〈농원〉(A.P 에디션 2점), 운보 김기창의 수묵담채화 〈수탉〉(1995), 청전 이상범의 1954년작 〈통일천하 삽화〉 등 한국 화단의 굵직한 이름들이 대거 출품된다.\n\n이 밖에도 ‘색채의 마술사’ 전혁림의 실크스크린 3점과 이강소·곽훈·김구림·김봉태·조성묵·이숙자의 주요 판화 에디션이 전시되며, 김원의 〈설곡〉(1979), 청주 초정리의 정취를 담은 최쌍중의 〈초정리 풍경〉(1991), 김상원의 설악과 대왕암 유화 연작 5점, 정창훈의 청화 백자부조 〈까치 호랑이〉와 다색목판화 〈觀-마음으로 보기〉 등 원화와 희귀 판화를 아우르는 탄탄한 컬렉션을 선보인다.\n\n-\n\n4관 《어느 한 컬렉터의 소장전》 (16명, 도록 수록 28점)\n\n곽훈, 김구림, 김봉태, 김상원, 김원, 김창열, 백남준, 운보 김기창, 이강소, 이대원, 이숙자, 전혁림, 정창훈, 조성묵, 청전 이상범, 최쌍중",
+      "medium": "mixed",
+      "exhibition_type": "curated",
+      "genre_tags": [],
+      "fee_type": "free",
+      "price_min": null,
+      "price_max": null,
+      "start_date": "2026-12-09",
+      "end_date": "2027-01-09",
+      "status": "ongoing",
+      "open_hours": "11:00~18:00 (일 · 월 휴관)",
+      "venue": {
+        "id": "c508eb27d93e",
+        "name": "충북문화재단",
+        "lang": "ko",
+        "tr": {
+          "en": {
+            "name": "Chungbuk Culture Foundation"
+          },
+          "ja": {
+            "name": "忠北文化財団"
+          }
+        },
+        "region": "충북",
+        "district": null,
+        "lat": 36.6537824831177,
+        "lng": 127.483123867725
+      },
+      "artists": [],
+      "source_url": "https://www.mcst.go.kr/site/s_culture/culture/cultureView.jsp?pSeq=80247",
+      "featured": false,
+      "popularity_score": null
+    },
+    {
+      "id": "0edb41c0e043",
+      "source": "tokyo_art_beat",
+      "title": "白石明日紀 「DUST/MISS」",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "title": "시라이시 아스키 「DUST/MISS」",
+          "description": "현대 아티스트 Asuki Shiraishi(시라이시 아스키)는 2027년 1월 22일(금)부터 26일(화)까지 도쿄 오모테산도의 seeen Omotesando에서 개인전 「DUST/MISS」를 개최합니다. 본전에서는 2026년 10월 런던의 Saatchi Gallery에서 개최된 국제 공모전 「ArtEvol 2026:A View from Everywhere」에 파이나리스로 출품한 작품과, 같은 시기 파리의 YELLOW CUBE GALLERY에서 출품한 작품을 전시합니다. 나아가 스크래칭 포토 시리즈 《DUST》와 유채 시리즈 《MISS》의 신작을 전시합니다. 스트리트 포토그래피에 Asuki Shiraishi가 스크래치를 더한 《DUST: Gait》의 미발표 작품도 소개합니다. 불가사의한 의식을 포착하는 《DUST》와 사라져 가는 감정을 아카이브하는 《MISS》를 통해 인간이 다음 시대로 가져갈 것, 손에서 놓을 것을 묻습니다."
+        },
+        "en": {
+          "title": "Asuki Shiraishi \"DUST/MISS\"",
+          "description": "Contemporary artist Asuki Shiraishi (Asuki Shiraishi) will hold a solo exhibition \"DUST/MISS\" from Friday, January 22 to Tuesday, January 26, 2027 at seeen Omotesando in Omotesando, Tokyo. The exhibition will feature works presented as a finalist in the international open call exhibition \"ArtEvol 2026:A View from Everywhere\" held at the Saatchi Gallery in London in October 2026, as well as works exhibited at the YELLOW CUBE GALLERY in Paris around the same time. In addition, new works from the scratching photo series \"DUST\" and the oil painting series \"MISS\" will be on display. Unreleased works of \"DUST: Gait,\" in which Asuki Shiraishi adds scratches to street photography, will also be introduced. Through \"DUST,\" which captures invisible consciousness, and \"MISS,\" which archives fading emotions, the exhibition questions what human beings carry over into the next era and what they let go of."
+        }
+      },
+      "poster_image_url": "https://cdn.prod.tabdev.net/asset_files/uploaded/2026-12/5c58dfef/fda916af-1531-40ee-bfeb-7cbb2e272405.jpg",
+      "description": "現代アーティストAsuki Shiraishi（白石明日紀）は、2027年1月22日（金）から26日（火）まで、東京・表参道のseeen Omotesandoにて個展「DUST/MISS」を開催します。本展では、2026年10月にロンドンのサーチ・ギャラリー（Saatchi Gallery）で開催された国際公募展「ArtEvol 2026:A View from Everywhere」にファイナリストとして出展した作品と、同時期にパリのYELLOW CUBE GALLERYにて出展した作品を展示。さらに、スクラッチングフォトシリーズ《DUST》と油彩シリーズ《MISS》の新作を展示します。ストリートフォトグラフィーに、Asuki Shiraishiがスクラッチを加えた《DUST: Gait》の未発表作品も紹介します。不可視の意識を捉える《DUST》と、失われていく感情をアーカイブする《MISS》を通して、人間が次の時代へ持ち越すもの、手放すものを問いかけます。",
+      "medium": "photo",
+      "exhibition_type": "solo",
+      "genre_tags": [],
+      "fee_type": "free",
+      "price_min": null,
+      "price_max": null,
+      "start_date": "2027-01-22",
+      "end_date": "2027-01-26",
+      "status": "upcoming",
+      "open_hours": null,
+      "venue": {
+        "id": "d66d5f3f341a",
+        "name": "seeen",
+        "lang": "en",
+        "tr": {
+          "ko": {
+            "name": "seeen"
+          },
+          "ja": {
+            "name": "seeen"
+          }
+        },
+        "region": "表参道、青山",
+        "district": null,
+        "lat": 35.66719,
+        "lng": 139.7095
+      },
+      "artists": [
+        {
+          "id": "ba3ddd3318c0",
+          "name": "白石明日紀",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "시라이시 아스기"
+            },
+            "en": {
+              "name": "Asuki Shiraishi"
+            }
+          }
+        }
+      ],
+      "source_url": "https://www.tokyoartbeat.com/events/-/Asuki-Shiraishi-Dust-Miss/seeen/2027-01-22",
+      "featured": false,
+      "popularity_score": null
+    },
+    {
+      "id": "b376ee7e1fde",
+      "source": "tokyo_art_beat",
+      "title": "工藤佑斗 「Abstract Presence」",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "title": "쿠도 유토 「Abstract Presence」",
+          "description": "고해상도의 이미지는 모든 디테일을 설명한다. 천의 표정과 바느질 자국, 피부의 질감. 찍힌 것은 세세한 부분까지 밝혀지고, 보는 이가 무언가를 느끼기 전에 하나의 정답으로서 제시된다. 가상 공간에서 정보의 정밀도는 큰 가치를 지닌다. 그러나 그 명석함은 때로는 자유로운 해석과 상상의 여지를 좁혀버린다.\n\n1950년대의 미국 추상표현주의에서 영감을 받아 “Abstract Presence”를 테마로 내건 NICENESS의 SS27 컬렉션. 목표로 한 것은 설명에 의해 이해되는 옷이 아니라 감각으로서 받아들여지는 옷이었다. 그 자세에 호응하여 소재나 색상, 실루엣을 정밀하게 기록하는 것이 아니라, 의복을 걸친 사람의 분위기와 그 장소에 떠도는 기미를 묘사하기 위해 쿠도 씨가 선택한 것은 폴라로이드 카메라였다.\n\n폴라로이드에 정착한 윤곽은 번지고, 색상은 현실에서 살짝 어긋나며, 세부는 상의 깊은 곳으로 가라앉아간다. 디지털 카메라나 대판 필름에 비해 기록할 수 있는 정보량은 한정되어 있다. 하지만 그 부족은 결손이 아니라 보는 이가 파고들기 위한 입구가 된다. 세부가 애매해질수록 그곳에는 기억과 경험을 겹쳐 쌓을 여백이 생긴다. 남겨지는 것은 피사체에 대한 설명이 아니라 마음에 떠오르는 인상이다.\n\n온도, 경과하는 시간, 빛, 그리고 약간의 흔들림이 장마다 우연을 불러들인다. 같은 조건으로 촬영해도 같은 결과는 나오지 않는다. 촬영자의 의도를 넘어선 것이 흔적으로 화면에 정착한다. 폴락의 그림에 물감의 비말과 신몸의 움직임이 새겨져 있는 것처럼, 통제를 벗어난 것도 또한 작품의 일부가 된다.\n\n셔터를 누른 직후 손안에 있는 것은 아무것도 찍혀 있지 않은 하얀 면뿐이다. 머지않아 윤곽이 떠오르고, 색상이 나타나고, 하나의 상을 맺어간다. 그 과정은 추상화 앞에서 색채와 흔적을 더듬는 동안 이름 붙이기 어려운 감각이 조금씩 형태를 가지기 시작하는 감각과 아주 닮아 있다. 둘 다 의미를 하나로 정하지 않고 보는 이의 기억과 경험에 닿음으로써 각각 다른 것으로 받아들여진다.\n\n추상적이면서도 확실히 존재하는 것. 상이 현상되는 시간과 보는 이의 안에서 감각이 윤곽을 가지기 시작하는 과정. 그 두 가지가 겹쳐지면서 하나의 감정이 조용히 솟아오른다. 본전에 늘어선 폴라로이드는 완성된 정답이 아니다. 저마다의 보는 이 안에서 지금도 계속 나타나는 상이다."
+        },
+        "en": {
+          "title": "Yuto Kudo \"Abstract Presence\"",
+          "description": "High-resolution images explain every detail. The expression of the fabric, the stitches, and the texture of the skin. Everything captured is revealed down to the finest detail, presented as a single answer before the viewer can feel anything. In virtual space, the precision of information holds great value. However, that clarity sometimes narrows the room for free interpretation and imagination.\n\nInspired by 1950s American Abstract Expressionism, NICENESS's SS27 collection adopts \"Abstract Presence\" as its theme. The goal was not clothes to be understood through explanation, but clothes to be received as a sensation. Responding to this attitude, rather than precisely recording materials, colors, or silhouettes, Kudo chose a Polaroid camera to depict the presence of the person wearing the clothes and the atmosphere lingering in the space.\n\nThe outlines fixed on the Polaroid blur, the colors deviate slightly from reality, and the details sink deep into the image. Compared to digital cameras or large format film, the amount of information that can be recorded is limited. However, that lack is not a deficiency, but an entrance for the viewer to step inside. The more ambiguous the details become, the more margin there is to layer memories and experiences. What remains is not an explanation of the subject, but an impression floating in the mind.\n\nTemperature, elapsed time, light, and slight shakes bring serendipity to each sheet. Shooting under the same conditions does not yield the same result. Something beyond the photographer's intention becomes fixed on the screen as a trace. Just as paint splashes and bodily movements are engraved in Pollock's paintings, what escapes control also becomes part of the work.\n\nImmediately after pressing the shutter, all that is in hand is a blank white surface with nothing on it. Soon, outlines emerge, colors appear, and a single image is formed. That process closely resembles the sensation where nameless emotions begin to take shape little by little while tracing colors and traces in front of an abstract painting. Neither defines meaning as a single thing, but both are received differently by touching the memories and experiences of the viewer.\n\nAbstract yet certainly existing. The time it takes for the image to develop and the process by which sensations begin to take outline within the viewer. As the two overlap, a single emotion quietly emerges. The Polaroids lined up in this exhibition are not completed answers. They are images that continue to appear even now within each viewer."
+        }
+      },
+      "poster_image_url": "https://cdn.prod.tabdev.net/asset_files/uploaded/2026-12/b27d4e3e/86d95b0e-4b00-434b-9344-59a02d21a311.jpg",
+      "description": "高解像度の画像は、あらゆるディテールを説明する。布の表情や縫い目、肌の質感。写されたものは細部まで明らかにされ、見る者が何かを感じ取るより先に、ひとつの答えとして差し出される。仮想空間において、情報の精度は大きな価値を持つ。しかし、その明晰さはときに、自由な解釈や想像の余地を狭めてしまう。\n\n1950年代のアメリカ抽象表現主義から着想を得て、“Abstract Presence”をテーマに掲げたNICENESSのSS27コレクション。目指したのは、説明によって理解される服ではなく、感覚として受け取られる服だった。その姿勢に呼応し、素材や色、シルエットを精緻に記録するのではなく、衣服を纏った人の佇まいと、その場に漂う気配を描写するために、工藤氏が選んだのはポラロイドカメラだった。\n\nポラロイドに定着した輪郭は滲み、色は現実からわずかにずれ、細部は像の奥へと沈んでいく。デジタルカメラや大判フィルムに比べ、記録できる情報量は限られている。だが、その不足は欠落ではなく、見る者が入り込むための入口となる。細部が曖昧になるほど、そこには記憶や経験を重ねる余白が生まれる。残されるのは被写体についての説明ではなく、心に浮かぶ印象だ。\n\n温度、経過する時間、光、そしてわずかな揺れが、一枚ごとに偶然を持ち込む。同じ条件で撮影しても、同じ結果にはならない。撮影者の意図を越えたものが、痕跡となって画面に定着する。ポロックの絵画に絵具の飛沫や身体の動きが刻まれているように、制御から逃れたものもまた、作品の一部となる。\n\nシャッターを切った直後、手の中にあるのは何も写っていない白い面だけだ。やがて輪郭が浮かび、色が現れ、ひとつの像を結んでいく。その過程は、抽象画の前で色彩や痕跡を辿るうちに、名づけがたい感情が少しずつ形を持ちはじめる感覚とよく似ている。どちらも意味をひとつに定めることなく、見る者の記憶や経験に触れることで、それぞれ異なるものとして受け取られる。\n\n抽象的でありながら、確かに存在するもの。像が現像される時間と、見る者の内側で感覚が輪郭を持ちはじめる過程。その二つが重なりながら、ひとつの感情が静かに立ち現れていく。本展に並ぶポラロイドは、完成された答えではない。それぞれの見る者の中で、いまも現れ続ける像である。",
+      "medium": "gear",
+      "exhibition_type": "solo",
+      "genre_tags": [],
+      "fee_type": "free",
+      "price_min": null,
+      "price_max": null,
+      "start_date": "2026-12-17",
+      "end_date": "2027-02-02",
+      "status": "ongoing",
+      "open_hours": null,
+      "venue": {
+        "id": "c3045302fbdf",
+        "name": "NICENESS EBISU（ナイスネス エビス）",
+        "lang": "ja",
+        "tr": {
+          "ko": {
+            "name": "NICENESS EBISU(나이스니스 에비스)"
+          },
+          "en": {
+            "name": "NICENESS EBISU (Natinesu Ebisu)"
+          }
+        },
+        "region": "恵比寿、代官山、中目黒",
+        "district": null,
+        "lat": 35.64509691870678,
+        "lng": 139.7190379773155
+      },
+      "artists": [
+        {
+          "id": "28b75c14f545",
+          "name": "工藤佑斗",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "구도 유토"
+            },
+            "en": {
+              "name": "Yuto Kudo"
+            }
+          }
+        }
+      ],
+      "source_url": "https://www.tokyoartbeat.com/events/-/Yuto-Kudo-Abstract-Presence/Niceness-Ebisu/2026-12-17",
+      "featured": false,
+      "popularity_score": null
+    },
+    {
+      "id": "931697d9bb20",
+      "source": "tokyo_art_beat",
+      "title": "「新春小品展2027」",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "title": "「신춘 소품전 2027」",
+          "description": "아트 콤플렉스 센터는 2027년에 20주년을 맞이합니다. 이 20년 동안 수많은 작가가 이 장소에서 작품을 발표하고 새로운 표현을 만들어왔습니다. 기념비적인 해의 시작을 장식하는 「ACT 신춘 소품전 2027」에서는 본관에서 작품을 발표해 온 작가와 앞으로 발표를 앞둔 작가, 80명이 넘는 작가가 3호 이내의 소품을 3점씩 출품합니다. 작은 화면에 담긴 저마다의 작가 세계를 즐겨주세요. 지금까지의 발걸음과 앞으로의 가능성이 교차하는 이 전시회가 여러분에게 멋진 한 해의 시작이 되기를 바랍니다.\n\n[관련 이벤트]\n1. 전시회 투어\n일시: 2027년 1월 9일 13:30~\n2. 작가 교류회\n일시: 2027년 1월 9일 15:00~17:00\n※ 이벤트 상세 및 신청 방법은 공식 홈페이지에서 확인해 주세요."
+        },
+        "en": {
+          "title": "\"New Year Small Works Exhibition 2027\"",
+          "description": "The Art Complex Center will celebrate its 20th anniversary in 2027. Over the past 20 years, numerous artists have presented their works and created new expressions in this space. Marking the beginning of this commemorative year, the \"ACT New Year Small Works Exhibition 2027\" features over 80 artists, including those who have presented works at our gallery and those scheduled to do so in the future, exhibiting three small works of size 3 or smaller each. Please enjoy the world of each artist contained within the small canvas. We hope this exhibition, where past steps and future possibilities intersect, will be the beginning of a wonderful year for everyone.\n\n[Related Events]\n1. Exhibition Tour\nDate and Time: January 9, 2027, from 13:30\n2. Artist Exchange Meeting\nDate and Time: January 9, 2027, 15:00 - 17:00\n* Please check the official website for event details and application methods."
+        }
+      },
+      "poster_image_url": "https://cdn.prod.tabdev.net/asset_files/uploaded/2026-12/15128335/6e4b0dcd-c081-4386-a97f-f4c45a7c7bcb.png",
+      "description": "アートコンプレックスセンターは、2027年に20周年を迎えます。この20年間、数多くの作家がこの場所で作品を発表し、新たな表現を生み出してきました。記念の年の幕開けを飾る「ACT新春小品展2027」では、当館で作品を発表してきた作家と、これから発表を控える作家、80名を超える作家が3号以内の小品を3点ずつ出品します。小さな画面に込められた、それぞれの作家の世界をお楽しみください。これまでの歩みとこれからの可能性が交わるこの展覧会が、皆さまにとって素敵な一年のはじまりとなりますように。\n\n[関連イベント]\n1. 展覧会ツアー\n日時: 2027年1月9日13:30〜\n2. 作家交流会\n日時: 2027年1月9日15:00〜17:00\n※イベント詳細・お申し込み方法は公式ホームページよりご確認ください。",
+      "medium": "mixed",
+      "exhibition_type": "group",
+      "genre_tags": [],
+      "fee_type": "free",
+      "price_min": null,
+      "price_max": null,
+      "start_date": "2027-01-08",
+      "end_date": "2027-01-17",
+      "status": "upcoming",
+      "open_hours": null,
+      "venue": {
+        "id": "0795bb24dfd7",
+        "name": "アートコンプレックスセンター",
+        "lang": "ja",
+        "tr": {
+          "ko": {
+            "name": "아트 콤플렉스 센터"
+          },
+          "en": {
+            "name": "Art Complex Center"
+          }
+        },
+        "region": "新宿、初台、四ツ谷",
+        "district": null,
+        "lat": 35.684029726761224,
+        "lng": 139.71786347041248
+      },
+      "artists": [
+        {
+          "id": "fa87cd77ec44",
+          "name": "アタリイツキ",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "아타리 이쓰키"
+            },
+            "en": {
+              "name": "Itsuki Atari"
+            }
+          }
+        },
+        {
+          "id": "d9bdad97e1e0",
+          "name": "アベミキ",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "아베 미키"
+            },
+            "en": {
+              "name": "Abe Miki"
+            }
+          }
+        },
+        {
+          "id": "fe52cedd6850",
+          "name": "安藤光",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "안도 히카루"
+            },
+            "en": {
+              "name": "Hikaru Ando"
+            }
+          }
+        },
+        {
+          "id": "b9bead81f92f",
+          "name": "ION",
+          "lang": "en",
+          "tr": {
+            "ko": {
+              "name": "ION"
+            },
+            "ja": {
+              "name": "ION"
+            }
+          }
+        },
+        {
+          "id": "b7a537258c7b",
+          "name": "池田はるか",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "이케다 하루카"
+            },
+            "en": {
+              "name": "Haruka Ikeda"
+            }
+          }
+        },
+        {
+          "id": "483976436a66",
+          "name": "伊藤晴香",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "이토 하루카"
+            },
+            "en": {
+              "name": "Haruka Ito"
+            }
+          }
+        },
+        {
+          "id": "c92f6716c1fe",
+          "name": "いぬまたま",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "이누마 타마"
+            },
+            "en": {
+              "name": "Tama Inuma"
+            }
+          }
+        },
+        {
+          "id": "b9bae15bba19",
+          "name": "依煥",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "의환"
+            },
+            "en": {
+              "name": "Yihuan"
+            }
+          }
+        },
+        {
+          "id": "b0d90faa1a63",
+          "name": "ウコウケン",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "우코우켄"
+            },
+            "en": {
+              "name": "Ukouken"
+            }
+          }
+        },
+        {
+          "id": "a65b4a5aba22",
+          "name": "臼杵寿子",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "우스키 히사코"
+            },
+            "en": {
+              "name": "Hisako Usuki"
+            }
+          }
+        },
+        {
+          "id": "e2bd4bc36653",
+          "name": "宇野珠美",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "우노 타마미"
+            },
+            "en": {
+              "name": "Tamami Uno"
+            }
+          }
+        },
+        {
+          "id": "905554cfaa41",
+          "name": "絵鳩聖子",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "에바토 세이코"
+            },
+            "en": {
+              "name": "Seiko Ebato"
+            }
+          }
+        },
+        {
+          "id": "98debb129663",
+          "name": "errie",
+          "lang": "en",
+          "tr": {
+            "ko": {
+              "name": "errie"
+            },
+            "ja": {
+              "name": "errie"
+            }
+          }
+        },
+        {
+          "id": "d25ac11ca11e",
+          "name": "大橋雨生",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "오하시 우세이"
+            },
+            "en": {
+              "name": "Ohashi Usei"
+            }
+          }
+        },
+        {
+          "id": "2ff2a52e46d5",
+          "name": "大和久真穂",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "오와쿠 마호"
+            },
+            "en": {
+              "name": "Owaku Maho"
+            }
+          }
+        },
+        {
+          "id": "e75183325944",
+          "name": "小川佳奈子",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "오가와 가나코"
+            },
+            "en": {
+              "name": "Ogawa Kanako"
+            }
+          }
+        },
+        {
+          "id": "7bd4995f6354",
+          "name": "荻野美沙",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "오기노 미사"
+            },
+            "en": {
+              "name": "Ogino Misa"
+            }
+          }
+        },
+        {
+          "id": "e3dd849a4eaf",
+          "name": "小田優",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "오다 유"
+            },
+            "en": {
+              "name": "Yu Oda"
+            }
+          }
+        },
+        {
+          "id": "7e4ef956a7fe",
+          "name": "小野澤久美",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "오노자와 구미"
+            },
+            "en": {
+              "name": "Kumi Onozawa"
+            }
+          }
+        },
+        {
+          "id": "1cc0722b7375",
+          "name": "オマタアヤノ",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "오마타 아야노"
+            },
+            "en": {
+              "name": "Ayano Omata"
+            }
+          }
+        },
+        {
+          "id": "7e9be4a5b635",
+          "name": "笠原彰人",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "가사하라 아키토"
+            },
+            "en": {
+              "name": "Akito Kasahara"
+            }
+          }
+        },
+        {
+          "id": "f8d621cfe956",
+          "name": "一紅",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "잇코"
+            },
+            "en": {
+              "name": "Ikko"
+            }
+          }
+        }
+      ],
+      "source_url": "https://www.tokyoartbeat.com/events/-/New-Year-Art-Collection-2027/81-AE86-A2/2027-01-08",
+      "featured": false,
+      "popularity_score": null
+    },
+    {
+      "id": "bc336267dd14",
+      "source": "tokyo_art_beat",
+      "title": "堀口和重 「魅惑の深海生物 ～日本各地で出会った不思議な生き物たち～」",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "title": "호리구치 가즈시게 \"매혹의 심해 생물 ~일본 각지에서 만난 신비한 생물들~\"",
+          "description": "[관련 이벤트]\n1. 갤러리 토크\n일시: 2027년 1월 10일 19:10~20:10\n패널: 호리구치 가즈시게, 다하라 마이 (심해어 애호가)\n장소: 소니 이미징 갤러리 긴자 (긴자 플레이스 6층)\n요금: 무료 (사전 신청 필수, 정원 20명)\n2. 강연회\n일시: 2027년 1월 15일 19:10~20:10\n패널: 호리구치 가즈시게, 스즈키 칼리부 (유어 수족관 관장, 안벽 유어 채집가)\n장소: 소니 이미징 갤러리 긴자 (긴자 플레이스 6층)\n요금: 무료 (사전 신청 필수, 초중학생 부모 자녀 10팀 한정)\n※ 이벤트 상세 내용 및 신청 방법은 공식 홈페이지를 확인해 주시기 바랍니다."
+        },
+        "en": {
+          "title": "Kazushige Horiguchi \"Fascinating Deep-Sea Creatures: Mysterious Beings Met Across Japan\"",
+          "description": "[Related Events]\n1. Gallery Talk\nDate & Time: January 10, 2027, 19:10–20:10\nSpeakers: Kazushige Horiguchi, Mai Tahara (Deep-sea fish enthusiast)\nVenue: Sony Imaging Gallery Ginza (Ginza Place 6F)\nAdmission: Free (Advance registration required, capacity 20 people)\n2. Lecture\nDate & Time: January 15, 2027, 19:10–20:10\nSpeakers: Kazushige Horiguchi, Karibu Suzuki (Director of the Fry Aquarium, Seawall Fry Collector)\nVenue: Sony Imaging Gallery Ginza (Ginza Place 6F)\nAdmission: Free (Advance registration required, limited to 10 pairs of parents and elementary/middle school children)\n* Please check the official website for event details and application instructions."
+        }
+      },
+      "poster_image_url": "https://cdn.prod.tabdev.net/asset_files/uploaded/2026-12/f3ed350b/ea493df6-75b8-4cbc-bc21-3d9271c48614.png",
+      "description": "[関連イベント]\n1. ギャラリートーク\n日時: 2027年1月10日19:10〜20:10\n登壇者: 堀口和重、田原舞（深海魚愛好家）\n会場: ソニーイメージングギャラリー 銀座 （銀座プレイス6階）\n料金: 無料（要事前申込み、定員20名）\n2. 講演会\n日時: 2027年1月15日19:10〜20:10\n登壇者: 堀口和重、鈴木香里武（幼魚水族館 館長、岸壁幼魚採集家）\n会場: ソニーイメージングギャラリー 銀座 （銀座プレイス6階）\n料金: 無料（要事前申込み、小中学生の親子10組限定）\n※イベント詳細・お申し込み方法は公式ホームページよりご確認ください。",
+      "medium": "mixed",
+      "exhibition_type": "solo",
+      "genre_tags": [],
+      "fee_type": "free",
+      "price_min": null,
+      "price_max": null,
+      "start_date": "2027-01-08",
+      "end_date": "2027-01-21",
+      "status": "upcoming",
+      "open_hours": null,
+      "venue": {
+        "id": "fa66fa67ffb6",
+        "name": "ソニーイメージングギャラリー 銀座",
+        "lang": "ja",
+        "tr": {
+          "ko": {
+            "name": "소니 이미징 갤러리 긴자"
+          },
+          "en": {
+            "name": "Sony Imaging Gallery Ginza"
+          }
+        },
+        "region": "銀座、丸の内",
+        "district": null,
+        "lat": 35.67081410702651,
+        "lng": 139.76495499698825
+      },
+      "artists": [
+        {
+          "id": "83a9a9fad86c",
+          "name": "堀口和重",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "호리구치 가즈시게"
+            },
+            "en": {
+              "name": "Kazushige Horiguchi"
+            }
+          }
+        }
+      ],
+      "source_url": "https://www.tokyoartbeat.com/events/-/Kazushige-Horiguchi-Mysterious-Deep-Sea-Life-Encountered-Across-Japan/61-AB7373/2027-01-08",
       "featured": false,
       "popularity_score": null
     }
@@ -150852,6 +151571,111 @@
       "country": "JP",
       "lat": 35.72501362046891,
       "lng": 139.44749403717353,
+      "website": null
+    },
+    {
+      "id": "49eae210c9b2",
+      "name": "구미시문화예술회관",
+      "lang": "ko",
+      "tr": {
+        "en": {
+          "name": "Gumi City Culture and Arts Center"
+        },
+        "ja": {
+          "name": "亀미市文化芸術会館"
+        }
+      },
+      "venue_type": "other",
+      "region": "경북",
+      "district": null,
+      "address": null,
+      "country": "KR",
+      "lat": 36.1184149330716,
+      "lng": 128.348953633852,
+      "website": null
+    },
+    {
+      "id": "f2fcdfb1ba2f",
+      "name": "청주시립미술관",
+      "lang": "ko",
+      "tr": {
+        "en": {
+          "name": "Cheongju Museum of Art"
+        },
+        "ja": {
+          "name": "清州市立美術館"
+        }
+      },
+      "venue_type": "museum",
+      "region": "충북",
+      "district": null,
+      "address": null,
+      "country": "KR",
+      "lat": 36.6346945025721,
+      "lng": 127.478286244012,
+      "website": null
+    },
+    {
+      "id": "c508eb27d93e",
+      "name": "충북문화재단",
+      "lang": "ko",
+      "tr": {
+        "en": {
+          "name": "Chungbuk Culture Foundation"
+        },
+        "ja": {
+          "name": "忠北文化財団"
+        }
+      },
+      "venue_type": "other",
+      "region": "충북",
+      "district": null,
+      "address": null,
+      "country": "KR",
+      "lat": 36.6537824831177,
+      "lng": 127.483123867725,
+      "website": null
+    },
+    {
+      "id": "d66d5f3f341a",
+      "name": "seeen",
+      "lang": "en",
+      "tr": {
+        "ko": {
+          "name": "seeen"
+        },
+        "ja": {
+          "name": "seeen"
+        }
+      },
+      "venue_type": "other",
+      "region": "表参道、青山",
+      "district": null,
+      "address": null,
+      "country": "JP",
+      "lat": 35.66719,
+      "lng": 139.7095,
+      "website": null
+    },
+    {
+      "id": "c3045302fbdf",
+      "name": "NICENESS EBISU（ナイスネス エビス）",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "NICENESS EBISU(나이스니스 에비스)"
+        },
+        "en": {
+          "name": "NICENESS EBISU (Natinesu Ebisu)"
+        }
+      },
+      "venue_type": "other",
+      "region": "恵比寿、代官山、中目黒",
+      "district": null,
+      "address": null,
+      "country": "JP",
+      "lat": 35.64509691870678,
+      "lng": 139.7190379773155,
       "website": null
     }
   ],
@@ -191946,6 +192770,318 @@
         },
         "en": {
           "name": "Chinako Perez"
+        }
+      }
+    },
+    {
+      "id": "ba3ddd3318c0",
+      "name": "白石明日紀",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "시라이시 아스기"
+        },
+        "en": {
+          "name": "Asuki Shiraishi"
+        }
+      }
+    },
+    {
+      "id": "28b75c14f545",
+      "name": "工藤佑斗",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "구도 유토"
+        },
+        "en": {
+          "name": "Yuto Kudo"
+        }
+      }
+    },
+    {
+      "id": "fa87cd77ec44",
+      "name": "アタリイツキ",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "아타리 이쓰키"
+        },
+        "en": {
+          "name": "Itsuki Atari"
+        }
+      }
+    },
+    {
+      "id": "fe52cedd6850",
+      "name": "安藤光",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "안도 히카루"
+        },
+        "en": {
+          "name": "Hikaru Ando"
+        }
+      }
+    },
+    {
+      "id": "b9bead81f92f",
+      "name": "ION",
+      "lang": "en",
+      "tr": {
+        "ko": {
+          "name": "ION"
+        },
+        "ja": {
+          "name": "ION"
+        }
+      }
+    },
+    {
+      "id": "b7a537258c7b",
+      "name": "池田はるか",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "이케다 하루카"
+        },
+        "en": {
+          "name": "Haruka Ikeda"
+        }
+      }
+    },
+    {
+      "id": "483976436a66",
+      "name": "伊藤晴香",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "이토 하루카"
+        },
+        "en": {
+          "name": "Haruka Ito"
+        }
+      }
+    },
+    {
+      "id": "c92f6716c1fe",
+      "name": "いぬまたま",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "이누마 타마"
+        },
+        "en": {
+          "name": "Tama Inuma"
+        }
+      }
+    },
+    {
+      "id": "b9bae15bba19",
+      "name": "依煥",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "의환"
+        },
+        "en": {
+          "name": "Yihuan"
+        }
+      }
+    },
+    {
+      "id": "b0d90faa1a63",
+      "name": "ウコウケン",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "우코우켄"
+        },
+        "en": {
+          "name": "Ukouken"
+        }
+      }
+    },
+    {
+      "id": "a65b4a5aba22",
+      "name": "臼杵寿子",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "우스키 히사코"
+        },
+        "en": {
+          "name": "Hisako Usuki"
+        }
+      }
+    },
+    {
+      "id": "e2bd4bc36653",
+      "name": "宇野珠美",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "우노 타마미"
+        },
+        "en": {
+          "name": "Tamami Uno"
+        }
+      }
+    },
+    {
+      "id": "905554cfaa41",
+      "name": "絵鳩聖子",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "에바토 세이코"
+        },
+        "en": {
+          "name": "Seiko Ebato"
+        }
+      }
+    },
+    {
+      "id": "98debb129663",
+      "name": "errie",
+      "lang": "en",
+      "tr": {
+        "ko": {
+          "name": "errie"
+        },
+        "ja": {
+          "name": "errie"
+        }
+      }
+    },
+    {
+      "id": "d25ac11ca11e",
+      "name": "大橋雨生",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "오하시 우세이"
+        },
+        "en": {
+          "name": "Ohashi Usei"
+        }
+      }
+    },
+    {
+      "id": "2ff2a52e46d5",
+      "name": "大和久真穂",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "오와쿠 마호"
+        },
+        "en": {
+          "name": "Owaku Maho"
+        }
+      }
+    },
+    {
+      "id": "e75183325944",
+      "name": "小川佳奈子",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "오가와 가나코"
+        },
+        "en": {
+          "name": "Ogawa Kanako"
+        }
+      }
+    },
+    {
+      "id": "7bd4995f6354",
+      "name": "荻野美沙",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "오기노 미사"
+        },
+        "en": {
+          "name": "Ogino Misa"
+        }
+      }
+    },
+    {
+      "id": "e3dd849a4eaf",
+      "name": "小田優",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "오다 유"
+        },
+        "en": {
+          "name": "Yu Oda"
+        }
+      }
+    },
+    {
+      "id": "7e4ef956a7fe",
+      "name": "小野澤久美",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "오노자와 구미"
+        },
+        "en": {
+          "name": "Kumi Onozawa"
+        }
+      }
+    },
+    {
+      "id": "1cc0722b7375",
+      "name": "オマタアヤノ",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "오마타 아야노"
+        },
+        "en": {
+          "name": "Ayano Omata"
+        }
+      }
+    },
+    {
+      "id": "7e9be4a5b635",
+      "name": "笠原彰人",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "가사하라 아키토"
+        },
+        "en": {
+          "name": "Akito Kasahara"
+        }
+      }
+    },
+    {
+      "id": "f8d621cfe956",
+      "name": "一紅",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "잇코"
+        },
+        "en": {
+          "name": "Ikko"
+        }
+      }
+    },
+    {
+      "id": "83a9a9fad86c",
+      "name": "堀口和重",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "호리구치 가즈시게"
+        },
+        "en": {
+          "name": "Kazushige Horiguchi"
         }
       }
     }
