@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T21:13:23.095311+00:00",
+  "generated_at": "2026-12-22T00:38:39.661717+00:00",
   "exhibitions": [
     {
       "id": "aa1868e0dbbf",
@@ -869,7 +869,7 @@
       "price_min": null,
       "price_max": null,
       "start_date": "2024-12-28",
-      "end_date": "2024-02-24",
+      "end_date": "2025-02-24",
       "status": "past",
       "open_hours": null,
       "venue": {
@@ -72781,7 +72781,7 @@
       "price_max": null,
       "start_date": "2026-10-10",
       "end_date": "2026-12-20",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "339f446a253e",
@@ -76536,7 +76536,7 @@
       "price_max": null,
       "start_date": "2026-09-04",
       "end_date": "2026-12-20",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "b2f9232c8244",
@@ -77403,7 +77403,7 @@
       "price_max": null,
       "start_date": "2026-09-08",
       "end_date": "2026-12-20",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "3032bae70185",
@@ -78768,7 +78768,7 @@
       "price_max": null,
       "start_date": "2026-10-03",
       "end_date": "2026-12-20",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "5e8a96e6edb3",
@@ -83069,7 +83069,7 @@
       "price_max": null,
       "start_date": "2026-09-19",
       "end_date": "2026-12-20",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "0c336f85c4dc",
@@ -90046,7 +90046,7 @@
       "price_max": null,
       "start_date": "2026-10-10",
       "end_date": "2026-12-20",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "733a973139e5",
@@ -95035,7 +95035,7 @@
       "price_max": null,
       "start_date": "2026-10-10",
       "end_date": "2026-12-20",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "1f573dd22ddd",
@@ -104734,7 +104734,7 @@
       "price_max": null,
       "start_date": "2026-12-21",
       "end_date": "2026-12-27",
-      "status": "upcoming",
+      "status": "ongoing",
       "open_hours": null,
       "venue": {
         "id": "2da18874aafa",
@@ -108917,7 +108917,7 @@
       "price_max": null,
       "start_date": "2026-10-28",
       "end_date": "2026-12-20",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "0923603ff7b6",
@@ -111933,7 +111933,7 @@
       "price_max": null,
       "start_date": "2026-11-06",
       "end_date": "2026-12-20",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "743d46ac336d",
@@ -114466,7 +114466,7 @@
       "price_max": null,
       "start_date": "2026-12-14",
       "end_date": "2026-12-20",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "2da18874aafa",
@@ -117286,7 +117286,7 @@
       "price_max": null,
       "start_date": "2026-12-21",
       "end_date": "2026-12-27",
-      "status": "upcoming",
+      "status": "ongoing",
       "open_hours": null,
       "venue": {
         "id": "fb1a5d12be7b",
@@ -118090,7 +118090,7 @@
       "price_max": null,
       "start_date": "2026-11-28",
       "end_date": "2026-12-20",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "49e79bf83254",
@@ -119966,7 +119966,7 @@
       "price_max": null,
       "start_date": "2026-11-28",
       "end_date": "2026-12-20",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "d5f2b97f66b5",
@@ -121657,7 +121657,7 @@
       "price_max": null,
       "start_date": "2026-12-06",
       "end_date": "2026-12-20",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "1f5735c11fa2",
@@ -122308,7 +122308,7 @@
       "price_max": null,
       "start_date": "2026-12-08",
       "end_date": "2026-12-20",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "bad41612e0e3",
@@ -122495,7 +122495,7 @@
       "price_max": null,
       "start_date": "2026-11-26",
       "end_date": "2026-12-20",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "8b8bf1f13f39",
@@ -123504,7 +123504,7 @@
       "price_max": null,
       "start_date": "2026-12-08",
       "end_date": "2026-12-20",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "8882c8060b40",
@@ -123985,7 +123985,7 @@
       "price_max": null,
       "start_date": "2026-12-04",
       "end_date": "2026-12-20",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "fbfa913029fd",
@@ -125854,7 +125854,7 @@
       "price_max": null,
       "start_date": "2026-04-20",
       "end_date": "2026-12-20",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": "월, 화, 목, 금, 일요일 10:00-18:00 / 수,토요일 10:00-21:00 / 휴관일 1월1일, 설날, 추석",
       "venue": {
         "id": "b2fdb7717453",
@@ -126325,7 +126325,7 @@
       "price_max": null,
       "start_date": "2026-12-21",
       "end_date": "2026-12-27",
-      "status": "upcoming",
+      "status": "ongoing",
       "open_hours": null,
       "venue": {
         "id": "c14ca06b0c47",
@@ -127276,7 +127276,7 @@
       "price_max": null,
       "start_date": "2026-12-05",
       "end_date": "2026-12-20",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "6a78dddfa275",
@@ -128629,7 +128629,7 @@
       "price_max": null,
       "start_date": "2026-12-16",
       "end_date": "2026-12-20",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "018b6124fde6",
@@ -128678,7 +128678,7 @@
       "price_max": null,
       "start_date": "2026-12-15",
       "end_date": "2026-12-20",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "ada5bf81cae5",
@@ -129384,7 +129384,7 @@
       "price_max": null,
       "start_date": "2026-12-15",
       "end_date": "2026-12-20",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "0cb797dc747f",
@@ -130053,6 +130053,19 @@
               "name": "John Sypal / John Sypal"
             }
           }
+        },
+        {
+          "id": "b2d044fd67f4",
+          "name": "ジョン・サイパル",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "존 사이팔"
+            },
+            "en": {
+              "name": "Jon Cyphal"
+            }
+          }
         }
       ],
       "source_url": "https://tppg.jp/zuisha-vol-28/",
@@ -130229,7 +130242,7 @@
       "price_max": null,
       "start_date": "2026-12-08",
       "end_date": "2026-12-20",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "651dc68ae219",
@@ -130817,7 +130830,7 @@
       "price_max": null,
       "start_date": "2026-12-13",
       "end_date": "2026-12-20",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "7bf81267847a",
@@ -133767,7 +133780,7 @@
       "price_max": null,
       "start_date": "2026-12-16",
       "end_date": "2026-12-20",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "993660bc4e6d",
@@ -134622,6 +134635,19 @@
           "tr": {
             "ko": {
               "name": "완차오판 / Wan Chaofan"
+            },
+            "en": {
+              "name": "Wan Chaofan"
+            }
+          }
+        },
+        {
+          "id": "ced06c705ba5",
+          "name": "宛超凡",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "완차오판"
             },
             "en": {
               "name": "Wan Chaofan"
@@ -135950,7 +135976,7 @@
       "price_max": null,
       "start_date": "2026-12-08",
       "end_date": "2026-12-20",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": "화~토 10:00~21:00 / 일 10:00~18:00",
       "venue": {
         "id": "dba9fc5f825c",
@@ -136195,6 +136221,228 @@
       },
       "artists": [],
       "source_url": "https://zen-foto.jp/jp/exhibition/tamiko-nishimura-%E2%80%9Cokinawa%E2%80%9D",
+      "featured": false,
+      "popularity_score": null
+    },
+    {
+      "id": "a35e9799c65f",
+      "source": "canon_gallery",
+      "title": "굿 크리에이터 <찰나의 계절 캐논의 시선>",
+      "lang": "ko",
+      "tr": {
+        "en": {
+          "title": "Good Creator <The Fleeting Season, Canon's Perspective>"
+        },
+        "ja": {
+          "title": "グッドクリエイター〈瞬間の季節キヤノンの視点〉"
+        }
+      },
+      "poster_image_url": "https://image.kr.canon/pds/support/1797826053997_ECqKKm4eT0.jpg",
+      "description": null,
+      "medium": "mixed",
+      "exhibition_type": "curated",
+      "genre_tags": [],
+      "fee_type": "free",
+      "price_min": null,
+      "price_max": null,
+      "start_date": "2026-12-23",
+      "end_date": "2027-02-14",
+      "status": "upcoming",
+      "open_hours": null,
+      "venue": {
+        "id": "8bc60f268986",
+        "name": "캐논 갤러리",
+        "lang": "ko",
+        "tr": {
+          "en": {
+            "name": "Canon Gallery"
+          },
+          "ja": {
+            "name": "キャノンギャラリー"
+          }
+        },
+        "region": "서울",
+        "district": null,
+        "lat": 37.5081818217753,
+        "lng": 127.035729361993
+      },
+      "artists": [],
+      "source_url": "https://kr.canon/canongallery/detail?gllyDispSeq=2200",
+      "featured": false,
+      "popularity_score": null
+    },
+    {
+      "id": "f938c77ebb1b",
+      "source": "tokyo_art_beat",
+      "title": "レンシス・ホー 「間 : Ryuichi Sakamoto 1998」",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "title": "렌시스 호 「Ma : Ryuichi Sakamoto 1998」",
+          "description": "본 전시를 준비하는 과정에서 일본의 '마(間)'라는 개념을 떠올리게 되었습니다. '문 문(門)'과 '날 일(日)'로 이루어진 '간(間)'이라는 글자는 문틈 사이로 빛이 비쳐 드는 풍경을 연상시킵니다. '마'란 시간이나 공간에 생겨나는 여백이며, 결코 아무것도 없음을 의미하는 것은 아닙니다. 소리와 소리 사이에 존재하는 적막 또한 음악을 구성하는 중요한 요소입니다. 사카모토 류이치의 음악에는 그러한 여백 속에 감정이 깃들고, 듣는 이가 자신의 호흡을 되찾는 듯한 시간이 흐르고 있습니다. 《Ryuichi Sakamoto | seeing sound, hearing time》전에 비해 이번 도쿄 전시회는 조용한 전주곡과 같은 존재입니다. 본 전시에서는 렌시스 호 본인이 직접 인화한 젤라틴 실버 프린트를 전시합니다. 장장마다의 초상에 흐르는 고요한 시간. 그 여백에 귀를 기울이면 1998년 겨울, 홍콩의 통라우(唐樓) 한 방에 흐르던 정제된 선율이 시간을 넘어 들려오는 듯합니다."
+        },
+        "en": {
+          "title": "Rensis Ho \"Ma : Ryuichi Sakamoto 1998\"",
+          "description": "In preparing for this exhibition, I was reminded of the Japanese concept of \"ma\" (interval/space). The kanji for \"ma\" (間), composed of the characters for \"gate\" (門) and \"sun/light\" (日), evokes the scene of light shining through the cracks of a door. \"Ma\" is the margin born in time and space, and it never means that there is nothing there. The silence between sounds is also an important element composing music. In Ryuichi Sakamoto's music, emotion resides in such margins, and time flows in a way that allows the listener to regain their own breathing. In contrast to the \"Ryuichi Sakamoto | seeing sound, hearing time\" exhibition, this exhibition in Tokyo is like a quiet prelude. In this exhibition, we will present gelatin silver prints hand-printed by Rensis Ho himself. The quiet time flowing in each and every portrait. When listening closely to those margins, the serene melody that flowed in a room of a Tong Lau in Hong Kong in the winter of 1998 seems to be heard across time."
+        }
+      },
+      "poster_image_url": "https://cdn.prod.tabdev.net/asset_files/uploaded/2026-12/dbdff246/6f1629c6-fd5d-43c3-a924-47e21a24df11.jpg",
+      "description": "本展の準備を進めるなかで、日本の「間（ま）」という概念を想起しました。「門」と「日」から成る「間」という文字は、門の隙間から光が差し込む情景を思わせます。「間」とは、時間や空間に生まれる余白であり、決して何もないことを意味するものではありません。音と音のあいだにある静寂もまた、音楽を構成する大切な要素です。坂本龍一の音楽には、そうした余白のなかに感情が宿り、聴く者が自らの呼吸を取り戻すような時間が流れています。『Ryuichi Sakamoto | seeing sound, hearing time』展に対して、今回の東京での展覧会は、静かな前奏曲のような存在です。本展では、レンシス・ホー自身が手焼きしたゼラチン・シルバー・プリントを展示いたします。一枚一枚のポートレートに流れる静かな時間。その余白に耳を澄ませると、1998年の冬、香港の唐楼の一室に流れていた静謐な旋律が、時を越えて聴こえてくるようです。",
+      "medium": "mixed",
+      "exhibition_type": "solo",
+      "genre_tags": [],
+      "fee_type": "free",
+      "price_min": null,
+      "price_max": null,
+      "start_date": "2027-01-06",
+      "end_date": "2027-01-20",
+      "status": "upcoming",
+      "open_hours": null,
+      "venue": {
+        "id": "428d66c8a712",
+        "name": "ギャラリー冬青",
+        "lang": "ja",
+        "tr": {
+          "ko": {
+            "name": "갤러리 동청"
+          },
+          "en": {
+            "name": "Gallery Tosei"
+          }
+        },
+        "region": "武蔵野、多摩",
+        "district": null,
+        "lat": 35.6986452051339,
+        "lng": 139.66299835391538
+      },
+      "artists": [
+        {
+          "id": "2228ed5e14e4",
+          "name": "レンシス・ホー",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "렌시스 호"
+            },
+            "en": {
+              "name": "Rensis Ho"
+            }
+          }
+        }
+      ],
+      "source_url": "https://www.tokyoartbeat.com/events/-/Rensis-Ho-Ma-Ryuichi-Sakamoto-1998/0-D65073-A/2027-01-06",
+      "featured": false,
+      "popularity_score": null
+    },
+    {
+      "id": "5bcc8f60222f",
+      "source": "tokyo_art_beat",
+      "title": "「ディクレア/インストール」",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "title": "「디클레어/인스톨」",
+          "description": "본 전시는 조선대학교 미술과 학생 및 연구원들이 기획한 전람회입니다. 'DECLARE(표명하다)'와 'INSTALL(설치하다/구조화하다)'을 주제로, 저마다 다른 배경과 뿌리, 경험을 지닌 출품자들이 각자의 시점과 감각을 바탕으로 제작한 작품을 발표합니다. 본 전시에서의 'INSTALL'이란 작품을 단순히 공간에 배치하는 것이 아니라, 자기 자신의 표현을 그 자리에 끌어들여 기존의 공간이나 가치관에 새로운 시점을 더하는 행위입니다. 회화나 입체 작품 등 각자의 표현 방식을 살리면서, 전시장 바닥·벽·빛·동선과의 관계에도 주목하여 공간 전체를 하나의 전시로 구성합니다. 한 사람 한 사람이 자신의 존재와 표현을 이 장소에 새기고, 각자의 흔적을 통해 공간을 새롭게 써 내려갑니다. 본 전시는 개별적인 표현들이 겹쳐짐으로써 태어나는 새로운 풍경을 제시합니다."
+        },
+        "en": {
+          "title": "\"Declare/Install\"",
+          "description": "This exhibition is a planned exhibition by students and researchers of the Department of Fine Arts at Korea University. Under the themes of \"DECLARE\" and \"INSTALL,\" exhibitors with diverse backgrounds, roots, and experiences present works created based on their own perspectives and sensibilities. \"INSTALL\" in this exhibition does not simply mean placing works in a space, but rather an act of bringing one's own expression into that place and adding a new perspective to the existing space and values. While utilizing their respective modes of expression such as paintings or three-dimensional works, they also pay attention to the relationship with the venue's floor, walls, lighting, and traffic flow, organizing the entire space as a single exhibition. Each individual carves their own existence and expression into this place, rewriting the space through their respective traces. This exhibition presents a new landscape born from the overlapping of individual expressions."
+        }
+      },
+      "poster_image_url": "https://cdn.prod.tabdev.net/asset_files/uploaded/2026-12/17ba13e0/a5bd70b7-de57-43a6-9dc0-d40c19da4bcc.jpeg",
+      "description": "本展は朝鮮大学校美術科の学生・研究員による企画展です。「DECLARE（表明する）」と「INSTALL（組み込む）」をテーマにそれぞれ異なる背景やルーツ、経験を持つ出品者が自身の視点や感覚をもとに制作した作品を発表します。本展における「INSTALL」とは、作品を単に空間に配置することではなく、自分自身の表現をその場に持ち込み、既存の空間や価値観に新たな視点を加える行為です。絵画や立体作品など、それぞれの表現方法を生かしながら、会場の床・壁・光・動線との関係にも目を向け、空間全体をひとつの展示として構成します。一人ひとりが自らの存在と表現をこの場所に刻み、それぞれの痕跡によって空間を書き換えていく。本展では、個々の表現が重なり合うことで生まれる新たな風景を提示します。",
+      "medium": "mixed",
+      "exhibition_type": "curated",
+      "genre_tags": [],
+      "fee_type": "free",
+      "price_min": null,
+      "price_max": null,
+      "start_date": "2027-01-20",
+      "end_date": "2027-01-26",
+      "status": "upcoming",
+      "open_hours": null,
+      "venue": {
+        "id": "e543a7efdf20",
+        "name": "CHODEMI （朝鮮大学校美術科）",
+        "lang": "ja",
+        "tr": {
+          "ko": {
+            "name": "CHODEMI （조선대학교 미술과）"
+          },
+          "en": {
+            "name": "CHODEMI (Department of Fine Arts, Korea University)"
+          }
+        },
+        "region": "武蔵野、多摩",
+        "district": null,
+        "lat": 35.72501362046891,
+        "lng": 139.44749403717353
+      },
+      "artists": [],
+      "source_url": "https://www.tokyoartbeat.com/events/-/DeclareInstall/F428-ECD1/2027-01-20",
+      "featured": false,
+      "popularity_score": null
+    },
+    {
+      "id": "cc318a0933ce",
+      "source": "tokyo_art_beat",
+      "title": "ペレス千夏子 「Wearing Scent - 香りをまとう」",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "title": "페레스 지나코 \"Wearing Scent - 향기를 두르다\"",
+          "description": "SMP GALLERY에서 4회째를 맞이하는 메종 인센스 브랜드 '도쿄 고도'의 개인전. 이번 전시 '향기를 두르다'에서는 조향사 페레스 지나코가 자아내는 새로운 창조의 세계에 초점을 맞춥니다.\n1935년 창업한 사원을 뿌리로, 일본 전통의 향 제조와 프랑스의 조향 기술을 융합하는 '도쿄 고도'. 이번 전시에서 페레스 지나코는 향 제조와 조향을 통해 길러낸 감성을 과거 디자이너로 활동했던 텍스타일로 이어갑니다. 향목, 연기, 결정을 포착한 사진을 천에 프린트한 스톨 작품을 통해, 형태가 없는 향기가 내포하는 儚さ(덧없음)와 풍요로움에 주목하고, 보이지 않는(Invisible) 세계를 손으로 만지고 몸에 두를 수 있는 텍스타일을 통한 가시적 표현(Visible)으로 승화시킵니다."
+        },
+        "en": {
+          "title": "Chinako Perez \"Wearing Scent - Wearing Scent\"",
+          "description": "Marking its 4th time at SMP GALLERY, this solo exhibition features the maison incense brand \"Tokyo Kodo.\" In this exhibition, \"Wearing Scent,\" we focus on a new world of creation spun by perfumer Chinako Perez.\nRooted in a temple founded in 1935, \"Tokyo Kodo\" fuses traditional Japanese incense making with French perfumery techniques. In this exhibition, Chinako Perez connects the sensibilities she has cultivated through incense making and perfumery to textiles, a field she once worked in as a designer. Through stoles featuring printed photographs capturing fragrant wood, smoke, and crystals, she draws attention to the ephemeral yet rich nature inherent in formless scent, elevating the invisible world into a visible expression through textiles that can be touched by hand and worn on the body."
+        }
+      },
+      "poster_image_url": "https://cdn.prod.tabdev.net/asset_files/uploaded/2026-12/6aba5f92/363c6be9-a16d-401a-85db-ef88ed05d604.JPG",
+      "description": "SMP GALLERYで4回目を迎えるメゾン・インセンスブランド「東京香堂」の個展。本展「香りをまとう」では、調香師・ペレス千夏子が紡ぎ出す、新たなクリエイションの世界に焦点をあてます。\n1935年創業の寺院をルーツに、日本の伝統的なお香づくりとフランスの調香技術を融合させる「東京香堂」。本展では、ペレス千夏子が、お香づくりと調香を通じて培った感性を、かつてデザイナーとして携わったテキスタイルへとつなぎます。香木、煙、結晶をとらえた写真を布にプリントしたストール作品を通して、かたちを持たない香りが内包する儚さと豊かさに目を向け、不可視（Invisible）の世界を手で触れ、身にまとうことのできるテキスタイルによる可視的な表現（Visible）へと昇華させます。",
+      "medium": "photo",
+      "exhibition_type": "solo",
+      "genre_tags": [],
+      "fee_type": "free",
+      "price_min": null,
+      "price_max": null,
+      "start_date": "2026-12-17",
+      "end_date": "2027-01-07",
+      "status": "ongoing",
+      "open_hours": null,
+      "venue": {
+        "id": "8f6186553b18",
+        "name": "SMP GALLERY",
+        "lang": "en",
+        "tr": {
+          "ko": {
+            "name": "SMP GALLERY"
+          },
+          "ja": {
+            "name": "SMP GALLERY"
+          }
+        },
+        "region": "六本木、乃木坂",
+        "district": null,
+        "lat": 35.66577699484828,
+        "lng": 139.72999032373426
+      },
+      "artists": [
+        {
+          "id": "602f4ab41e3f",
+          "name": "ペレス千夏子",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "페레스 치나코"
+            },
+            "en": {
+              "name": "Chinako Perez"
+            }
+          }
+        }
+      ],
+      "source_url": "https://www.tokyoartbeat.com/events/-/Chikako-Perez-Wearing-Scent/smp-gallery/2026-12-17",
       "featured": false,
       "popularity_score": null
     }
@@ -150583,6 +150831,27 @@
       "country": "JP",
       "lat": 42.98289746730619,
       "lng": 144.37983120909823,
+      "website": null
+    },
+    {
+      "id": "e543a7efdf20",
+      "name": "CHODEMI （朝鮮大学校美術科）",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "CHODEMI （조선대학교 미술과）"
+        },
+        "en": {
+          "name": "CHODEMI (Department of Fine Arts, Korea University)"
+        }
+      },
+      "venue_type": "other",
+      "region": "武蔵野、多摩",
+      "district": null,
+      "address": null,
+      "country": "JP",
+      "lat": 35.72501362046891,
+      "lng": 139.44749403717353,
       "website": null
     }
   ],
@@ -191651,6 +191920,32 @@
         },
         "en": {
           "name": "Kohei Nagira"
+        }
+      }
+    },
+    {
+      "id": "2228ed5e14e4",
+      "name": "レンシス・ホー",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "렌시스 호"
+        },
+        "en": {
+          "name": "Rensis Ho"
+        }
+      }
+    },
+    {
+      "id": "602f4ab41e3f",
+      "name": "ペレス千夏子",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "페레스 치나코"
+        },
+        "en": {
+          "name": "Chinako Perez"
         }
       }
     }
