@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T19:03:24.673208+00:00",
+  "generated_at": "2026-12-24T22:48:55.829003+00:00",
   "exhibitions": [
     {
       "id": "aa1868e0dbbf",
@@ -113596,7 +113596,7 @@
       "price_max": null,
       "start_date": "2026-11-20",
       "end_date": "2026-12-23",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "2332d47a4a79",
@@ -116403,7 +116403,7 @@
       "price_max": null,
       "start_date": "2026-11-21",
       "end_date": "2026-12-23",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "0993abe02842",
@@ -133249,7 +133249,7 @@
       "price_max": null,
       "start_date": "2026-12-24",
       "end_date": "2026-12-29",
-      "status": "upcoming",
+      "status": "ongoing",
       "open_hours": null,
       "venue": {
         "id": "5d573a079256",
@@ -135754,7 +135754,7 @@
       "price_max": null,
       "start_date": "2026-12-17",
       "end_date": "2026-12-23",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "88cb1cebd561",
@@ -135927,7 +135927,7 @@
       "price_max": null,
       "start_date": "2026-12-15",
       "end_date": "2026-12-23",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": "09:30 ~ 17:30",
       "venue": {
         "id": "a5c05a8890e9",
@@ -137751,6 +137751,367 @@
         }
       ],
       "source_url": "https://www.tokyoartbeat.com/events/-/Passive-Aggressive/center-sanuki/2027-01-08",
+      "featured": false,
+      "popularity_score": null
+    },
+    {
+      "id": "84ff61821da8",
+      "source": "fujifilm_square",
+      "title": "新年を風景写真で彩る『風景写真祭2027』「第22回美しい風景写真100人展」「風景写真Xtension展」",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "title": "새해를 풍경 사진으로 장식하는 '풍경 사진 페스티벌 2027' '제22회 아름다운 풍경 사진 100인전' '풍경 사진 Xtension전'",
+          "description": "후지필름 스퀘어에서는 2027년 1월 4일(월)부터 1월 12일(화)까지 후지필름 주식회사와 격월간 '풍경사진'(주식회사 풍경사진출판 발행)의 공동 주최로 사진전을 개최합니다. '풍경사진 페스티벌 2027'이라는 타이틀로, 후지필름 포토 살롱(스페이스 1·2·3, 미니 갤러리)에서 '제22회 아름다운 풍경 사진 100인전'과 '풍경사진 Xtension전' 등 두 개의 사진전을 동시 개최합니다."
+        },
+        "en": {
+          "title": "Coloring the New Year with Landscape Photography: 'Landscape Photography Festival 2027', 'The 22nd 100 Beautiful Landscape Photographers Exhibition', and 'Landscape Photography Xtension Exhibition'",
+          "description": "FUJIFILM SQUARE will hold a photography exhibition co-organized by FUJIFILM Corporation and the bimonthly magazine 'Fukei Shashin' (published by Fukei Shashin Shuppan Co., Ltd.) from January 4 (Monday) to January 12 (Tuesday), 2027. Titled 'Landscape Photography Festival 2027,' the exhibition will simultaneously feature two photography exhibitions at the Fujifilm Photo Salon (Spaces 1, 2, 3, and Mini Gallery): 'The 22nd 100 Beautiful Landscape Photographers Exhibition' and 'Landscape Photography Xtension Exhibition.'"
+        }
+      },
+      "poster_image_url": "https://fujifilmsquare.jp/assets/img/photo_event_270104_01_mv.jpg",
+      "description": "フジフイルム スクエアでは、2027年1月4日（月）～1月12日（火）に、富士フイルム株式会社と隔月刊『風景写真』（株式会社風景写真出版発行）の共催による写真展を開催いたします。『風景写真祭2027』と題し、富士フイルムフォトサロン（スペース1・2・3、ミニギャラリー）にて、「第22回美しい風景写真100人展」と「風景写真Xtension展」の2つの写真展を同時に開催いたします。",
+      "medium": "photo",
+      "exhibition_type": "curated",
+      "genre_tags": [],
+      "fee_type": "free",
+      "price_min": null,
+      "price_max": null,
+      "start_date": "2027-01-04",
+      "end_date": "2027-01-12",
+      "status": "upcoming",
+      "open_hours": "10:00－19:00（最終日は19:00まで、入館は終了10分前まで） 会期中無休",
+      "venue": {
+        "id": "d8d9c7e67b31",
+        "name": "フジフイルム スクエア",
+        "lang": "ja",
+        "tr": {
+          "ko": {
+            "name": "후지필름 스퀘어"
+          },
+          "en": {
+            "name": "Fujifilm Square"
+          }
+        },
+        "region": "東京",
+        "district": null,
+        "lat": 35.665607,
+        "lng": 139.7304444
+      },
+      "artists": [],
+      "source_url": "https://fujifilmsquare.jp/exhibition/270104_01.html",
+      "featured": false,
+      "popularity_score": null
+    },
+    {
+      "id": "780a91b061ac",
+      "source": "tokyo_art_beat",
+      "title": "「奥山由之展 大いなる矛盾／視線の行き交い」",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "title": "\"오쿠야마 요시유키 전: 위대한 모순 / 시선의 교차\"",
+          "description": "사진가이자 영화감독인 오쿠야마 요시유키의 공립 미술관 첫 개인전을 개최합니다. 사진과 영화를 기점으로 다양한 매체를 넘나들며 독자적인 표현을 개척해 온 오쿠야마의 15년이 넘는 활동을 350점이 넘는 작품을 통해 재조명합니다. 초기 대표작부터 현재까지를 재구성하는 '위대한 모순'과 근작인 〈flowers〉〈windows〉〈photographs〉 삼부작을 중심으로 한 '시선의 교차'라는 두 개의 축으로 구성하며, 앞으로의 전개를 예감케 하는 신작도 곁들여 그 작품 세계에 다가갑니다. 구상과 추상, 현실과 허구, 의식과 무의식 등 상반된 것들이 공존하는 '모순'을 단서로 삼아, 세계를 단면적으로 바라보는 것에 대한 이질감과 타과의 관계를 다시 바라보는 오쿠야마의 실천을 소개합니다. 누구나 스마트폰이나 AI를 통해 손쉽게 이미지를 만들어낼 수 있는 시대에, 사진이기에 가능한 표현이란 무엇인가. 본전은 사진이라는 매체의 본질과 그 새로운 가능성을 묻습니다."
+        },
+        "en": {
+          "title": "\"Yoshiyuki Okuyama Exhibition: The Great Contradiction / Intersecting Gazes\"",
+          "description": "We are holding the first public art museum solo exhibition by photographer and film director Yoshiyuki Okuyama. Re-examining Okuyama's career of over 15 years, which has pioneered a unique expression across diverse media starting from photography and film, through over 350 works. The exhibition is structured around two axes: 'The Great Contradiction,' which rearranges early masterpieces to the present, and 'Intersecting Gazes,' focusing on his recent trilogy <flowers>, <windows>, and <photographs>, along with new works hinting at future developments to approach his artistic world. Using 'contradiction'—where opposing elements like figurative and abstract, reality and fiction, conscious and unconscious coexist—as a clue, the exhibition introduces Okuyama's practice of rethinking our unease with viewing the world one-dimensionally and re-examining relationships with others. In an era where anyone can easily create images using smartphones and AI, what is the expression only photography can achieve? This exhibition questions the essence of the medium of photography and its new possibilities."
+        }
+      },
+      "poster_image_url": null,
+      "description": "写真家・映画監督の奥山由之による、公立美術館初の個展を開催します。写真と映画を起点に、多様なメディアを横断しながら独自の表現を切り拓いてきた奥山の15年以上にわたる活動を、350点を超える作品から捉え直します。初期の代表作から現在までを再構成する「大いなる矛盾」と、近作の〈flowers〉〈windows〉〈photographs〉の三部作を中心とする「視線の行き交い」の二つの軸で構成し、今後の展開を予感させる新作も交えて、その作品世界に迫ります。具象と抽象、現実と虚構、意識と無意識など、相反するものが共存する「矛盾」を手がかりに、世界を一面的に捉えることへの違和感や、他者との関係を見つめ直す奥山の実践を紹介します。誰もがスマートフォンやAIによって容易に画像を生み出せる時代に、写真だからこそ可能な表現とは何か。本展は、写真というメディアの本質と、その新たな可能性を問いかけます。",
+      "medium": "photo",
+      "exhibition_type": "solo",
+      "genre_tags": [],
+      "fee_type": "free",
+      "price_min": null,
+      "price_max": null,
+      "start_date": "2027-08-07",
+      "end_date": "2027-12-05",
+      "status": "upcoming",
+      "open_hours": null,
+      "venue": {
+        "id": "4b0b6ca4c340",
+        "name": "丸亀市猪熊弦一郎現代美術館",
+        "lang": "ja",
+        "tr": {
+          "ko": {
+            "name": "마루가메시 이노쿠마 겐이치로 현대미술관"
+          },
+          "en": {
+            "name": "Marugame Genichiro-Inokuma Museum of Contemporary Art"
+          }
+        },
+        "region": "香川県",
+        "district": null,
+        "lat": 34.291116203504906,
+        "lng": 133.791929752968
+      },
+      "artists": [
+        {
+          "id": "583341878a9a",
+          "name": "奥山由之",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "오쿠야마 요시유키"
+            },
+            "en": {
+              "name": "Yoshiyuki Okuyama"
+            }
+          }
+        }
+      ],
+      "source_url": "https://www.tokyoartbeat.com/events/-/Yoshiyuki-Okuyama-The-Great-Paradox-Where-Gazes-Meet/D42717-AE/2027-08-07",
+      "featured": false,
+      "popularity_score": null
+    },
+    {
+      "id": "b7fdddc6fd2c",
+      "source": "tokyo_art_beat",
+      "title": "「途〜世界観の交差〜」",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "title": "「도 ~세계관의 교차~」",
+          "description": "본전은 사진을 통해 자신의 시점을 추구하는 젊은 표현자들에 의한 합동 사진전입니다. 스포츠, 풍경, 포트레이트, 라이브 등 참가자의 촬영 분야는 다양합니다. 평소 서로 다른 장르의 사진에 매진하는 멤버들이 일상의 제작 활동을 통해 만들어낸 작품을 전시합니다. 피사체도 표현 방법도 다른, 다채로운 사진 작품이 늘어서는 본전. 사진에 익숙한 분들은 물론, 평소 사진전에 자주 가지 않는 분들도 부담 없이 즐길 수 있는 전시입니다."
+        },
+        "en": {
+          "title": "\"To ~Crossing Worldviews~\"",
+          "description": "This exhibition is a joint photography exhibition by young creators who pursue their own perspectives through photography. The participants' shooting fields cover a wide range, including sports, landscapes, portraits, and live events. Members who usually work in different genres of photography will exhibit works created through their daily creative activities. Featuring a diverse array of photographic works with varying subjects and expression methods, this exhibition is designed to be enjoyed casually not only by photography enthusiasts, but also by those who do not usually visit photography exhibitions."
+        }
+      },
+      "poster_image_url": "https://cdn.prod.tabdev.net/asset_files/uploaded/2026-12/656c28c7/6c75c107-3e43-4961-87a2-3295e536e39a.jpg",
+      "description": "本展は、写真を通じて自らの視点を追求する若い表現者たちによる合同写真展です。スポーツ、風景、ポートレート、ライブなど、参加者の撮影分野は多岐にわたります。日頃から異なるジャンルの写真に取り組むメンバーが、日々の制作活動を通して生み出した作品を展示します。被写体も表現方法も異なる、多彩な写真作品が並ぶ本展。写真に馴染みのある方はもちろん、普段あまり写真展に足を運ばない方にも、気軽に楽しんでいただける展示となっています。",
+      "medium": "photo",
+      "exhibition_type": "curated",
+      "genre_tags": [],
+      "fee_type": "free",
+      "price_min": null,
+      "price_max": null,
+      "start_date": "2027-01-06",
+      "end_date": "2027-01-11",
+      "status": "upcoming",
+      "open_hours": null,
+      "venue": {
+        "id": "a6bc0a72e92f",
+        "name": "目黒区美術館",
+        "lang": "ja",
+        "tr": {
+          "ko": {
+            "name": "메구로구 미술관"
+          },
+          "en": {
+            "name": "Meguro Museum of Art"
+          }
+        },
+        "region": "恵比寿、代官山、中目黒",
+        "district": null,
+        "lat": 35.63494978028795,
+        "lng": 139.70769998681402
+      },
+      "artists": [],
+      "source_url": "https://www.tokyoartbeat.com/events/-/Paths-Where-Worlds-Intersect/81-DBF2-E0/2027-01-06",
+      "featured": false,
+      "popularity_score": null
+    },
+    {
+      "id": "9068413cda3f",
+      "source": "tokyo_art_beat",
+      "title": "田中朝子 「skyful」",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "title": "다나카 아사코 \"skyful\"",
+          "description": "다나카 아사코 월드 전개! 시공을 초월한 사적 공간 — 전시 공간을 '하늘 속'으로 비유한 환상적인 전람회. 일상적 시점에서 포착한 아주 사소한 어긋남이나 착각을 사진, 판화, 영상 등 다양한 매체를 통해 작품으로 승화시키는 현대미술 작가 다나카 아사코. 그 시점은 유머러스하고 작품은 투명감과 경쾌함을 지니면서도, 기저에서는 인간 인식의 다양성과 획일적이지 않은 세계의 모습을 감상자에게 제시합니다.\n\n지난 2022년 이후 5년 만의 개인전이 되는 이번 전시는 'sky / 하늘'이 테마. 1년에 걸쳐 일출 전부터 일몰 후까지의 하늘을 30초마다 정점에서 촬영하여 시계열로 배치한 대규모 사진 작품을 중심으로, 오브제나 영상 등을 구사해 공간 전체를 구성합니다. 화이트 큐브의 갤러리 공간을 부유감 있는 환상적인 장소로 변모시킵니다. 다양한 기법으로 섬세하게, 또 자유로운 발상으로, 때로는 유머를 곁들이며 세계의 보편성과 다양성을 우리에게 제시하는 작가 다나카 아사코의 신작전."
+        },
+        "en": {
+          "title": "Asako Tanaka \"skyful\"",
+          "description": "Asako Tanaka's world in full swing! A private space transcending time and space—a fantastic exhibition where the exhibition space is likened to being \"inside the sky.\" Asako Tanaka is a contemporary art writer who sublimes very minor discrepancies and illusions captured from an everyday perspective into works through various media such as photography, printmaking, and video. While her perspective is humorous and her works possess transparency and lightness, at their core they present the viewer with the diversity of human perception and the non-uniform nature of the world.\n\nMarking her first solo exhibition in five years since 2022, this exhibition focuses on the theme \"sky / 空.\" Centering on large-scale photographic works that chronologically arrange fixed-point shots of the sky taken every 30 seconds from before sunrise to past sunset over the course of a year, the entire space is constructed utilizing objects and videos. It transforms the white cube gallery space into a fantastical place with a sense of levitation. This is a new exhibition by artist Asako Tanaka, who presents us with the universality and diversity of the world through delicate and free-spirited ideas using various methods, sometimes weaving in humor."
+        }
+      },
+      "poster_image_url": "https://cdn.prod.tabdev.net/asset_files/uploaded/2026-12/c4d4cbfd/f1edbcdd-3af3-47c3-910a-40011ad58056.jpg",
+      "description": "田中朝子ワールド全開！時空を超越した私的空間ー展示空間を「空の中」に見立てた幻想的な展覧会。日常的な視点から捉えたごく些細なズレや錯覚を、写真・版画・映像など多様なメディアを介して作品へと昇華する現代美術作家・田中朝子。その視点はユーモラス、作品は透明感、軽やかさがありながら、根底では人の認識の多様性や画一的でない世界の有様を鑑賞者に提示します。\n\n前回2022年より5年振りの個展となる今展では、『sky / 空』がテーマ。一年間をかけて日の出前から日没過ぎまでの空を30秒毎に定点で撮影し、時系列で配置したラージスケールの写真作品を中心に、オブジェや映像などを駆使して空間全体を構成。ホワイトキューブのギャラリー空間を浮遊感ある幻想的な場へと変容させます。多様な手法によって繊細に、また自由な発想で、時にユーモアを織り込みながら、世界の普遍性や多様性を私たちに提示する作家・田中朝子の新作展。",
+      "medium": "mixed",
+      "exhibition_type": "solo",
+      "genre_tags": [],
+      "fee_type": "free",
+      "price_min": null,
+      "price_max": null,
+      "start_date": "2027-01-16",
+      "end_date": "2027-02-13",
+      "status": "upcoming",
+      "open_hours": null,
+      "venue": {
+        "id": "075882738785",
+        "name": "Gallery Nomart（ギャラリーノマル）",
+        "lang": "ja",
+        "tr": {
+          "ko": {
+            "name": "Gallery Nomart (갤러리 노말)"
+          },
+          "en": {
+            "name": "Gallery Nomart"
+          }
+        },
+        "region": "大阪府",
+        "district": null,
+        "lat": 34.68258566343129,
+        "lng": 135.55686638467313
+      },
+      "artists": [
+        {
+          "id": "fc4e88298f12",
+          "name": "田中朝子",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "다나카 아사코"
+            },
+            "en": {
+              "name": "Asako Tanaka"
+            }
+          }
+        }
+      ],
+      "source_url": "https://www.tokyoartbeat.com/events/-/Asako-Tanaka-Skyful/gallery-nomart/2027-01-16",
+      "featured": false,
+      "popularity_score": null
+    },
+    {
+      "id": "84471cd7a67d",
+      "source": "tokyo_art_beat",
+      "title": "林朋奈 + 牟田義仁 「ゆう子のゆうは天祐の祐、あるいは \"おてて\"。家族についての考察」",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "title": "하야시 토모나 + 무타 요시히토 「유코의 '유'는 천유의 '유', 혹은 '손. 가족에 대한 고찰」"
+        },
+        "en": {
+          "title": "Tomona Hayashi + Yoshihito Muta \"The 'Yu' in Yuko is the 'Yu' of Divine Favor, or 'Little Hand'. Considerations on Family\""
+        }
+      },
+      "poster_image_url": "https://cdn.prod.tabdev.net/asset_files/uploaded/2026-12/da3dd267/353f8851-bb79-467b-9146-de716a165be0.jpg",
+      "description": null,
+      "medium": "mixed",
+      "exhibition_type": "group",
+      "genre_tags": [],
+      "fee_type": "free",
+      "price_min": null,
+      "price_max": null,
+      "start_date": "2026-12-22",
+      "end_date": "2027-01-03",
+      "status": "ongoing",
+      "open_hours": null,
+      "venue": {
+        "id": "651dc68ae219",
+        "name": "サードディストリクトギャラリー",
+        "lang": "ja",
+        "tr": {
+          "ko": {
+            "name": "사드 디스트릭트 갤러리"
+          },
+          "en": {
+            "name": "Third District Gallery"
+          }
+        },
+        "region": "新宿、初台、四ツ谷",
+        "district": null,
+        "lat": 35.690704046311424,
+        "lng": 139.7066861790392
+      },
+      "artists": [
+        {
+          "id": "87b063bd5d6e",
+          "name": "林朋奈",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "하야시 토모나"
+            },
+            "en": {
+              "name": "Tomona Hayashi"
+            }
+          }
+        },
+        {
+          "id": "c7efef0cf226",
+          "name": "牟田義仁",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "무타 요시히토"
+            },
+            "en": {
+              "name": "Yoshihito Muta"
+            }
+          }
+        }
+      ],
+      "source_url": "https://www.tokyoartbeat.com/events/-/Tomona-Hayashi-Yoshihito-Muta-Exhibition/27-A212-FB/2026-12-22",
+      "featured": false,
+      "popularity_score": null
+    },
+    {
+      "id": "14c87ea37039",
+      "source": "tokyo_art_beat",
+      "title": "ウチダリナ 「Solo Vacation」",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "title": "우치다 리나 \"Solo Vacation\"",
+          "description": "이번에 soco1010에서는 아티스트 우치다 리나의 \"Solo Vacation\"을 개최합니다. 구작에 더해 탄광에서 영감을 받은 신작을 발표합니다."
+        },
+        "en": {
+          "title": "Rina Uchida \"Solo Vacation\"",
+          "description": "soco1010 is pleased to present \"Solo Vacation\" by artist Rina Uchida. In addition to past works, new pieces inspired by coal mines will be exhibited."
+        }
+      },
+      "poster_image_url": "https://cdn.prod.tabdev.net/asset_files/uploaded/2026-12/5b304c9f/8b4d3eb8-a283-444d-a9b8-8f8b189704f0.jpg",
+      "description": "この度soco1010では、アーティスト ウチダリナによる「Solo Vacation」を開催いたします。旧作に加え、炭鉱から着想した新作を発表いたします。",
+      "medium": "mixed",
+      "exhibition_type": "solo",
+      "genre_tags": [],
+      "fee_type": "free",
+      "price_min": null,
+      "price_max": null,
+      "start_date": "2026-12-27",
+      "end_date": "2027-01-17",
+      "status": "upcoming",
+      "open_hours": null,
+      "venue": {
+        "id": "208281999b2e",
+        "name": "soco1010（ソウコセンジュ）",
+        "lang": "ja",
+        "tr": {
+          "ko": {
+            "name": "soco1010 (소우코 센쥬)"
+          },
+          "en": {
+            "name": "soco1010 (Souko Senju)"
+          }
+        },
+        "region": "東京：その他",
+        "district": null,
+        "lat": 35.740857028217356,
+        "lng": 139.79685329366694
+      },
+      "artists": [
+        {
+          "id": "d3f3ce47d30a",
+          "name": "ウチダリナ",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "우치다 리나"
+            },
+            "en": {
+              "name": "Rina Uchida"
+            }
+          }
+        }
+      ],
+      "source_url": "https://www.tokyoartbeat.com/events/-/Lina-Uchida-Solo-Vacation/049-BB075/2026-12-27",
       "featured": false,
       "popularity_score": null
     }
@@ -152328,6 +152689,27 @@
       "country": "JP",
       "lat": 34.338557167280634,
       "lng": 134.0498549852848,
+      "website": null
+    },
+    {
+      "id": "4b0b6ca4c340",
+      "name": "丸亀市猪熊弦一郎現代美術館",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "마루가메시 이노쿠마 겐이치로 현대미술관"
+        },
+        "en": {
+          "name": "Marugame Genichiro-Inokuma Museum of Contemporary Art"
+        }
+      },
+      "venue_type": "other",
+      "region": "香川県",
+      "district": null,
+      "address": null,
+      "country": "JP",
+      "lat": 34.291116203504906,
+      "lng": 133.791929752968,
       "website": null
     }
   ],
@@ -193981,6 +194363,58 @@
         },
         "ja": {
           "name": "north NADO"
+        }
+      }
+    },
+    {
+      "id": "fc4e88298f12",
+      "name": "田中朝子",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "다나카 아사코"
+        },
+        "en": {
+          "name": "Asako Tanaka"
+        }
+      }
+    },
+    {
+      "id": "87b063bd5d6e",
+      "name": "林朋奈",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "하야시 토모나"
+        },
+        "en": {
+          "name": "Tomona Hayashi"
+        }
+      }
+    },
+    {
+      "id": "c7efef0cf226",
+      "name": "牟田義仁",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "무타 요시히토"
+        },
+        "en": {
+          "name": "Yoshihito Muta"
+        }
+      }
+    },
+    {
+      "id": "d3f3ce47d30a",
+      "name": "ウチダリナ",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "우치다 리나"
+        },
+        "en": {
+          "name": "Rina Uchida"
         }
       }
     }
