@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T18:55:11.583297+00:00",
+  "generated_at": "2026-12-25T22:49:16.190678+00:00",
   "exhibitions": [
     {
       "id": "aa1868e0dbbf",
@@ -93990,7 +93990,7 @@
       "price_max": null,
       "start_date": "2026-10-28",
       "end_date": "2026-12-24",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "03d5f5c591c5",
@@ -96227,7 +96227,7 @@
       "price_max": null,
       "start_date": "2026-11-01",
       "end_date": "2026-12-24",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": "10:00－19:00（最終日は16:00まで、入館は終了10分前まで）",
       "venue": {
         "id": "d8d9c7e67b31",
@@ -114124,7 +114124,21 @@
         "lat": 35.665607,
         "lng": 139.7304444
       },
-      "artists": [],
+      "artists": [
+        {
+          "id": "4ef68c19f3d1",
+          "name": "中井菜央",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "나카이 나오"
+            },
+            "en": {
+              "name": "Nakai Nao"
+            }
+          }
+        }
+      ],
       "source_url": "https://fujifilmsquare.jp/exhibition/270114_01.html",
       "featured": false,
       "popularity_score": null
@@ -119742,7 +119756,7 @@
       "price_max": null,
       "start_date": "2026-11-01",
       "end_date": "2026-12-24",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "3f88230e73b4",
@@ -121209,7 +121223,7 @@
       "price_max": null,
       "start_date": "2026-12-18",
       "end_date": "2026-12-24",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": "10:00－19:00（最終日は19:00まで、入館は終了10分前まで） 会期中無休",
       "venue": {
         "id": "d8d9c7e67b31",
@@ -129694,7 +129708,7 @@
       "price_max": null,
       "start_date": "2026-12-11",
       "end_date": "2026-12-24",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "fa66fa67ffb6",
@@ -132783,7 +132797,7 @@
       "price_max": null,
       "start_date": "2026-12-25",
       "end_date": "2027-01-07",
-      "status": "upcoming",
+      "status": "ongoing",
       "open_hours": null,
       "venue": {
         "id": "fa66fa67ffb6",
@@ -138112,6 +138126,899 @@
         }
       ],
       "source_url": "https://www.tokyoartbeat.com/events/-/Lina-Uchida-Solo-Vacation/049-BB075/2026-12-27",
+      "featured": false,
+      "popularity_score": null
+    },
+    {
+      "id": "655509007bab",
+      "source": "local_venues",
+      "title": "3 in 1",
+      "lang": "en",
+      "tr": {
+        "ko": {
+          "title": "3 in 1"
+        },
+        "ja": {
+          "title": "3 in 1",
+          "description": "ソ・ジイン個展\n\n《3 in 1》2026.12.27. (日) - 2027.1.3. (日) 13:00-20:00\n\n会期中無休\n\nOUTHOUSE | ソウル市マポ区マンウォン路74、2F\n\n作家: ソ・ジイン\n\nデザイン: ホン・ソイ\nテキスト: シン・ミョンチョル、ヒョンミ、アンブ\n制作・設営: キム・ギュリ、イ・ウヌ、キム・ダウォン、ナム・ダリ\n写真: ヤン・イオン\n映像: ヤン・テギュ\n輸送: イ・ソンホ\n後援: ソウル特別市、ソウル文化財団\n2026年芸術創作活動支援事業選定プロジェクト\n\n3 in 1\n\nJi In Seo\nDec 27, 2026 - Jan 3, 2027\nOUTHOUSE\nArtist: Ji In Seo\nGraphic design: Soi Hong\nCriticism: Myungchul Shin, Hyunmi, Anbuh\n\nPhotography: Ian Yang\n\nVideography: Ted Yang\n\nSupported by Seoul Foundation for Arts and Culture"
+        },
+        "en": {
+          "description": "Ji In Seo Solo Exhibition\n\n《3 in 1》Dec 27, 2026 (Sun) - Jan 3, 2027 (Sun) 13:00-20:00\n\nOpen throughout the exhibition\n\nOUTHOUSE | 2F, 74 Mangwon-ro, Mapo-gu, Seoul\n\nArtist: Ji In Seo\n\nGraphic design: Soi Hong\nWriting: Myungchul Shin, Hyunmi, Anbu\nProduction and installation: Gyuri Kim, Eunwoo Lee, Dawon Kim, Dalli Nam\nPhotography: Ian Yang\nVideography: Taegyu Yang\nTransportation: Sungho Lee\nSponsored by: Seoul Metropolitan Government, Seoul Foundation for Arts and Culture\nSelected project for the 2026 Arts Creation Activity Support Program\n\n3 in 1\n\nJi In Seo\nDec 27, 2026 - Jan 3, 2027\nOUTHOUSE\nArtist: Ji In Seo\nGraphic design: Soi Hong\nCriticism: Myungchul Shin, Hyunmi, Anbuh\n\nPhotography: Ian Yang\n\nVideography: Ted Yang\n\nSupported by Seoul Foundation for Arts and Culture"
+        }
+      },
+      "poster_image_url": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FclHQyn%2FdJMb99WyLO0%2FAAAAAAAAAAAAAAAAAAAAADOLb1h-otVjZNsFnQ9aGaohgmJVMyALdoIsPx5AYyBl%2Fimg.png%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1798729199%26allow_ip%3D%26allow_referer%3D%26signature%3D872UKX3ijSE6ZqT5uB48IMiSsyc%253D",
+      "description": "서지인 개인전\n\n《3 in 1》2026.12.27. (일) - 2027.1.3. (일)13:00-20:00\n\n전시중휴관없음\n\n별관 | 서울시 마포구 망원로 74, 2F\n\n작가: 서지인\n\n디자인: 홍소이글: 신명철, 현미, 안부제작 및 설치: 김규리, 이은우, 김다원, 남달리사진: 양이언영상: 양태규운송: 이성호후원: 서울시, 서울문화재단2026년 예술창작활동지원사업 선정 프로젝트\n\n3 in 1\n\nJi In SeoDec 27, 2026 - Jan 3, 2027OUTHOUSEArtist: Ji In SeoGraphic design: Soi HongCriticism: Myungchul Shin, Hyunmi, Anbuh\n\nPhotography: Ian Yang\n\nVideography: Ted Yang\n\nSupported by Seoul Foundation for Arts and Culture",
+      "medium": "mixed",
+      "exhibition_type": "curated",
+      "genre_tags": [],
+      "fee_type": "free",
+      "price_min": null,
+      "price_max": null,
+      "start_date": "2026-12-27",
+      "end_date": "2027-01-03",
+      "status": "upcoming",
+      "open_hours": null,
+      "venue": {
+        "id": "738d5e32c439",
+        "name": "별관 OUTHOUSE",
+        "lang": "ko",
+        "tr": {
+          "en": {
+            "name": "Annex OUTHOUSE"
+          },
+          "ja": {
+            "name": "別館 OUTHOUSE"
+          }
+        },
+        "region": "서울",
+        "district": null,
+        "lat": 37.5572258907747,
+        "lng": 126.904979777478
+      },
+      "artists": [],
+      "source_url": "https://outhouse.kr/entry/3-in-1",
+      "featured": false,
+      "popularity_score": null
+    },
+    {
+      "id": "bd04559f1c7c",
+      "source": "tokyo_art_beat",
+      "title": "「ACT20周年記念『縁』 インターン展」",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "title": "「ACT 20주년 기념 '인연' 인턴전」",
+          "description": "ACT에서는 그동안 다양한 백그라운드를 가진 인턴들이 아트 갤러리의 업무를 실전으로 경험하며 뒷받침해 주었습니다. 한편으로 그들 중 다수는 작가로서도 활동을 계속하고 있습니다. ACT에서 갤러리 업무에 종사하면서 자신의 작품과 마주하고, 개인전이나 ACT 주최의 전람회 등을 통해 한 사람의 작가로서도 이 장소와 관계를 맺어 왔습니다. 갤러리를 운영하는 측과 작품을 발표하는 측. 그 양쪽 입장을 모두 경험해 온 것은 작가로서의 활동을 생각하는 데 있어서도 대체할 수 없는 경험이 되고 있는 것이 아닐까요. 2027년, ACT는 20주년을 맞이합니다. ACT 20주년 기념 사업으로서, 그동안 많은 사람과 작품을 만나 활동의장을 만들어 온 마침표의 해에 ACT의 운영을 함께 뒷받침해 온 과거 그리고 현재의 인턴들에 의한 기획전을 개최합니다.\n\n[관련 이벤트]\n작가 교류회\n일시: 2027년 1월 23일 15:00~17:00\n출연자: 전시 참여 작가\n장소: 아트 콤플렉스 센터 도쿄\n요금: 무료 (사전 신청 불필요)\n※ 이벤트 자세한 내용은 공식 홈페이지를 확인해 주세요."
+        },
+        "en": {
+          "title": "\"ACT 20th Anniversary 'En' Internship Exhibition\"",
+          "description": "At ACT, interns from various backgrounds have supported us while gaining hands-on experience in art gallery work. At the same time, many of them continue to work as artists. While engaging in gallery work at ACT, they have faced their own work and interacted with this place as individual artists through solo exhibitions and exhibitions sponsored by ACT. On the side of running a gallery and the side of presenting works. Experiencing both positions must be an irreplaceable experience when considering activities as an artist. In 2027, ACT will celebrate its 20th anniversary. As an ACT 20th anniversary project, in this milestone year where we have met many people and works and created a venue for activities, we will hold a special exhibition by past and current interns who have jointly supported the operation of ACT.\n\n[Related Events]\nArtist Exchange Meeting\nDate & Time: January 23, 2027, 15:00–17:00\nSpeakers: Participating exhibition artists\nVenue: The Art Complex Center of Tokyo\nAdmission: Free (No advance registration required)\n* Please check the official website for event details."
+        }
+      },
+      "poster_image_url": "https://cdn.prod.tabdev.net/asset_files/uploaded/2026-12/cd01d458/9ab502b3-cb63-4a33-a43e-00918d356d8c.jpg",
+      "description": "ACTではこれまで、さまざまなバックグラウンドを持ったインターンが、アートギャラリーの仕事を実践的に経験してもらいながら、支えてくれています。一方で、彼らの多くは作家としても活動を続けています。ACTでギャラリーの仕事に携わりながら自らの作品と向き合い、個展やACT主催の展覧会などを通して、一人の作家としてもこの場所と関わってきました。ギャラリーを運営する側と、作品を発表する側。その両方の立場を体験してきたことは、作家としての活動を考えるうえでも、かけがえのない経験となっているのではないでしょうか。2027年、ACTは20周年を迎えます。ACT20周年記念事業として、これまで多くの人や作品と出会い、活動の場をつくってきた節目の年に、ACTの運営をともに支えてきた、過去そして現在のインターンたちによる企画展を開催します。\n\n[関連イベント]\n作家交流会\n日時: 2027年1月23日15:00〜17:00\n登壇者: 展示参加作家\n会場: アートコンプレックスセンター東京\n料金: 無料（事前申込み不要）\n※イベント詳細は公式ホームページよりご確認ください。",
+      "medium": "mixed",
+      "exhibition_type": "group",
+      "genre_tags": [],
+      "fee_type": "free",
+      "price_min": null,
+      "price_max": null,
+      "start_date": "2027-01-19",
+      "end_date": "2027-01-24",
+      "status": "upcoming",
+      "open_hours": null,
+      "venue": {
+        "id": "0795bb24dfd7",
+        "name": "アートコンプレックスセンター",
+        "lang": "ja",
+        "tr": {
+          "ko": {
+            "name": "아트 콤플렉스 센터"
+          },
+          "en": {
+            "name": "Art Complex Center"
+          }
+        },
+        "region": "新宿、初台、四ツ谷",
+        "district": null,
+        "lat": 35.684029726761224,
+        "lng": 139.71786347041248
+      },
+      "artists": [
+        {
+          "id": "4a40140fb774",
+          "name": "朱門",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "슈몬"
+            },
+            "en": {
+              "name": "Shumon"
+            }
+          }
+        },
+        {
+          "id": "42db880bfe30",
+          "name": "六合九里",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "로쿠고쿠리"
+            },
+            "en": {
+              "name": "Rokugokuri"
+            }
+          }
+        },
+        {
+          "id": "85ee1549841b",
+          "name": "銀次郎",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "긴지로"
+            },
+            "en": {
+              "name": "Ginjiro"
+            }
+          }
+        },
+        {
+          "id": "21d374691aa8",
+          "name": "東浦心咲",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "히가시우라 미사키"
+            },
+            "en": {
+              "name": "Misaki Higashiura"
+            }
+          }
+        },
+        {
+          "id": "053adbd6b501",
+          "name": "シナイダ・マデリン",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "시나이다 마들린"
+            },
+            "en": {
+              "name": "Sinaida Madelin"
+            }
+          }
+        },
+        {
+          "id": "a47a076d7d30",
+          "name": "千",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "센"
+            },
+            "en": {
+              "name": "Sen"
+            }
+          }
+        },
+        {
+          "id": "1398af8799e3",
+          "name": "ぱずー",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "파주"
+            },
+            "en": {
+              "name": "Pazu"
+            }
+          }
+        },
+        {
+          "id": "43e2d3a8d998",
+          "name": "染井寿乃",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "소메이 히사노"
+            },
+            "en": {
+              "name": "Hisano Somei"
+            }
+          }
+        },
+        {
+          "id": "75cde188f8e4",
+          "name": "平田志織",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "히라타 시오리"
+            },
+            "en": {
+              "name": "Shiori Hirata"
+            }
+          }
+        }
+      ],
+      "source_url": "https://www.tokyoartbeat.com/events/-/ACT-20th-Anniversary-Intern-Exhibition-En/81-AE86-A2/2027-01-19",
+      "featured": false,
+      "popularity_score": null
+    },
+    {
+      "id": "a2e10c0263dd",
+      "source": "tokyo_art_beat",
+      "title": "平林美紀 「『ひつじ百景 ～私が出会ったひつじたち～』― まきば写真家がとらえたとっておきの写真 ―」",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "title": "히라바야시 미키 「『양 백경 ~내가 만난 양들~』 ― 목장 사진가가 포착한 소중한 사진 ―」",
+          "description": "후지필름 스퀘어에서는 2027년 1월 14일(목)부터 1월 28일(목)까지 히라바야시 미키 사진전 「양 백경 ~내가 만난 양들~」을 개최합니다. 히라바야시 씨는 목장의 동물들을 30년에 걸쳐 촬영해 온 「목장 사진가」로, 본인만이 찍을 수 있는 귀엽고 마음이 치유되는 목장 동물 사진으로 인기가 높습니다. 「양 백경」이라는 제목의 이번 사진전에서는 지금까지 촬영해 온 「양이 있는 풍경」 중에서 엄선한 100 작품을 전시합니다. 「양이 있는 풍경」이라고 한마디로 말해도 국가와 지역, 계절, 양의 품종에 따라 각각 독특하고 다양한 풍경을 보여줍니다. 본 사진전에서는 일본, 뉴질랜드, 영국 등 국가 및 지역별 목장 풍경을 소개하는 「양을 찾아 떠나는 여행」, 계절에 따라 양의 모습과 목장 풍경이 변화하는 모습을 전하는 「목장의 사계절」, 세상에는 아주 많은 종류의 양이 있고 그 각 품종의 사랑스러운 모습을 소개하는 「십양십색」 등의 테마로 전시합니다. 양을 좋아하는 사람은 물론, 그렇지 않은 사람도 일기일회의 마음에 드는 사진을 찾을 수 있기를 바랍니다.\n\n[관련 이벤트]\n1. 갤러리 토크 「양의 매력과 양의 사진」\n일시: 2027년 1월 16일 13:00~13:40\n출연자: 히라바야시 미키\n장소: 전시 장내\n요금: 무료 (사전 신청 불필요)\n2. 갤러리 토크 「양 잡학」\n일시: 2027년 1월 24일 13:00~13:40\n출연자: 히라바야시 미키, 양모업자 미야모토 나나 (게스트: 양털 깎이 장인·나나의 양모업자·마치코 양 팬클럽)\n장소: 전시 장내\n요금: 무료 (사전 신청 불필요)\n3. 온라인 세미나\n일시: 2027년 1월 19일 19:00~20:30\n출연자: 히라바야시 미키\n장소: 온라인\n요금: 무료 (사전 신청 필요)\n※ 이벤트 상세 및 신청 방법은 공식 홈페이지를 확인해 주세요."
+        },
+        "en": {
+          "title": "Miki Hirabayashi \"'One Hundred Views of Sheep ~The Sheep I Met~' — Precious Photographs Captured by a Ranch Photographer —\"",
+          "description": "FUJIFILM SQUARE will hold the Miki Hirabayashi photography exhibition \"One Hundred Views of Sheep ~The Sheep I Met~\" from Thursday, January 14 to Thursday, January 28, 2027. Ms. Hirabayashi is a \"ranch photographer\" who has been photographing ranch animals for 30 years, and is popular for her cute, heartwarming photos of ranch animals that only she can capture. Titled \"One Hundred Views of Sheep,\" this photography exhibition displays 100 carefully selected works from the \"landscapes with sheep\" she has accumulated over the years. To say \"landscapes with sheep\" in a single word is to show unique and diverse scenery depending on the country, region, season, and breed of sheep. This photo exhibition will feature themes such as \"A Journey Around Sheep,\" introducing ranch scenery by country and region in Japan, New Zealand, and the United Kingdom; \"Four Seasons of the Ranch,\" conveying how the appearance of sheep and ranch scenery change with the seasons; and \"Ten Sheep, Ten Colors,\" introducing the adorable appearances of the many different breeds of sheep in the world. We hope that sheep lovers and non-sheep lovers alike will find a once-in-a-lifetime favorite photograph.\n\n[Related Events]\n1. Gallery Talk \"The Charm of Sheep and Sheep Photography\"\nDate & Time: January 16, 2027, 13:00–13:40\nSpeaker: Miki Hirabayashi\nVenue: Inside the exhibition hall\nAdmission: Free (No advance registration required)\n2. Gallery Talk \"Sheep Trivia\"\nDate & Time: January 24, 2027, 13:00–13:40\nSpeakers: Miki Hirabayashi, Nana Miyamoto (Wool artisan; Guests: Shearing artisan, Nana's Wool Shop, Machikko Sheep Fan Club)\nVenue: Inside the exhibition hall\nAdmission: Free (No advance registration required)\n3. Online Seminar\nDate & Time: January 19, 2027, 19:00–20:30\nSpeaker: Miki Hirabayashi\nVenue: Online\nAdmission: Free (Advance registration required)\n* Please check the official website for event details and application methods."
+        }
+      },
+      "poster_image_url": "https://cdn.prod.tabdev.net/asset_files/uploaded/2026-12/0d08e61e/e9e06c12-0786-4708-b9e7-d5eeaf773049.jpg",
+      "description": "フジフイルム スクエアでは、2027年1月14日（木）から1月28日（木）まで、平林美紀写真展「ひつじ百景 ～私が出会ったひつじたち～」を開催いたします。平林氏は牧場の動物を30年にわたって撮影する「まきば写真家」で、本人にしか撮れない可愛い心癒される牧場の動物の写真が人気です。「ひつじ百景」と題した今回の写真展では、これまでに撮りためた「ひつじのいる風景」の中から、とびっきりの100作品を展示します。「ひつじのいる風景」と一言で言っても、国や地域、季節、ひつじの品種が異なれば、それぞれ独特でさまざまな景色を見せてくれます。本写真展では、日本、ニュージーランド、イギリスの国や地域ごとの牧場の風景を紹介する「ひつじを巡る旅」、季節によってひつじの姿や牧場風景が変化する様子を伝える「まきばの四季」、世界にはたくさんの種類のひつじがいて、その各品種の愛らしい姿を紹介する「十羊十色」などをテーマに展示します。ひつじ好きの人はもちろん、そうでない人も一期一会のお気に入りの写真が見つかりますように。\n\n[関連イベント]\n1. ギャラリートーク「ひつじの魅力とひつじの写真」\n日時: 2027年1月16日13:00〜13:40\n登壇者: 平林美紀\n会場: 展示会場内\n料金: 無料（事前申込み不要）\n2. ギャラリートーク「ひつじ雑学」\n日時: 2027年1月24日13:00〜13:40\n登壇者: 平林美紀、羊毛屋 宮本奈奈（ゲスト：毛刈り職人・ななの羊毛屋・町っこ羊ファンクラブ）\n会場: 展示会場内\n料金: 無料（事前申込み不要）\n3. オンラインセミナー\n日時: 2027年1月19日19:00〜20:30\n登壇者: 平林美紀\n会場: オンライン\n料金: 無料（要事前申込み）\n※イベント詳細・お申込み方法は公式ホームページよりご確認ください。",
+      "medium": "photo",
+      "exhibition_type": "solo",
+      "genre_tags": [],
+      "fee_type": "free",
+      "price_min": null,
+      "price_max": null,
+      "start_date": "2027-01-14",
+      "end_date": "2027-01-28",
+      "status": "upcoming",
+      "open_hours": null,
+      "venue": {
+        "id": "3f88230e73b4",
+        "name": "FUJIFILM SQUARE",
+        "lang": "en",
+        "tr": {
+          "ko": {
+            "name": "FUJIFILM SQUARE"
+          },
+          "ja": {
+            "name": "FUJIFILM SQUARE"
+          }
+        },
+        "region": "六本木、乃木坂",
+        "district": null,
+        "lat": 35.66529994563692,
+        "lng": 139.73020230812872
+      },
+      "artists": [
+        {
+          "id": "0abb6dd3416a",
+          "name": "平林美紀",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "히라바야시 미키"
+            },
+            "en": {
+              "name": "Miki Hirabayashi"
+            }
+          }
+        }
+      ],
+      "source_url": "https://www.tokyoartbeat.com/events/-/Miki-Hirabayashi-Exhibition/511-CB489/2027-01-14",
+      "featured": false,
+      "popularity_score": null
+    },
+    {
+      "id": "504614108456",
+      "source": "tokyo_art_beat",
+      "title": "「未来に向かう展覧会 サハリンアンソロジー 〜日本・韓国・ロシア複数の言語と文化、ディアスポラたち〜」",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "title": "「미래를 향한 전람회 사할린 앤솔로지 ~일본·한국·러시아 복수의 언어와 문화, 디아스포라들~」",
+          "description": "본 전시는 사할린이라는 땅의 역사와 그곳에 살아가는 사람들의 기억과 일상을 다양한 시점에서 다시 포착하는 전람회입니다. 사할린은 원주민의 삶으로 시작해 국가 간 영토를 둘러싼 역사와 사람들의 이동, 서로 다른 문화와 언어의 교차 등 복잡한 역사를 거쳐 온 땅입니다. 그곳에는 하나의 국가나 민족의 틀만으로는 다 담아낼 수 없는 다층적인 역사와 사람들의 삶이 존재합니다.\n전시는 역사를 해설하는 영상으로 시작해 현재를 살아가는 사람들의 포트레이트, 과거와 현재를 잇는 풍경, 여러 언어가 교차하는 일상의 음성, 그리고 개인적 경험을 통한 타자과의 만남으로 관람객의 시선이 조금씩 옮겨갑니다. 땅의 역사를 아는 것에서 시작해 그곳에 살아가는 사람들의 모습과 목소리에 닿고, 이마저도 자신과 타자 간의 관계를 생각하는 것으로. 본 전시는 사할린이라는 장소를 통해 루츠, 기억, 언어, 아이덴티티, 그리고 서로 다른 배경을 가진 사람들이 함께 살아갈 수 있는 가능성을 묻습니다.\n\n[관련 이벤트]\n1. 렉처 \"복언어로 엮이는 라이프 스토리\"\n일시: 1월 14일 19:00~20:30\n등단: 미시로 준페이, 김사지\n참가비: 500엔 (러시아 차·다과 포함)\n2. 렉처 \"사할린의 역사·환경·사람들에 대하여\"\n일시: 1월 16일 13:00~15:00\n등단: 사이토 히로미, 닛타 다기, 이준영, 사토 마사노리, 김사지\n참가비: 500엔 (러시아 차·다과 포함)\n3. 토크 퍼포먼스 \"사할린을 엮기 『체호프도 새의 이름』의 창작을 통해서\"\n일시: 1월 17일 14:00~16:00\n등단: 고마노 하에(극작가／니트 캡 시어터), 사이토 히로미(일본 사할린 협회)\n참가비: 1000엔 (러시아 차·다과 포함)\n※ 이벤트 상세 내용 및 신청 방법은 공식 홈페이지에서 확인해 주시기 바랍니다."
+        },
+        "en": {
+          "title": "\"Exhibition Toward the Future: Sakhalin Anthology ~Multiple Languages, Cultures, and Diasporas of Japan, Korea, and Russia~\"",
+          "description": "This exhibition re-examines the history of Sakhalin and the memories and daily lives of the people living there from diverse perspectives. Sakhalin is a land with a complex history, beginning with the lives of indigenous peoples, followed by the history of territorial disputes between nations, the migration of people, and the intersection of different cultures and languages. There exists a multi-layered history and people's lives that cannot be captured solely within the framework of a single nation or ethnicity.\nThe exhibition begins with videos explaining history, gradually shifting the viewer's perspective to portraits of people living in the present, landscapes connecting the past and present, everyday audio where multiple languages intersect, and encounters with others through personal experiences. Starting from learning the history of the land, touching upon the figures and voices of the people living there, and eventually leading to contemplating the relationship between oneself and others. Through the place called Sakhalin, this exhibition questions roots, memory, language, identity, and the possibility of people with different backgrounds living together.\n\n[Related Events]\n1. Lecture \"Life Stories Woven in Plurilingualism\"\nDate & Time: January 14, 19:00–20:30\nSpeakers: Jumpei Mishiro, Saji Kim\nAdmission: 500 yen (includes Russian tea and sweets)\n2. Lecture \"On the History, Environment, and People of Sakhalin\"\nDate & Time: January 16, 13:00–15:00\nSpeakers: Hiromi Saito, Taki Nitta, Junyoung Lee, Masanori Sato, Saji Kim\nAdmission: 500 yen (includes Russian tea and sweets)\n3. Talk & Performance \"Weaving Sakhalin: Through the Creation of 'Chekhov is Also the Name of a Bird'\"\nDate & Time: January 17, 14:00–16:00\nSpeakers: Gomanohae (Playwright / Knitcap Theater), Hiromi Saito (Japan Sakhalin Association)\nAdmission: 1000 yen (includes Russian tea and sweets)\n* Please check the official website for event details and application methods."
+        }
+      },
+      "poster_image_url": "https://cdn.prod.tabdev.net/asset_files/uploaded/2026-12/fe0bb92e/3190d1cb-1b13-40ca-85b8-2a4f044247fd.jpg",
+      "description": "本展は、サハリンという土地の歴史と、そこに生きる人々の記憶や日常を、多様な視点から捉え直す展覧会です。サハリンは、先住民族の暮らしに始まり、国家間の領土をめぐる歴史や人々の移動、異なる文化や言語の交わりなど、複雑な歴史を重ねてきた土地です。そこには、一つの国家や民族の枠組みだけでは捉えきれない、多層的な歴史と人々の暮らしが存在しています。\n展示は、歴史を解説する映像から始まり、現在を生きる人々のポートレート、過去と現在をつなぐ風景、複数の言語が交わる日常の音声、そして個人的な経験を通した他者との出会いへと、鑑賞者の視点が少しずつ移っていきます。土地の歴史を知ることから始まり、そこに生きる人々の姿や声に触れ、やがて自分自身と他者との関係を考えることへ。本展は、サハリンという場所を通して、ルーツ、記憶、言語、アイデンティティ、そして異なる背景を持つ人々が共に生きる可能性を問いかけます。\n\n[関連イベント]\n1. レクチャー「複言語で紡がれるライフストーリー」\n日時: 1月14日 19:00～20:30\n登壇: 三代純平、金サジ\n参加費: 500円（ロシアのお茶・お菓子付き）\n2. レクチャー「サハリンの歴史・環境・人々について」\n日時: 1月16日 13:00～15:00\n登壇: 斎藤弘美、新田樹、李俊榮、佐藤正則、金サジ\n参加費: 500円（ロシアのお茶・お菓子付き）\n3. トーク・パフォーマンス「サハリンを編むこと『チェーホフも鳥の名前』の創作を通じて」\n日時: 1月17日 14:00～16:00\n登壇: ごまのはえ（脚本家／ニットキャップシアター）、斎藤弘美（日本サハリン協会）\n参加費: 1000円（ロシアのお茶・お菓子付き）\n※イベント詳細・お申し込み方法は公式ホームページよりご確認ください。",
+      "medium": "video",
+      "exhibition_type": "group",
+      "genre_tags": [],
+      "fee_type": "free",
+      "price_min": null,
+      "price_max": null,
+      "start_date": "2027-01-12",
+      "end_date": "2027-01-20",
+      "status": "upcoming",
+      "open_hours": null,
+      "venue": {
+        "id": "e695f84cd179",
+        "name": "京都芸術センター",
+        "lang": "ja",
+        "tr": {
+          "ko": {
+            "name": "교토 예술 센터"
+          },
+          "en": {
+            "name": "Kyoto Art Center"
+          }
+        },
+        "region": "京都府",
+        "district": null,
+        "lat": 35.00533316129839,
+        "lng": 135.75851054284976
+      },
+      "artists": [
+        {
+          "id": "7d4789e61bf5",
+          "name": "金サジ",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "김사지"
+            },
+            "en": {
+              "name": "Kim Saji"
+            }
+          }
+        },
+        {
+          "id": "aac7920be62c",
+          "name": "斎藤弘美",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "사이토 히로미"
+            },
+            "en": {
+              "name": "Hiromi Saito"
+            }
+          }
+        },
+        {
+          "id": "3bc878bbae38",
+          "name": "佐藤正則",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "사토 마사노리"
+            },
+            "en": {
+              "name": "Masanori Sato"
+            }
+          }
+        },
+        {
+          "id": "a96b31bbfa7d",
+          "name": "新田樹",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "닛타 다쓰키"
+            },
+            "en": {
+              "name": "Tatsuki Nitta"
+            }
+          }
+        },
+        {
+          "id": "33d54ae72003",
+          "name": "三代純平",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "미시로 준페이"
+            },
+            "en": {
+              "name": "Junpei Mishiro"
+            }
+          }
+        },
+        {
+          "id": "4f733aa386f9",
+          "name": "李俊榮",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "이준영"
+            },
+            "en": {
+              "name": "Lee Jun-young"
+            }
+          }
+        }
+      ],
+      "source_url": "https://www.tokyoartbeat.com/events/-/Sakhalin-Anthology/5-AC3-CED1/2027-01-12",
+      "featured": false,
+      "popularity_score": null
+    },
+    {
+      "id": "f5bd04d52e45",
+      "source": "tokyo_art_beat",
+      "title": "新山清 「名もない時間」",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "title": "니이야마 기요시 「이름 없는 시간」",
+          "description": "Jam Photo Gallery에서는 8번째가 되는 니이야마 기요시 사진전. 본전에서는 팔레트(Parlette)를 손에 쥐고 전쟁 전부터 전쟁 후반에 걸쳐 촬영된 사진을 전시 및 판매합니다. 그곳에 비쳐 있는 것은 특별한 사건이나 역사에 이름을 남길 만한 풍경이 아닙니다. 사람들의 삶, 거리의 구석, 아무렇지 않은 일상의 한 토막. 누구나 지나치기 십상인, 아주 평범한 시간입니다. 사진 찍기를 즐기고, 자기 주변에 있는 것들을 주의 깊게 관찰하며 그 순간을 포착한다. 그 태도에는 자유롭고 꾸밈없는 풍요로움이 있습니다. 시대가 변해도 사진 속에는 누군가가 확실히 보냈던 시간이 남아 있습니다. 이름 없는 사람들의, 이름 없는 풍경. 그리고 이름 없는 시간. 평생 아마추어리즘을 고수한 니이야마 기요시의 사진을 통해 과거의 일상에 접해 보시기 바랍니다. 오랜 세월 동안 니이야마 기요시의 작품을 다뤄 온 프린터 가토 노리히사 씨에 의한 프린트도 본전의 볼거리 중 하나입니다."
+        },
+        "en": {
+          "title": "Kiyoshi Niiyama \"Nameless Time\"",
+          "description": "This is the 8th exhibition of Kiyoshi Niiyama's photography at Jam Photo Gallery. In this exhibition, we will exhibit and sell photographs taken from before to after the war using a Parlette camera. What is captured there are not special events or landscapes that leave a mark in history. People's lives, a corner of the street, a casual snippet of daily life. It is very ordinary time that anyone might overlook. Enjoying taking photographs, carefully observing things around oneself, and capturing that moment. In that attitude lies a free and unadorned richness. Even as times change, the time that someone surely spent remains within the photographs. The scenery of nameless people. And nameless time. Through the photographs of Kiyoshi Niiyama, who maintained lifelong amateurism, please experience the everyday life of the past. Prints by Norihisa Kato, a printer who has worked on Kiyoshi Niiyama's works for many years, are also one of the highlights of this exhibition."
+        }
+      },
+      "poster_image_url": "https://cdn.prod.tabdev.net/asset_files/uploaded/2026-12/88361d0f/280b6e42-8b9a-4938-88b0-a3bf5f086afa.jpeg",
+      "description": "Jam Photo Galleryでは8回目となる新山清写真展。本展では、パーレットを手に戦前から戦後にかけて撮影された写真を展示・販売いたします。そこに写っているのは、特別な出来事や歴史に名を残すような風景ではありません。人々の暮らし、街の片隅、何気ない日常のひとこま。誰もが見過ごしてしまいそうな、ごくありふれた時間です。写真を撮ることを楽しみ、自分の身のまわりにあるものを注意深く観察し、その一瞬を捉える。その姿勢には、自由で飾らない豊かさがあります。時代が移り変わっても、写真の中には、誰かが確かに過ごした時間が残されています。名もない人々の、名もない風景。そして、名もない時間。生涯アマチュアリズムを貫いた新山清の写真を通して、かつての日常に触れてみてください。長年にわたり新山清の作品を手がけてきたプリンター・加藤法久氏によるプリントも、本展の見どころのひとつです。",
+      "medium": "photo",
+      "exhibition_type": "solo",
+      "genre_tags": [],
+      "fee_type": "free",
+      "price_min": null,
+      "price_max": null,
+      "start_date": "2027-01-12",
+      "end_date": "2027-01-24",
+      "status": "upcoming",
+      "open_hours": null,
+      "venue": {
+        "id": "35890a070489",
+        "name": "Jam Photo Gallery",
+        "lang": "en",
+        "tr": {
+          "ko": {
+            "name": "잼 포토 갤러리"
+          },
+          "ja": {
+            "name": "ジャム フォト ギャラリー"
+          }
+        },
+        "region": "恵比寿、代官山、中目黒",
+        "district": null,
+        "lat": 35.633729809940476,
+        "lng": 139.71033352761268
+      },
+      "artists": [
+        {
+          "id": "02ac072f1ff4",
+          "name": "新山清",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "니이야마 키요시"
+            },
+            "en": {
+              "name": "Kiyoshi Niiyama"
+            }
+          }
+        }
+      ],
+      "source_url": "https://www.tokyoartbeat.com/events/-/Kiyoshi-Niiyama-Exhibition/jam-photo-gallery/2027-01-12",
+      "featured": false,
+      "popularity_score": null
+    },
+    {
+      "id": "fafb51cb3607",
+      "source": "tokyo_art_beat",
+      "title": "鈴木崇 「幾何学的な装置」",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "title": "스즈키 다카시 「기하학적 장치」",
+          "description": "IG Photo Gallery에서는 2027년 1월 12일(화)부터 스즈키 다카시전 \"기하학적 장치\"를 개최합니다. 스즈키 다카시의 본 갤러리에서의 개인전은 2019년 \"Though this be madness, yet there might be method in't.\"에 이어 두 번째가 됩니다. 스즈키 다카시는 1996년에 미국의 The Art Institute of Boston 사진학과를 졸업한 후, 2001~02년에는 독일의 뒤셀도르프 미술 아카데미에서 현대 독일 사진을 대표하는 작가 토마스 루프의 지도를 받았습니다. 귀국 후에는 교토를 거점으로 삼아, 사진을 매개로 시각과 지각의 관계성 및 인식의 변화에 주목한 표현을 국내외에서 정력적으로 발표해 왔습니다. 현재 와카야마 현립 근대미술관에서의 개인전 \"모노노오카시\"(~2027년 2월 11일)가 개최되는 등, 미술가로서 주목을 받는 존재입니다. 그동안 스즈키는 일용품인 스펀지를 즉흥적으로 조합해 촬영하여 보는 이의 스케일 감각과 인식을 뒤흔드는 대표작 \"BAU\"나, 도시의 파편을 조합해 현실에는 있을 수 없는 허구의 파노라마를 만들어내는 \"Fictum\", 익숙한 형태가 빛과 그림자에 의해 변환됨으로써 건축적으로도 디자인적으로도 보이게 되는 \"ARCA\" 등 기하학적·구조적 도상에 대한 깊은 관심에 뿌리를 둔 작품군을 전개해 왔습니다.\n\n본전 \"기하학적 장치\"에서도 그러한 관심은 이어지고 있으나, 특기할 만한 것은 모두 에디션이 없는 단 하나의 포토그램 작품이라는 점입니다. 포토그램이란 인화지 위에 놓인 물체에 빛을 비추어 인화지에 이미지를 떠오르게 하는 기법입니다. 만 레이가 레이요그래프라 부르고, 모호이하지, 크리스티안 샤트가 동시다발적으로 작품 제작에 사용하기 시작한 이 기법은 예술 사진의 표현 기법으로서 100년 이상의 역사를 가지고 있습니다. 포토그램은 카메라를 사용하지 않는 사진 표현이지만, 실제로 존재하는 물체가 인화지 위에 놓이기 때문에 비쳐 있는 것은 그곳에 분명히 존재했던 사물의 흔적입니다. 실체가 있는 사물이 사진으로 변환되었다는 전제는 감상자에게 자유로운 연상과 그 사물이 무엇인지 상상하게 만드는 두 가지 의식을 발생시킵니다. 특히 스즈키의 작품은 어둠 속에 부유하는 단순한 직사각형들의 조합으로 보여 우주적인 \"무언가\"를 연상시킵니다. 그와 동시에 일상 속에서 익숙한 것과도 매우 닮아 있음을 깨닫게 될 것입니다. 인화지라는 물질에 직접 정착된 형태는 감상자의 머릿속에서 지금까지 보아왔던 영상과 결합하여 사물로서의 무게나 크기의 단서가 사라지고 신비로운 부유감을 떠돌기 시작합니다. 그 방식이 머지않아 감상자에게 \"어떤 장치\"처럼 다가오게 되는 것입니다. 포토그램이라는 고전적인 기법을 사용하면서도 현대에 살아가는 우리의 시각 경험에 접근한다──거기에 스즈키의 미술가로서의 뛰어난 시점이 있다고 할 수 있습니다. 사진이라는 매디엄을 통해 시각의 가능성을 계속해서 탐구해 온 스즈키 다카시의 새로운 시도를 모쪼록 감상해 주시기 바랍니다."
+        },
+        "en": {
+          "title": "Takashi Suzuki \"Geometric Apparatus\"",
+          "description": "IG Photo Gallery is pleased to announce the exhibition Takashi Suzuki: \"Geometric Apparatus\" starting from Tuesday, January 12, 2027. This will be Takashi Suzuki's second solo exhibition at our gallery, following \"Though this be madness, yet there might be method in't.\" in 2019. After graduating from the Photography Department at The Art Institute of Boston in the US in 1996, Takashi Suzuki studied under Thomas Ruff, an artist representing contemporary German photography, at the Kunstakademie Düsseldorf in Germany from 2001 to 2002. Based in Kyoto since returning to Japan, he has energetically presented works both domestically and internationally that use photography to focus on the relationship between vision and perception and changes in recognition. He is currently attracting attention as an artist, with his solo exhibition \"Mono no Okashi\" being held at the Museum of Modern Art, Wakayama (until February 11, 2027). So far, Suzuki has developed a series of works rooted in a deep interest in geometric and structural imagery, such as his representative work \"BAU\"—in which everyday sponges are combined improvisationally and photographed to shake the viewer's sense of scale and perception—\"Fictum,\" which creates a fictional panorama impossible in reality by combining fragments of the city, and \"ARCA,\" where familiar shapes are transformed by light and shadow to appear both architectural and design-oriented.\n\nThis interest continues in the current exhibition \"Geometric Apparatus,\" but what is particularly noteworthy is that all of them are unique, one-of-a-kind photogram works. A photogram is a technique of exposing an object placed on photosensitive paper to light to capture an image. Termed rayograph by Man Ray and used concurrently for art production by László Moholy-Nagy and Christian Schad, this technique has a history of over 100 years as an expressive method in artistic photography. Although photograms are photographic expressions without a camera, because physically existing objects are placed on the photosensitive paper, what is captured are the traces of things that were definitely there. The premise that a tangible object has been converted into a photograph gives rise to two forms of consciousness in the viewer: free association and the imagination of what that object might be. In particular, Suzuki's works appear as combinations of simple rectangles floating in darkness, evoking something cosmic. At the same time, viewers will notice that they closely resemble familiar things in daily life. The shapes fixed directly onto the material of the photosensitive paper connect in the viewer's mind with images seen thus far, the clues to weight and size as physical objects disappear, and they begin to drift with a mysterious sense of levitation. Eventually, that presence emerges before the viewer like \"some kind of apparatus.\" Utilizing the classical technique of the photogram while approaching the visual experiences of us living in the present—therein lies Suzuki's excellent perspective as an artist. We cordially invite you to view this new endeavor by Takashi Suzuki, who continues to explore the possibilities of vision through the medium of photography."
+        }
+      },
+      "poster_image_url": "https://cdn.prod.tabdev.net/asset_files/uploaded/2026-12/7557e7e3/470cae3a-d6b2-496a-8c38-a6fdaa2e87f6.jpg",
+      "description": "IG Photo Galleryでは2027年1月12日（火）より、鈴木崇展「幾何学的な装置」を開催いたします。鈴木崇の当ギャラリーでの個展は2019年の「Though this be madness, yet there might be method in't.」に続き2度目となります。鈴木崇は1996年にアメリカのThe Art Institute of Boston写真学科を卒業後、2001～02年にはドイツのデュッセルドルフ芸術アカデミーにて現代ドイツ写真を代表する作家トーマス・ルフの指導を受けました。帰国後は京都を拠点に、写真を介しながら、視覚と知覚の関係性や認識の変化に注目した表現を、国内外で精力的に発表してきました。現在、和歌山県立近代美術館での個展「もののをかし」（～2027年2月11日）が開催されるなど、美術家として注目を集める存在です。これまで鈴木は、日用品であるスポンジを即興的に組み合わせて撮影し、見る者のスケール感覚や認識を揺さぶる代表作「BAU」や、都市の断片を組み合わせて現実にはありえない虚構のパノラマをつくりだす「Fictum」、見慣れたかたちが光と影に変換されることで建築的にもデザイン的にも見えてくる「ARCA」など、幾何学的・構造的な図像に対する深い関心に根ざした作品群を展開してきました。\n\n本展「幾何学的な装置」でもその関心は続いていますが、特筆すべきはすべて一点もののフォトグラム作品だということです。フォトグラムとは印画紙の上に置いた物体に光を当てて印画紙にイメージを写し取る技法です。マン・レイがレイヨグラフと呼び、モホイ＝ナジ、クリスチャン・シャードが同時多発的に作品制作に使用し始めたこの技法は、芸術写真の表現技法として100年以上の歴史を持っています。フォトグラムはカメラを使わない写真表現ですが、実際に存在する物体が印画紙の上に置かれるため、写っているのは、そこに確かにあったモノの痕跡です。実体のあるモノが写真に変換されたという前提は、鑑賞者に自由な連想と、そのモノが何であるかを想像させる二つの意識を生じさせます。とりわけ鈴木の作品は、暗闇の中に浮遊するシンプルな矩形の組み合わせに見え、宇宙的な「何か」を連想させます。その一方で、日常の中で見慣れたものにもよく似ていることにも気づくでしょう。印画紙という物質に直接定着されたかたちは、鑑賞者の脳内でこれまで見てきた映像に結びつき、物体としての重さや大きさの手がかりが消え、不思議な浮遊感を漂わせはじめます。そのあり方が、やがて鑑賞者にとって「何かしらの装置」のように立ち現れてくるのです。フォトグラムという古典的な技法を使いながら、現代に生きる私たちの視覚経験にアプローチする──そこに鈴木の美術家としての優れた視点があると言えるでしょう。写真というメディアを通して視覚の可能性を探究し続けてきた鈴木崇の新たな試みを、ぜひご高覧ください。",
+      "medium": "mixed",
+      "exhibition_type": "solo",
+      "genre_tags": [],
+      "fee_type": "free",
+      "price_min": null,
+      "price_max": null,
+      "start_date": "2027-01-12",
+      "end_date": "2027-01-30",
+      "status": "upcoming",
+      "open_hours": null,
+      "venue": {
+        "id": "f00fc907708f",
+        "name": "IG Photo Gallery",
+        "lang": "en",
+        "tr": {
+          "ko": {
+            "name": "IG 포토 갤러리"
+          },
+          "ja": {
+            "name": "IGフォトギャラリー"
+          }
+        },
+        "region": "銀座、丸の内",
+        "district": null,
+        "lat": 35.67060803254507,
+        "lng": 139.76928225338963
+      },
+      "artists": [
+        {
+          "id": "ce1008f03923",
+          "name": "鈴木崇",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "스즈키 다카시"
+            },
+            "en": {
+              "name": "Suzuki Takashi"
+            }
+          }
+        }
+      ],
+      "source_url": "https://www.tokyoartbeat.com/events/-/Takashi-Suzuki-Geometric-Apparatus/DD77-E403/2027-01-12",
+      "featured": false,
+      "popularity_score": null
+    },
+    {
+      "id": "8d84cab1bda9",
+      "source": "tokyo_art_beat",
+      "title": "人見将 「線香花火」",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "title": "히토미 쇼 \"선향화火\"",
+          "description": "이번 전시는 히토미 쇼 씨의 세계로 여러분을 안내합니다. 눈앞에 존재하는 것을 사진을 통해 다시 한번 되돌아봄으로써, 일상생활에서는 지나치기 쉬운 순간의 깨달음과 익숙한 풍경 속에 있는 새로운 발견을 담아내고자 제작되었습니다. 지금까지와는 다른 접근 방식으로 마주한 신작입니다."
+        },
+        "en": {
+          "title": "Sho Hitomi \"Senko Hanabi\"",
+          "description": "This exhibition invites you into the world of Sho Hitomi. It was created to re-examine what exists before our eyes through photography, capturing moments of realization that we tend to overlook in daily life and new discoveries within familiar landscapes. These are new works approached from a different perspective than before."
+        }
+      },
+      "poster_image_url": "https://cdn.prod.tabdev.net/asset_files/uploaded/2026-12/40fe5cbf/2cb7cc48-e1c2-4ce8-8883-8e1743a90718.jpeg",
+      "description": "今回の展示は、人見将さんの世界にご案内します。目の前に存在するものを写真を通して改めて見つめ直す事で、普段の生活では見過ごしてしまうような瞬間の気づき、見慣れた風景のなかにある新しい発見を映し出したいと制作されました。これまでと異なるアプローチで向き合った新作です。",
+      "medium": "photo",
+      "exhibition_type": "solo",
+      "genre_tags": [],
+      "fee_type": "free",
+      "price_min": null,
+      "price_max": null,
+      "start_date": "2027-01-11",
+      "end_date": "2027-01-24",
+      "status": "upcoming",
+      "open_hours": null,
+      "venue": {
+        "id": "aaf20116001f",
+        "name": "ギャラリーカフェ 3",
+        "lang": "ja",
+        "tr": {
+          "ko": {
+            "name": "갤러리 카페 3"
+          },
+          "en": {
+            "name": "Gallery Cafe 3"
+          }
+        },
+        "region": "武蔵野、多摩",
+        "district": null,
+        "lat": 35.70334443537449,
+        "lng": 139.64770540759642
+      },
+      "artists": [
+        {
+          "id": "bd87fe471e16",
+          "name": "人見将",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "히토미 쇼"
+            },
+            "en": {
+              "name": "Sho Hitomi"
+            }
+          }
+        }
+      ],
+      "source_url": "https://www.tokyoartbeat.com/events/-/Masaru-Hitomi-Senko-Hanabi/4-B654-F02/2027-01-11",
+      "featured": false,
+      "popularity_score": null
+    },
+    {
+      "id": "054e0cc55aea",
+      "source": "tokyo_art_beat",
+      "title": "大西みつぐ 「そこに『町』があったから」",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "title": "오니시 미쓰구 \"거기에 '마을'이 있었기에\"",
+          "description": "도쿄의 서민촌을 오랜 세월 동안 촬영해 온 오니시 미쓰구 씨. 이번에 교지마에 위치한 지은 지 90년이 넘는 나가야를 활용한 nagaya paper lab에서 오니시 씨의 작품과 사진집을 소개해 드리게 되어 기쁘게 생각합니다. 전시 작품과 사진집을 통해 마을의 풍경과 사람들의 삶, 그곳에 흐르는 시간을 느껴보실 수 있기를 바랍니다. 오니시 씨의 사진에 담긴 서민촌의 옛모습은 이곳 교지마에도 여전히 남아 있습니다. 전시에 관람하신 후, 그 발걸음으로 마을의 골목길을 천천히 걸어보시는 것은 어떨까요?\n\n[관련 이벤트]\n숏 토크\n일시: 2027년 1월 16일 15:00~16:00\n요금: 1500엔\n※이벤트 상세 내용 및 신청 방법은 공식 홈페이지를 확인해 주세요."
+        },
+        "en": {
+          "title": "Mitsugu Onishi \"Because There Was a 'Town' There\"",
+          "description": "Mitsugu Onishi has been photographing Tokyo's shitamachi (downtown) for many years. We are pleased to introduce Mitsugu Onishi's works and photobooks at nagaya paper lab, which utilizes a nagaya (traditional row house) over 90 years old located in Kyojima. We hope you will feel the town's scenery, people's lives, and the time flowing there through the exhibited works and photobooks. The traces of the shitamachi captured in Onishi's photographs still remain here in Kyojima as well. After viewing the exhibition, why not take a leisurely stroll down the town's alleys on your way?\n\n[Related Event]\nShort Talk\nDate and Time: January 16, 2027, 15:00 - 16:00\nFee: 1500 yen\n* Please check the official website for event details and application methods."
+        }
+      },
+      "poster_image_url": "https://cdn.prod.tabdev.net/asset_files/uploaded/2026-12/54b61caa/eb79a997-9c82-4676-b20c-b4b74652bdd9.jpeg",
+      "description": "東京の下町を長年にわたり撮り続けてきた大西みつぐさん。今回、京島にある築90年以上の長屋を利用したnagaya paper labで、大西さんの作品と写真集をご紹介できることを嬉しく思います。展示作品や写真集を通して、町の風景や人々の暮らし、そこに流れる時間を感じていただければ幸いです。大西さんの写真に写る下町の面影は、ここ京島にも今なお残っています。展示をご覧になったあと、その足で町の路地をゆっくり歩いてみてはいかがでしょうか。\n\n[関連イベント]\nショートトーク\n日時: 2027年1月16日15:00〜16:00\n料金: 1500円\n※イベント詳細・お申し込み方法は公式ホームページよりご確認ください。",
+      "medium": "photo",
+      "exhibition_type": "solo",
+      "genre_tags": [],
+      "fee_type": "free",
+      "price_min": null,
+      "price_max": null,
+      "start_date": "2027-01-09",
+      "end_date": "2027-01-24",
+      "status": "upcoming",
+      "open_hours": null,
+      "venue": {
+        "id": "8102261bc897",
+        "name": "ナガヤ・ペーパー・ラボ",
+        "lang": "ja",
+        "tr": {
+          "ko": {
+            "name": "나가야 페이퍼 랩"
+          },
+          "en": {
+            "name": "Nagaya Paper Lab"
+          }
+        },
+        "region": "東京：その他",
+        "district": null,
+        "lat": 35.71687782228344,
+        "lng": 139.82349119510653
+      },
+      "artists": [
+        {
+          "id": "e56451b09332",
+          "name": "大西みつぐ",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "오니시 미쓰구"
+            },
+            "en": {
+              "name": "Mitsugu Onishi"
+            }
+          }
+        }
+      ],
+      "source_url": "https://www.tokyoartbeat.com/events/-/Mitsugu-Ohnishi-Exhibition/nagaya-paper-lab/2027-01-09",
+      "featured": false,
+      "popularity_score": null
+    },
+    {
+      "id": "469874b97ca0",
+      "source": "tokyo_art_beat",
+      "title": "「翔ぶ鳥 MASTERS 2027」",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "title": "\"나는 새 MASTERS 2027\"",
+          "description": "원숙한 기교와 연마된 미의식이 모이는 Masters전. 단금·철·유리·도예·조각·사진 등, 연마된 기술과 미의식을 가진 작가 14명의 작품이 한자리에 모입니다."
+        },
+        "en": {
+          "title": "\"Flying Birds MASTERS 2027\"",
+          "description": "The Masters Exhibition brings together mature techniques and refined aesthetic awareness. Works by 14 artists with honed skills and aesthetics—including metalwork, iron, glass, ceramics, sculpture, and photography—come together in one place."
+        }
+      },
+      "poster_image_url": "https://cdn.prod.tabdev.net/asset_files/uploaded/2026-12/c2ef8150/42d0b59b-5962-48d3-a814-24d35bb2f556.jpg",
+      "description": "円熟の技と研ぎ澄まされた美意識が集まるMasters展。鍛金・鉄・ガラス・陶芸・彫刻・写真など、研ぎ澄まされた技術と美意識を持つ作家14名の作品が一堂に会します。",
+      "medium": "photo",
+      "exhibition_type": "group",
+      "genre_tags": [],
+      "fee_type": "free",
+      "price_min": null,
+      "price_max": null,
+      "start_date": "2027-01-29",
+      "end_date": "2027-02-07",
+      "status": "upcoming",
+      "open_hours": null,
+      "venue": {
+        "id": "39153c503f5d",
+        "name": "銀座一穂堂",
+        "lang": "ja",
+        "tr": {
+          "ko": {
+            "name": "긴자 잇포도"
+          },
+          "en": {
+            "name": "Ginza Ippodo"
+          }
+        },
+        "region": "銀座、丸の内",
+        "district": null,
+        "lat": 35.67404967607602,
+        "lng": 139.76834873720577
+      },
+      "artists": [
+        {
+          "id": "04378a2ab002",
+          "name": "有永浩太",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "아리나가 고타"
+            },
+            "en": {
+              "name": "Kota Arinaga"
+            }
+          }
+        },
+        {
+          "id": "8d544b825643",
+          "name": "泉田之也",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "이즈미다 유키야"
+            },
+            "en": {
+              "name": "Yukiya Izumida"
+            }
+          }
+        },
+        {
+          "id": "9900b3e08ec3",
+          "name": "木野智史",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "키노 사토시"
+            },
+            "en": {
+              "name": "Satoshi Kino"
+            }
+          }
+        },
+        {
+          "id": "aae46395794b",
+          "name": "串野真也",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "쿠시노 마사야"
+            },
+            "en": {
+              "name": "Masaya Kushino"
+            }
+          }
+        },
+        {
+          "id": "593aa4fcde0f",
+          "name": "坂井直樹",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "사카이 나오키"
+            },
+            "en": {
+              "name": "Naoki Sakai"
+            }
+          }
+        },
+        {
+          "id": "f6ee7f536e20",
+          "name": "佐藤忠",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "사토 다다시"
+            },
+            "en": {
+              "name": "Tadashi Sato"
+            }
+          }
+        },
+        {
+          "id": "204767b64dc1",
+          "name": "重野克明",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "시게노 카츠아키"
+            },
+            "en": {
+              "name": "Katsuaki Shigeno"
+            }
+          }
+        },
+        {
+          "id": "79bbdb623559",
+          "name": "鈴木祥太",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "스즈키 쇼타"
+            },
+            "en": {
+              "name": "Shota Suzuki"
+            }
+          }
+        },
+        {
+          "id": "2dfa87f18f66",
+          "name": "竹内瑠璃",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "타케우치 루리"
+            },
+            "en": {
+              "name": "Ruri Takeuchi"
+            }
+          }
+        },
+        {
+          "id": "2152f1db3d02",
+          "name": "塚田美登里",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "츠카다 미도리"
+            },
+            "en": {
+              "name": "Midori Tsukada"
+            }
+          }
+        },
+        {
+          "id": "52c9b6fbf59f",
+          "name": "鞆岡隆史",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "토모오카 타카시"
+            },
+            "en": {
+              "name": "Takashi Tomooka"
+            }
+          }
+        },
+        {
+          "id": "7eebc166afef",
+          "name": "中澤恒夫",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "나카자와 츠네오"
+            },
+            "en": {
+              "name": "Tsuneo Nakazawa"
+            }
+          }
+        },
+        {
+          "id": "0c7d1cd5f006",
+          "name": "新里明士",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "신사토 아키오"
+            },
+            "en": {
+              "name": "Akio Niisato"
+            }
+          }
+        },
+        {
+          "id": "4066cb22a889",
+          "name": "星野友幸",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "호시노 토모유키"
+            },
+            "en": {
+              "name": "Tomoyuki Hoshino"
+            }
+          }
+        }
+      ],
+      "source_url": "https://www.tokyoartbeat.com/events/-/Flying-Bird-Masters-2027/3-A880-B83/2027-01-29",
       "featured": false,
       "popularity_score": null
     }
@@ -152710,6 +153617,69 @@
       "country": "JP",
       "lat": 34.291116203504906,
       "lng": 133.791929752968,
+      "website": null
+    },
+    {
+      "id": "738d5e32c439",
+      "name": "별관 OUTHOUSE",
+      "lang": "ko",
+      "tr": {
+        "en": {
+          "name": "Annex OUTHOUSE"
+        },
+        "ja": {
+          "name": "別館 OUTHOUSE"
+        }
+      },
+      "venue_type": "other",
+      "region": "서울",
+      "district": null,
+      "address": "서울특별시 마포구 망원로 74 2층",
+      "country": "KR",
+      "lat": 37.5572258907747,
+      "lng": 126.904979777478,
+      "website": null
+    },
+    {
+      "id": "e695f84cd179",
+      "name": "京都芸術センター",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "교토 예술 센터"
+        },
+        "en": {
+          "name": "Kyoto Art Center"
+        }
+      },
+      "venue_type": "other",
+      "region": "京都府",
+      "district": null,
+      "address": null,
+      "country": "JP",
+      "lat": 35.00533316129839,
+      "lng": 135.75851054284976,
+      "website": null
+    },
+    {
+      "id": "39153c503f5d",
+      "name": "銀座一穂堂",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "긴자 잇포도"
+        },
+        "en": {
+          "name": "Ginza Ippodo"
+        }
+      },
+      "venue_type": "other",
+      "region": "銀座、丸の内",
+      "district": null,
+      "address": null,
+      "country": "JP",
+      "lat": 35.67404967607602,
+      "lng": 139.76834873720577,
       "website": null
     }
   ],
@@ -194415,6 +195385,422 @@
         },
         "en": {
           "name": "Rina Uchida"
+        }
+      }
+    },
+    {
+      "id": "4a40140fb774",
+      "name": "朱門",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "슈몬"
+        },
+        "en": {
+          "name": "Shumon"
+        }
+      }
+    },
+    {
+      "id": "42db880bfe30",
+      "name": "六合九里",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "로쿠고쿠리"
+        },
+        "en": {
+          "name": "Rokugokuri"
+        }
+      }
+    },
+    {
+      "id": "85ee1549841b",
+      "name": "銀次郎",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "긴지로"
+        },
+        "en": {
+          "name": "Ginjiro"
+        }
+      }
+    },
+    {
+      "id": "21d374691aa8",
+      "name": "東浦心咲",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "히가시우라 미사키"
+        },
+        "en": {
+          "name": "Misaki Higashiura"
+        }
+      }
+    },
+    {
+      "id": "053adbd6b501",
+      "name": "シナイダ・マデリン",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "시나이다 마들린"
+        },
+        "en": {
+          "name": "Sinaida Madelin"
+        }
+      }
+    },
+    {
+      "id": "a47a076d7d30",
+      "name": "千",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "센"
+        },
+        "en": {
+          "name": "Sen"
+        }
+      }
+    },
+    {
+      "id": "1398af8799e3",
+      "name": "ぱずー",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "파주"
+        },
+        "en": {
+          "name": "Pazu"
+        }
+      }
+    },
+    {
+      "id": "43e2d3a8d998",
+      "name": "染井寿乃",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "소메이 히사노"
+        },
+        "en": {
+          "name": "Hisano Somei"
+        }
+      }
+    },
+    {
+      "id": "75cde188f8e4",
+      "name": "平田志織",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "히라타 시오리"
+        },
+        "en": {
+          "name": "Shiori Hirata"
+        }
+      }
+    },
+    {
+      "id": "0abb6dd3416a",
+      "name": "平林美紀",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "히라바야시 미키"
+        },
+        "en": {
+          "name": "Miki Hirabayashi"
+        }
+      }
+    },
+    {
+      "id": "7d4789e61bf5",
+      "name": "金サジ",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "김사지"
+        },
+        "en": {
+          "name": "Kim Saji"
+        }
+      }
+    },
+    {
+      "id": "aac7920be62c",
+      "name": "斎藤弘美",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "사이토 히로미"
+        },
+        "en": {
+          "name": "Hiromi Saito"
+        }
+      }
+    },
+    {
+      "id": "3bc878bbae38",
+      "name": "佐藤正則",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "사토 마사노리"
+        },
+        "en": {
+          "name": "Masanori Sato"
+        }
+      }
+    },
+    {
+      "id": "a96b31bbfa7d",
+      "name": "新田樹",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "닛타 다쓰키"
+        },
+        "en": {
+          "name": "Tatsuki Nitta"
+        }
+      }
+    },
+    {
+      "id": "33d54ae72003",
+      "name": "三代純平",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "미시로 준페이"
+        },
+        "en": {
+          "name": "Junpei Mishiro"
+        }
+      }
+    },
+    {
+      "id": "4f733aa386f9",
+      "name": "李俊榮",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "이준영"
+        },
+        "en": {
+          "name": "Lee Jun-young"
+        }
+      }
+    },
+    {
+      "id": "02ac072f1ff4",
+      "name": "新山清",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "니이야마 키요시"
+        },
+        "en": {
+          "name": "Kiyoshi Niiyama"
+        }
+      }
+    },
+    {
+      "id": "bd87fe471e16",
+      "name": "人見将",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "히토미 쇼"
+        },
+        "en": {
+          "name": "Sho Hitomi"
+        }
+      }
+    },
+    {
+      "id": "e56451b09332",
+      "name": "大西みつぐ",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "오니시 미쓰구"
+        },
+        "en": {
+          "name": "Mitsugu Onishi"
+        }
+      }
+    },
+    {
+      "id": "04378a2ab002",
+      "name": "有永浩太",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "아리나가 고타"
+        },
+        "en": {
+          "name": "Kota Arinaga"
+        }
+      }
+    },
+    {
+      "id": "8d544b825643",
+      "name": "泉田之也",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "이즈미다 유키야"
+        },
+        "en": {
+          "name": "Yukiya Izumida"
+        }
+      }
+    },
+    {
+      "id": "9900b3e08ec3",
+      "name": "木野智史",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "키노 사토시"
+        },
+        "en": {
+          "name": "Satoshi Kino"
+        }
+      }
+    },
+    {
+      "id": "aae46395794b",
+      "name": "串野真也",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "쿠시노 마사야"
+        },
+        "en": {
+          "name": "Masaya Kushino"
+        }
+      }
+    },
+    {
+      "id": "593aa4fcde0f",
+      "name": "坂井直樹",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "사카이 나오키"
+        },
+        "en": {
+          "name": "Naoki Sakai"
+        }
+      }
+    },
+    {
+      "id": "f6ee7f536e20",
+      "name": "佐藤忠",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "사토 다다시"
+        },
+        "en": {
+          "name": "Tadashi Sato"
+        }
+      }
+    },
+    {
+      "id": "79bbdb623559",
+      "name": "鈴木祥太",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "스즈키 쇼타"
+        },
+        "en": {
+          "name": "Shota Suzuki"
+        }
+      }
+    },
+    {
+      "id": "2dfa87f18f66",
+      "name": "竹内瑠璃",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "타케우치 루리"
+        },
+        "en": {
+          "name": "Ruri Takeuchi"
+        }
+      }
+    },
+    {
+      "id": "2152f1db3d02",
+      "name": "塚田美登里",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "츠카다 미도리"
+        },
+        "en": {
+          "name": "Midori Tsukada"
+        }
+      }
+    },
+    {
+      "id": "52c9b6fbf59f",
+      "name": "鞆岡隆史",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "토모오카 타카시"
+        },
+        "en": {
+          "name": "Takashi Tomooka"
+        }
+      }
+    },
+    {
+      "id": "7eebc166afef",
+      "name": "中澤恒夫",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "나카자와 츠네오"
+        },
+        "en": {
+          "name": "Tsuneo Nakazawa"
+        }
+      }
+    },
+    {
+      "id": "0c7d1cd5f006",
+      "name": "新里明士",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "신사토 아키오"
+        },
+        "en": {
+          "name": "Akio Niisato"
+        }
+      }
+    },
+    {
+      "id": "4066cb22a889",
+      "name": "星野友幸",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "호시노 토모유키"
+        },
+        "en": {
+          "name": "Tomoyuki Hoshino"
         }
       }
     }
