@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T17:48:19.541648+00:00",
+  "generated_at": "2026-12-26T21:51:34.787782+00:00",
   "exhibitions": [
     {
       "id": "aa1868e0dbbf",
@@ -75147,7 +75147,7 @@
       "price_max": null,
       "start_date": "2026-11-01",
       "end_date": "2026-12-25",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "1c44e36c0970",
@@ -75210,7 +75210,7 @@
       "price_max": null,
       "start_date": "2026-11-01",
       "end_date": "2026-12-25",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "1c44e36c0970",
@@ -131129,7 +131129,7 @@
       "price_max": null,
       "start_date": "2026-12-01",
       "end_date": "2026-12-25",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "5f86943594eb",
@@ -134154,7 +134154,7 @@
       "price_max": null,
       "start_date": "2026-12-03",
       "end_date": "2026-12-25",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "75b535c40c0e",
@@ -139019,6 +139019,116 @@
         }
       ],
       "source_url": "https://www.tokyoartbeat.com/events/-/Flying-Bird-Masters-2027/3-A880-B83/2027-01-29",
+      "featured": false,
+      "popularity_score": null
+    },
+    {
+      "id": "d571e22ccd61",
+      "source": "gallery_now",
+      "title": "<My Quiet Things> 안소희 개인전",
+      "lang": "ko",
+      "tr": {
+        "en": {
+          "title": "<My Quiet Things> Solo Exhibition by Ahn Sohee"
+        },
+        "ja": {
+          "title": "<My Quiet Things> 安素熙個展"
+        }
+      },
+      "poster_image_url": "https://blogthumb.pstatic.net/MjAyNjEyMjZfMjMz/MDAxNzk4MjU4MDE5MjM5.4KyyQEtfClWjYg0gnvcFMpw7IatXzxVco7XeyL_ZFPEg.QHo5ttT-DDyc091T2TzmCb-bkkITSR4G3VmZ2z2f9ukg.JPEG/001%BB%E7%B0%FA_%B1%F0%B4%C2%BF%A9%C0%DA%2C_130.3x89.4cm%2C_Oil_on_canvas%2C_2026.jpg?type=s3",
+      "description": null,
+      "medium": "photo",
+      "exhibition_type": "solo",
+      "genre_tags": [],
+      "fee_type": "free",
+      "price_min": null,
+      "price_max": null,
+      "start_date": "2027-01-06",
+      "end_date": "2027-01-30",
+      "status": "upcoming",
+      "open_hours": null,
+      "venue": {
+        "id": "b3002506ba4c",
+        "name": "gallery NoW",
+        "lang": "en",
+        "tr": {
+          "ko": {
+            "name": "gallery NoW"
+          },
+          "ja": {
+            "name": "gallery NoW"
+          }
+        },
+        "region": "서울",
+        "district": null,
+        "lat": 37.5227599286117,
+        "lng": 127.034970463533
+      },
+      "artists": [],
+      "source_url": "https://blog.naver.com/gallerynow/224531379130",
+      "featured": false,
+      "popularity_score": null
+    },
+    {
+      "id": "3061656f7d4b",
+      "source": "goeun",
+      "title": "《흐르는 도시 FLUID SCAPE》",
+      "lang": "ko",
+      "tr": {
+        "en": {
+          "title": "《FLUID SCAPE》",
+          "description": "GoEun Museum of Photography presents the Busan Project 2026, Lee Inmi's 《FLUID SCAPE》, from September 16 (Wed) to December 26 (Sat).\n\nThe 〈Busan Project〉 is a long-term initiative by the GoEun Museum of Photography that selects a photographer to capture the historicity and locality of 'Busan' through their own unique perspective, showcasing the results in an exhibition and a photobook. Following French photographer Bruno Réquillart in 2018, who captured the forms and colors of Busan with a unique vision; Cho Choonman in 2019, who photographed Busan's factories; and Park Jongwoo in 2022, who recorded the photographer's past memories and fading recollections; Lee Inmi has been selected for this year.\n\nThe exhibition title is a coinage combining 'Fluid', meaning 'flowing', and 'Scape', meaning 'landscape'. It implies the multi-layered temporality of Busan, where things that persist through repeated creation and disappearance overlap with newly emerged things. This is the landscape of Busan as viewed by Lee Inmi and the overarching nuance of the exhibition.\n\n《FLUID SCAPE》 provides an opportunity to confront a period of Busan that is still changing and to re-examine the city in which we live.\n\nHaving lived in Busan for a long time as an 'insider' and calling herself a 'city archive researcher', Lee Inmi captures the ever-transforming Busan with her signature architectural perspective. Majoring in architecture and working as a photojournalist for an architecture magazine while traveling all over the city, the photographer captures familiar Busan landscapes in an unfamiliar way based on her embodied architectural sense. She views Busan in lines, planes, and formative shapes through the upside-down image formed by a large-format camera, and flexibly captures even the minute details within the complex city using a digital camera. Shift movements used to avoid mechanical distortion capture the verticality and horizontality of buildings upright, and photographs joined together show the city from a further expanded perspective.\n\nThis exhibition is held across two venues: the GoEun Museum of Photography and the Busan Alliance Française ART SPACE (Annex).\n\nThe GoEun Museum of Photography consists of around 60 new works captured by Lee Inmi over approximately three years from 2024 to recently, while the Busan Alliance Française ART SPACE consists of four video works, film, accordion books, and photobook archive materials.\n\nThe exhibition at the GoEun Museum of Photography begins with the representative series 〈Another Frame〉, which captures Busan using old corridor-style apartment structures as frames. The circulation path gradually heading into the interior of the city contains various aspects of Busan. So-called 'Busan-esque' old structures and newly erected buildings coexist on a single screen, evoking the city's transformation. Vacant spaces on the outskirts of the city are being filled rapidly and densely to maximize land-use efficiency. High-rise buildings covered with rugged concrete and sleek clear glass stretch vertically to form the skyline, and industrial facilities create geometric shapes in the empty air with lines, planes, and repeating forms and orders. Individual photographs hold different times and spaces like single dots, but following the whole reveals the topography of Busan and the outline of the city as seen by Lee Inmi.\n\nThe Busan Alliance Française ART SPACE brings together materials the photographer has recorded over time. It introduces four video works: the poetic essay documentary 〈No One Here〉, which shows fragments of time captured in old alleys and minute gaps in the city as moving images; single-channel videos recording Busan's changing appearance 〈Memories of Busan: 1995-2018〉 and 〈Layer of Busan Vol.1: Camp Hialeah〉; and 〈North Port〉, capturing the silos, cranes, and pier industrial structures of the North Port, as well as the Busan Harbor Bridge crossing over the sea. Film, accordion books, and photobooks are also presented together. Containing traces of places that existed at the time of shooting but have now disappeared or changed their appearance, these materials show Lee Inmi's 〈Busan Project〉, which has recorded 'flowing time, the left-behind city', at a glance.\n\nObserving the rapid flow of the city and capturing and recording a single moment within it. This can be said to be the reason why Lee Inmi was selected as the artist for 《Busan Project 2026》. Her work, stemming from a long-standing interest in Busan, will provide visitors to the city with an opportunity to understand Busan from a new perspective, and a starting point for those who have not yet visited to discover aspects beyond familiar images.\n\nGoEun Museum of Photography"
+        },
+        "ja": {
+          "title": "《FLUID SCAPE》",
+          "description": "고은사진미술관은 부산 프로젝트 2026, 이인미 《흐르는 도시 FLUID SCAPE》를 오는 9월 16일(수)부터 12월 26(토)까지 개최한다.\n\n〈부산 프로젝트〉는 사진가 한 명을 선정해 ‘부산’의 역사성과 지역성을 각자의 독창적인 시각으로 촬영하도록 지원하고, 그 결과물을 전시와 사진집으로 선보이는 고은사진미술관의 장기 프로젝트이다. 2018년 독특한 시선으로 부산의 형태와 빛깔을 담은 프랑스 사진가 브뤼노 레끼야르(Bruno Réquillart), 2019년 부산의 공장을 촬영한 조춘만, 2022년 사진가의 지난 추억과 잊혀가는 기억을 기록한 박종우에 이어 올해는 이인미가 선정되었다.\n\n전시명은 ‘흐르는’을 의미하는 ‘Fluid’와 ‘풍경’을 뜻하는 ‘Scape’를 결합한 조어다. 생성과 소멸을 거듭하며 잔존하는 것과 새롭게 생겨난 것이 포개진 부산의 다층적인 시간성을 함의한다. 이는 이인미가 바라보는 부산의 풍경이자 전시 전반을 아우르는 뉘앙스이다.\n\n《흐르는 도시 FLUID SCAPE》는 지금도 변하고 있는 부산의 한 시절을 마주하고, 우리가 살아가는 도시를 다시 바라볼 수 있는 자리를 마련한다.\n\n오랜 기간 부산에 몸담고 살아온 ‘내부자’이자 스스로를 ‘도시 아카이브 연구자’라 말하는 이인미는 끊임없이 변모하는 부산을 특유의 건축적 시각으로 담아낸다. 건축학을 전공하고 건축 잡지사의 사진기자로 활동하며 도시 곳곳을 누벼온 사진가는 체득한 건축적 감각을 바탕으로 익숙한 부산의 풍경을 낯설게 포착한다. 대형 카메라의 거꾸로 맺히는 상을 통해 부산을 선과 면, 조형적 형태로 바라보고, 디지털카메라로 복잡한 도시 속 미세한 부분까지 유연하게 담아낸다. 기계적 왜곡을 피하기 위해 활용한 시프트 무브먼트는 건축물의 수직과 수평을 올곧게 포착하고, 이를 이어 붙인 사진은 도시를 한층 확장된 시각으로 보여준다.\n\n이번 전시는 고은사진미술관과 부산 프랑스문화원 ART SPACE(별관) 두 곳에서 펼쳐진다.\n\n고은사진미술관은 이인미가 2024년부터 최근까지 약 3년간 포착한 신작 60여 점으로, 부산 프랑스문화원 ART SPACE는 영상 작업 4편과 필름, 레포렐로 북, 사진집 아카이브 자료로 구성된다.\n\n고은사진미술관 전시는 오래된 복도식 아파트 구조물을 프레임 삼아 부산을 포착한 대표 시리즈 〈Another Frame〉으로 시작한다. 점차 도시 내부로 향하는 동선에는 부산의 여러 면모가 담겨있다. 이른바 ‘부산스럽다’고 여겨지는 낡은 구조물과 새롭게 들어선 건물이 한 화면에 공존하며 도시의 변화를 환기한다. 도시 외곽의 빈자리는 토지 이용의 효율성을 극대화하기 위해 빠르게, 그리고 빼곡하게 채워지고 있다. 투박한 콘크리트와 매끈한 통유리로 덮인 고층 빌딩은 수직으로 쭉 뻗어 스카이라인을 이루고, 산업시설은 선과 면, 반복되는 형태와 질서로 허공에 기하학적 형상을 만든다. 개별 사진은 하나의 점처럼 서로 다른 시공간을 품고 있지만 전체를 따라가다 보면 부산의 지형을 그리며 이인미가 바라본 도시의 윤곽이 드러난다.\n\n부산 프랑스문화원 ART SPACE에는 사진가가 그동안 기록해온 자료를 한자리에 모았다. 낡은 골목과 도시의 미세한 틈에서 포착한 시간의 파편을 움직이는 사진으로 보여주는 시적 에세이 다큐멘터리 〈No One Here〉, 부산의 변화하는 모습을 기록한 단채널 비디오 〈Memories of Busan: 1995-2018〉와 〈Layer of Busan Vol.1: Camp Hialeah〉, 북항의 사일로와 크레인, 부두의 산업 구조물, 바다 위를 가로지르는 북항대교를 담은 〈North Port〉에 이르는 영상 작업 4편을 소개한다. 이와 함께 필름, 레포렐로 북, 사진집도 함께 선보인다. 촬영 당시에는 존재했지만 지금은 사라졌거나 모습을 달리한 장소의 흔적을 담은 이 자료들은 ‘흐르는 시간, 남겨진 도시’를 기록해온 이인미의 〈부산 프로젝트〉를 한눈에 보여준다.\n\n빠르게 변화하는 도시의 흐름을 살피고 그 안에서 한순간을 포착해 기록한 것. 이것이 이인미가 《부산 프로젝트 2026》 작가로 선정된 이유라 할 수 있겠다. 부산에 대한 오랜 관심에서 비롯된 작업은 도시를 찾은 이들에게\n\n새로운 시각으로 부산을 이해하는 계기를, 아직 방문하지 않은 이들에게는 익숙한 이미지 너머의 모습을 발견하는 출발점을 제시할 것이다.\n\n고은사진미술관"
+        }
+      },
+      "poster_image_url": "https://www.goeunmuseum.kr/data/file/exhibition/thumb-cef985959ba0b959dc6e297a8b14f0fe_CgBIAzPs_817dc432b8f08980605af924c4d3469815187249_600x400.jpg",
+      "description": "고은사진미술관은 부산 프로젝트 2026, 이인미 《흐르는 도시 FLUID SCAPE》를 오는 9월 16일(수)부터 12월 26(토)까지 개최한다.\n\n〈부산 프로젝트〉는 사진가 한 명을 선정해 ‘부산’의 역사성과 지역성을 각자의 독창적인 시각으로 촬영하도록 지원하고, 그 결과물을 전시와 사진집으로 선보이는 고은사진미술관의 장기 프로젝트이다. 2018년 독특한 시선으로 부산의 형태와 빛깔을 담은 프랑스 사진가 브뤼노 레끼야르(Bruno Réquillart), 2019년 부산의 공장을 촬영한 조춘만, 2022년 사진가의 지난 추억과 잊혀가는 기억을 기록한 박종우에 이어 올해는 이인미가 선정되었다.\n\n전시명은 ‘흐르는’을 의미하는 ‘Fluid’와 ‘풍경’을 뜻하는 ‘Scape’를 결합한 조어다. 생성과 소멸을 거듭하며 잔존하는 것과 새롭게 생겨난 것이 포개진 부산의 다층적인 시간성을 함의한다. 이는 이인미가 바라보는 부산의 풍경이자 전시 전반을 아우르는 뉘앙스이다.\n\n《흐르는 도시 FLUID SCAPE》는 지금도 변하고 있는 부산의 한 시절을 마주하고, 우리가 살아가는 도시를 다시 바라볼 수 있는 자리를 마련한다.\n\n오랜 기간 부산에 몸담고 살아온 ‘내부자’이자 스스로를 ‘도시 아카이브 연구자’라 말하는 이인미는 끊임없이 변모하는 부산을 특유의 건축적 시각으로 담아낸다. 건축학을 전공하고 건축 잡지사의 사진기자로 활동하며 도시 곳곳을 누벼온 사진가는 체득한 건축적 감각을 바탕으로 익숙한 부산의 풍경을 낯설게 포착한다. 대형 카메라의 거꾸로 맺히는 상을 통해 부산을 선과 면, 조형적 형태로 바라보고, 디지털카메라로 복잡한 도시 속 미세한 부분까지 유연하게 담아낸다. 기계적 왜곡을 피하기 위해 활용한 시프트 무브먼트는 건축물의 수직과 수평을 올곧게 포착하고, 이를 이어 붙인 사진은 도시를 한층 확장된 시각으로 보여준다.\n\n이번 전시는 고은사진미술관과 부산 프랑스문화원 ART SPACE(별관) 두 곳에서 펼쳐진다.\n\n고은사진미술관은 이인미가 2024년부터 최근까지 약 3년간 포착한 신작 60여 점으로, 부산 프랑스문화원 ART SPACE는 영상 작업 4편과 필름, 레포렐로 북, 사진집 아카이브 자료로 구성된다.\n\n고은사진미술관 전시는 오래된 복도식 아파트 구조물을 프레임 삼아 부산을 포착한 대표 시리즈 〈Another Frame〉으로 시작한다. 점차 도시 내부로 향하는 동선에는 부산의 여러 면모가 담겨있다. 이른바 ‘부산스럽다’고 여겨지는 낡은 구조물과 새롭게 들어선 건물이 한 화면에 공존하며 도시의 변화를 환기한다. 도시 외곽의 빈자리는 토지 이용의 효율성을 극대화하기 위해 빠르게, 그리고 빼곡하게 채워지고 있다. 투박한 콘크리트와 매끈한 통유리로 덮인 고층 빌딩은 수직으로 쭉 뻗어 스카이라인을 이루고, 산업시설은 선과 면, 반복되는 형태와 질서로 허공에 기하학적 형상을 만든다. 개별 사진은 하나의 점처럼 서로 다른 시공간을 품고 있지만 전체를 따라가다 보면 부산의 지형을 그리며 이인미가 바라본 도시의 윤곽이 드러난다.\n\n부산 프랑스문화원 ART SPACE에는 사진가가 그동안 기록해온 자료를 한자리에 모았다. 낡은 골목과 도시의 미세한 틈에서 포착한 시간의 파편을 움직이는 사진으로 보여주는 시적 에세이 다큐멘터리 〈No One Here〉, 부산의 변화하는 모습을 기록한 단채널 비디오 〈Memories of Busan: 1995-2018〉와 〈Layer of Busan Vol.1: Camp Hialeah〉, 북항의 사일로와 크레인, 부두의 산업 구조물, 바다 위를 가로지르는 북항대교를 담은 〈North Port〉에 이르는 영상 작업 4편을 소개한다. 이와 함께 필름, 레포렐로 북, 사진집도 함께 선보인다. 촬영 당시에는 존재했지만 지금은 사라졌거나 모습을 달리한 장소의 흔적을 담은 이 자료들은 ‘흐르는 시간, 남겨진 도시’를 기록해온 이인미의 〈부산 프로젝트〉를 한눈에 보여준다.\n\n빠르게 변화하는 도시의 흐름을 살피고 그 안에서 한순간을 포착해 기록한 것. 이것이 이인미가 《부산 프로젝트 2026》 작가로 선정된 이유라 할 수 있겠다. 부산에 대한 오랜 관심에서 비롯된 작업은 도시를 찾은 이들에게\n\n새로운 시각으로 부산을 이해하는 계기를, 아직 방문하지 않은 이들에게는 익숙한 이미지 너머의 모습을 발견하는 출발점을 제시할 것이다.\n\n고은사진미술관",
+      "medium": "mixed",
+      "exhibition_type": "solo",
+      "genre_tags": [],
+      "fee_type": "free",
+      "price_min": null,
+      "price_max": null,
+      "start_date": "2026-09-16",
+      "end_date": "2026-12-26",
+      "status": "ongoing",
+      "open_hours": null,
+      "venue": {
+        "id": "e476820a0812",
+        "name": "고은사진미술관",
+        "lang": "ko",
+        "tr": {
+          "en": {
+            "name": "GoEun Museum of Photography"
+          },
+          "ja": {
+            "name": "コウン写真美術館"
+          }
+        },
+        "region": "부산",
+        "district": null,
+        "lat": 35.1631598678535,
+        "lng": 129.141059041505
+      },
+      "artists": [
+        {
+          "id": "58b7b45ed082",
+          "name": "이인미 Lee Inmi",
+          "lang": "ko",
+          "tr": {
+            "en": {
+              "name": "Lee Inmi"
+            },
+            "ja": {
+              "name": "Lee Inmi"
+            }
+          }
+        }
+      ],
+      "source_url": "https://www.goeunmuseum.kr/bbs/board.php?bo_table=exhibition&wr_id=247",
       "featured": false,
       "popularity_score": null
     }
@@ -195801,6 +195911,19 @@
         },
         "en": {
           "name": "Tomoyuki Hoshino"
+        }
+      }
+    },
+    {
+      "id": "58b7b45ed082",
+      "name": "이인미 Lee Inmi",
+      "lang": "ko",
+      "tr": {
+        "en": {
+          "name": "Lee Inmi"
+        },
+        "ja": {
+          "name": "Lee Inmi"
         }
       }
     }
