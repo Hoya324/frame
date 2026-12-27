@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T19:56:38.888599+00:00",
+  "generated_at": "2026-12-27T22:10:53.297057+00:00",
   "exhibitions": [
     {
       "id": "aa1868e0dbbf",
@@ -103714,7 +103714,7 @@
       "price_max": null,
       "start_date": "2026-11-25",
       "end_date": "2026-12-26",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "faa42437658a",
@@ -107636,7 +107636,7 @@
       "price_max": null,
       "start_date": "2026-11-14",
       "end_date": "2026-12-26",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "b68c87a1a34a",
@@ -114166,7 +114166,7 @@
       "price_max": null,
       "start_date": "2026-12-02",
       "end_date": "2026-12-26",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "b3002506ba4c",
@@ -121797,7 +121797,7 @@
       "price_max": null,
       "start_date": "2026-12-04",
       "end_date": "2026-12-26",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "37f737766ac5",
@@ -124062,7 +124062,7 @@
       "price_max": null,
       "start_date": "2026-12-05",
       "end_date": "2026-12-26",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "be10beff4319",
@@ -129769,7 +129769,7 @@
       "price_max": null,
       "start_date": "2026-12-09",
       "end_date": "2026-12-26",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "c22f91d83796",
@@ -130319,7 +130319,7 @@
       "price_max": null,
       "start_date": "2026-12-02",
       "end_date": "2026-12-26",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "8004898c1a17",
@@ -132920,7 +132920,7 @@
       "price_max": null,
       "start_date": "2026-12-12",
       "end_date": "2026-12-26",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "20d71b588edd",
@@ -133111,7 +133111,7 @@
       "price_max": null,
       "start_date": "2026-12-09",
       "end_date": "2026-12-26",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "c6edd85e51f2",
@@ -138091,7 +138091,7 @@
       "price_max": null,
       "start_date": "2026-12-27",
       "end_date": "2027-01-17",
-      "status": "upcoming",
+      "status": "ongoing",
       "open_hours": null,
       "venue": {
         "id": "208281999b2e",
@@ -138156,7 +138156,7 @@
       "price_max": null,
       "start_date": "2026-12-27",
       "end_date": "2027-01-03",
-      "status": "upcoming",
+      "status": "ongoing",
       "open_hours": null,
       "venue": {
         "id": "738d5e32c439",
@@ -139094,7 +139094,7 @@
       "price_max": null,
       "start_date": "2026-09-16",
       "end_date": "2026-12-26",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "e476820a0812",
@@ -139129,6 +139129,55 @@
         }
       ],
       "source_url": "https://www.goeunmuseum.kr/bbs/board.php?bo_table=exhibition&wr_id=247",
+      "featured": false,
+      "popularity_score": null
+    },
+    {
+      "id": "bc1cd432d24a",
+      "source": "place_m",
+      "title": "第36回 写真の会賞受賞展",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "title": "제36회 샤신노카이 상 수상전",
+          "description": "2027.02.15 - 2027.02.21 제36회 샤신노카이 상 수상전 샤신노카이는 제36회 샤신노카이 상을 오치아이 유리코의 사진집 『동유럽 1989 EASTERN EUROPE』(푸르나 북스), 전람회 \"CORNEREVA ROMANIA 1991\"(갤러리 토세이), \"기누 할머니와 90년의 여정―환상의 구만주에 살다\"(OGU MAG)에 수여하기로 결정하고, 이 세 작품의 수상전을 개최하기로 결정했다. 수상작을 다큐멘터리로 파악할 경우, 동유럽의 민주화와 전후를 기이하게 살아남은 현상은 이미 많이 보도되어 있지만, 여성 사진가의 눈을 통해 순수하게 포착하고 있다는 점에서 특이한 것으로 여겨졌다. 또한 최근 여성 사진가의 활동에 대한 재평가 분위기가 고조되고 있는 점과 과거의 작품을 다시 한번 되돌아보는 행위가 작품 평가와 맞물렸다. 전쟁의 발소리가 가까이서 들리고, 경제에서는 빈부격차의 확대, 물가 상승이 지속되어 시민 생활이 위협받는 지금야말로 사진을 통한 순수한 다큐멘터리 작업에 빛을 비추고 세계의 현상을 다시 돌아볼 때가 온 것이 아닐까. (심사평에서)"
+        },
+        "en": {
+          "title": "The 36th Shashin-no-Kai Award Exhibition",
+          "description": "2027.02.15 - 2027.02.21 The 36th Shashin-no-Kai Award Exhibition Shashin-no-Kai has decided to present the 36th Shashin-no-Kai Award to Yuriko Ochiai for her photo book \"EASTERN EUROPE 1989\" (Purna Books), exhibition \"CORNEREVA ROMANIA 1991\" (Gallery Tosei), and exhibition \"A 90-Year Journey with Grandma Kinu: Living in the Illusory Former Manchuria\" (OGU MAG), and has decided to hold an exhibition featuring these three award-winning works. Viewed as documentaries, the phenomena of surviving the democratization of Eastern Europe and the post-war era through unusual twists of fate have already been widely reported, yet they were deemed unique in how they are purely captured through a female photographer's gaze. Furthermore, the recent growing momentum to re-evaluate the activities of female photographers and the act of revisiting past works coincided with the evaluation of these works. Now, more than ever, as the footsteps of war are heard close by, and in the economy, the widening gap between the rich and the poor and rising prices continue to threaten civilian life, is it not time to shine a light on the work of pure documentary photography and review the current state of the world? (From the juror's statement)"
+        }
+      },
+      "poster_image_url": "https://www.placem.com/schedule/2027/main/20270215/ochiai_01.jpg",
+      "description": "2027.02.15 - 2027.02.21 第36回 写真の会賞受賞展 写真の会は、第36回写真の会賞に、落合由利子による作品集『東欧 1989 EASTERN EUROPE』（プルナブックス）、展覧会「CORNEREVA ROMANIA 1991」（ギャラリー冬青）、「絹ばあちゃんと90年の旅―幻の旧満州に生きて」（OGU MAG）に授与することを決定し、同三作品の受賞展を開催することを決定した。受賞作をドキュメンタリーとして捉えた場合、東欧の民主化と戦後を数奇に生き抜いた事象は、すでに多く報道されているが、女性写真家の眼によって純粋に捉えているという点において特異なものであると捉えられた。また昨今、女性写真家の活動に対する再評価の機運が高まっていることや、過去の作品をいま一度見直す行為が作品の評価と重なった。戦争の足音が身近に聞こえ、経済においては貧富の差の拡大、物価高が続き市民生活が脅かされるいまこそ、写真による純粋なドキュメンタリーの仕事に光を当て、世界の現状を見直す時が来たのではないだろうか。（選評より）",
+      "medium": "photo",
+      "exhibition_type": "curated",
+      "genre_tags": [],
+      "fee_type": "free",
+      "price_min": null,
+      "price_max": null,
+      "start_date": "2027-02-15",
+      "end_date": "2027-02-21",
+      "status": "upcoming",
+      "open_hours": null,
+      "venue": {
+        "id": "2da18874aafa",
+        "name": "Place M",
+        "lang": "en",
+        "tr": {
+          "ko": {
+            "name": "Place M"
+          },
+          "ja": {
+            "name": "Place M"
+          }
+        },
+        "region": "東京",
+        "district": null,
+        "lat": 35.6877688,
+        "lng": 139.7125787
+      },
+      "artists": [],
+      "source_url": "https://www.placem.com/schedule/2027/main/20270215/exhibition.php",
       "featured": false,
       "popularity_score": null
     }
