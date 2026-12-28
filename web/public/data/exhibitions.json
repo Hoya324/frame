@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T12:01:36.023091+00:00",
+  "generated_at": "2026-12-28T19:48:15.316699+00:00",
   "exhibitions": [
     {
       "id": "aa1868e0dbbf",
@@ -74386,8 +74386,8 @@
         },
         "region": "서울",
         "district": null,
-        "lat": null,
-        "lng": null
+        "lat": 37.45774583773384,
+        "lng": 126.89553915985154
       },
       "artists": [],
       "source_url": "https://sema.seoul.go.kr/kr/whatson/exhibition/detail?exNo=1565012",
@@ -148923,8 +148923,8 @@
       "district": null,
       "address": null,
       "country": "KR",
-      "lat": null,
-      "lng": null,
+      "lat": 37.45774583773384,
+      "lng": 126.89553915985154,
       "website": null
     },
     {
