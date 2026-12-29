@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T22:50:32.223826+00:00",
+  "generated_at": "2026-12-29T02:03:22.434115+00:00",
   "exhibitions": [
     {
       "id": "aa1868e0dbbf",
@@ -77645,7 +77645,7 @@
           "description": "The Watari-um Museum will host the first full-scale exhibition in Japan by architects Wang Shu and Lu Wenyu, recipients of the Pritzker Prize (2012) and general curators of the Venice Biennale International Architecture Exhibition (2027) next year, starting this December.\n\nSince establishing Amateur Architecture Studio (業餘建築工作室) in Hangzhou, China, in 1997, Wang and Lu have pursued unique architectural practices in contemporary China, amidst rapid urbanization and economic growth. Their concept, “Architecture as Garden (建築即園林),” stems from a deep insight into “Yuanlin,” traditional Chinese gardens. Yuanlin are spaces where elements such as trees, stones, water, bridges, and pavilions are combined, and natural and artificial objects merge to create a single world. They are not nature as it is, but another environment born from the intersection of nature and human imagination. Embracing this literati garden philosophy into contemporary architecture, Wang and Lu have pioneered new possibilities in architecture, drawing inspiration from Yuanlin, Sansuiga (landscape painting), poetry, crafts, and materials and techniques rooted in the land. Materials such as tiles, bricks, earth, wood, and bamboo collected from demolished villages are not merely recycled materials in their architecture. They are important mediums for awakening the fading memories of the land and allowing a different sense of time to flow into new urban life.\n\nThis exhibition introduces their architectural world, where nature and artifice, material and body, memory and future intersect, through full-scale mock-ups, drawings, models, sketches, videos, photographs, and a newly designed and constructed tea house. It is an exhibition where visitors can experience the charm of their architecture, which has matured over time, by walking through the Watari-um Museum's exhibition space as a “garden.”"
         }
       },
-      "poster_image_url": "https://cdn.prod.tabdev.net/asset_files/uploaded/2026-08/1dcdd2d5/press_release%20(1).jpg",
+      "poster_image_url": "https://cdn.prod.tabdev.net/asset_files/uploaded/2026-12/d5defe0b/8322a51f-4b15-469d-90a1-49bcc0938ee7.jpeg",
       "description": "ワタリウム美術館では、本年12月より、プリツカー賞（2012）を受賞し、来年はヴェネチア・ビエンナーレ国際建築展の総合キュレーター（2027）を務める建築家、ワン・シュウと、ルー・ウェンユーの、日本で初めての本格的な展覧会を開催いたします。\n\nワンとルーは、1997年に中国・杭州でアマチュア・アーキテクチャー・スタジオ(業余建築工作室)を設立して以来、急速な都市化と経済成長が進む現代中国において、独自の建築実践を続けてきました。彼らが掲げる「建築すなわち庭(建築即園林)」という考え方は、中国の伝統的な庭園である「園林」への深い洞察から生まれたものです。園林とは、木、石、水、橋、亭などの要素が組み合わされ、自然物と人工物が溶け合うことによって、ひとつの世界を立ち上げる空間です。それは、ありのままの自然ではなく、自然と人間の想像力が交わることで生まれる、もうひとつの環境でもあります。ワンとルーは、この文人的な庭の思想を現代建築へと引き受けながら、園林、山水画、詩文、工芸、そして土地に根ざした素材や技術を手がかりに、建築の新しい可能性を切り拓いてきました。解体された村落から集められた瓦やレンガ、土、木、竹といった素材は、彼らの建築において単なるリサイクル材ではありません。それらは、失われつつある土地の記憶を呼び覚まし、新しい都市生活のなかに、別の時間を流れ込ませるための重要な媒体です。\n\n本展では、原寸モックアップ、図面、模型、スケッチ、映像、写真、そして今回新たに設計・施工される茶室などを通じて、自然と人工、素材と身体、記憶と未来が交わる彼らの建築世界を紹介します。ワタリウム美術館の展示空間をひとつの「庭」として歩きながら、時間をかけて成熟してきた彼らの建築の魅力を体感する展覧会です。",
       "medium": "mixed",
       "exhibition_type": "group",
@@ -81122,7 +81122,7 @@
       "price_max": null,
       "start_date": "2026-08-29",
       "end_date": "2026-12-27",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "819ff2c410b7",
@@ -92586,7 +92586,7 @@
       "price_max": null,
       "start_date": "2026-10-01",
       "end_date": "2026-12-28",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "c15fb8bc2960",
@@ -93209,7 +93209,7 @@
       "price_max": null,
       "start_date": "2026-09-05",
       "end_date": "2026-12-27",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "91353358f8a6",
@@ -93878,7 +93878,7 @@
       "price_max": null,
       "start_date": "2026-10-01",
       "end_date": "2026-12-27",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "54c1740b50d0",
@@ -97986,7 +97986,7 @@
       "price_max": 5000,
       "start_date": "2026-09-12",
       "end_date": "2026-12-27",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": "수~일요일 11:00~18:00",
       "venue": {
         "id": "c37f03959bac",
@@ -104734,7 +104734,7 @@
       "price_max": null,
       "start_date": "2026-12-21",
       "end_date": "2026-12-27",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "2da18874aafa",
@@ -105548,7 +105548,7 @@
       "price_max": null,
       "start_date": "2026-10-31",
       "end_date": "2026-12-27",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "c0f10c809bc4",
@@ -111870,7 +111870,7 @@
       "price_max": null,
       "start_date": "2026-11-28",
       "end_date": "2026-12-27",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "ec7e14bc9bb2",
@@ -112363,7 +112363,7 @@
       "price_max": null,
       "start_date": "2026-11-21",
       "end_date": "2026-12-27",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "fa72be04ed49",
@@ -112515,7 +112515,7 @@
       "price_max": null,
       "start_date": "2026-11-13",
       "end_date": "2026-12-27",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "d32acb7ca12b",
@@ -115126,7 +115126,7 @@
       "price_max": null,
       "start_date": "2026-11-22",
       "end_date": "2026-12-27",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "3ff6b1ad4db6",
@@ -115189,7 +115189,7 @@
       "price_max": null,
       "start_date": "2026-11-21",
       "end_date": "2026-12-27",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "f463daf15a4a",
@@ -115944,7 +115944,7 @@
       "price_max": null,
       "start_date": "2026-12-10",
       "end_date": "2026-12-27",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "cd15b30513c1",
@@ -116855,7 +116855,7 @@
       "price_max": null,
       "start_date": "2026-12-04",
       "end_date": "2026-12-27",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "76373e5b77c3",
@@ -117300,7 +117300,7 @@
       "price_max": null,
       "start_date": "2026-12-21",
       "end_date": "2026-12-27",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "fb1a5d12be7b",
@@ -118167,7 +118167,7 @@
       "price_max": null,
       "start_date": "2026-12-15",
       "end_date": "2026-12-27",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "54c1740b50d0",
@@ -118445,7 +118445,7 @@
       "price_max": null,
       "start_date": "2026-12-15",
       "end_date": "2026-12-27",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "5163e693d1ea",
@@ -122961,7 +122961,7 @@
       "price_max": null,
       "start_date": "2026-12-18",
       "end_date": "2026-12-27",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "afe71f7d0299",
@@ -123761,7 +123761,7 @@
       "price_max": null,
       "start_date": "2026-12-09",
       "end_date": "2026-12-27",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "643b1feb30fb",
@@ -126115,7 +126115,7 @@
       "price_max": 1000,
       "start_date": "2026-11-25",
       "end_date": "2026-12-27",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": "화-일 10:00-18:00 / 월요일 휴관",
       "venue": {
         "id": "ec5abc695547",
@@ -126339,7 +126339,7 @@
       "price_max": null,
       "start_date": "2026-12-21",
       "end_date": "2026-12-27",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "c14ca06b0c47",
@@ -126604,7 +126604,7 @@
       "price_max": null,
       "start_date": "2026-12-11",
       "end_date": "2026-12-27",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "db298c003733",
@@ -129881,7 +129881,7 @@
       "price_max": null,
       "start_date": "2026-12-19",
       "end_date": "2026-12-27",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "7af0a9a6cb0e",
@@ -130536,7 +130536,7 @@
       "price_max": null,
       "start_date": "2026-12-09",
       "end_date": "2026-12-27",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "ccea32f45898",
@@ -131066,7 +131066,7 @@
       "price_max": null,
       "start_date": "2026-12-11",
       "end_date": "2026-12-27",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "50bfb163ce9a",
@@ -131895,7 +131895,7 @@
       "price_max": null,
       "start_date": "2026-12-23",
       "end_date": "2026-12-28",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "bcf24b2b7b2c",
@@ -131944,7 +131944,7 @@
       "price_max": null,
       "start_date": "2026-12-04",
       "end_date": "2026-12-27",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": "평일(화~금) 10:00~21:00 주말(토~일) 10:00~18:00",
       "venue": {
         "id": "bf1a1d515ef4",
@@ -133872,7 +133872,7 @@
       "price_max": null,
       "start_date": "2026-12-12",
       "end_date": "2026-12-27",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "8636eee8562b",
@@ -135880,7 +135880,7 @@
       "price_max": null,
       "start_date": "2026-12-17",
       "end_date": "2026-12-27",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "10849331c937",
@@ -139178,6 +139178,69 @@
       },
       "artists": [],
       "source_url": "https://www.placem.com/schedule/2027/main/20270215/exhibition.php",
+      "featured": false,
+      "popularity_score": null
+    },
+    {
+      "id": "4fe9c5118213",
+      "source": "tokyo_art_beat",
+      "title": "齋藤芽生 「最涯商店 窓中劇」",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "title": "사이토 메이 \"가장 끝 상점 창중극\"",
+          "description": "여행을 창작의 원천으로 삼아 온 사이토 메이. 동질화가 진행되는 거리를 떠나 화가는 끝없는 땅을 향한다. 그 시선에는 사회를 향한 은밀한 비판적 시각이 깃들어 있다. 흔한 상점의 창문을 그리면서도 그 회화에는 비현실적인 아라가 피어오른다. 여행의 기록으로 촬영한 사진을 바탕으로 처음으로 색연필을 사용하여 그린 신작을 발표. 회화와 사진을 통한 설치 작업을 선보입니다.\n\n[관련 이벤트]\n토크 이벤트\n일시: 1월 23일(토) 14:00~15:30\n게스트: 사이토 메이, 진행: 후루하타 치카코\n정원: 20명 ※예약제\n※이벤트 세부 사항 및 신청 방법은 공식 홈페이지를 확인해 주세요."
+        },
+        "en": {
+          "title": "Mei Saito \"Saigai Shoten Sochugeki\"",
+          "description": "Mei Saito has long used travel as a source of creation. Leaving behind increasingly homogenized streetscapes, the painter heads for remote, faraway lands. Her gaze harbors a subtle critique of society. While depicting the windows of ordinary shops, her paintings radiate a surreal aura. Based on photographs taken as records of her travels, she presents new works created for the first time using colored pencils. An installation featuring paintings and photographs will be on display.\n\n[Related Event]\nTalk Event\nDate & Time: Saturday, January 23, 14:00–15:30\nGuest: Mei Saito, Interviewer: Chikako Furuhata\nCapacity: 20 people (Reservation required)\n*Please check the official website for event details and application instructions."
+        }
+      },
+      "poster_image_url": "https://cdn.prod.tabdev.net/asset_files/uploaded/2026-12/0c54b5f2/c08f5753-2c90-4465-a56a-b10cdcdd9d8d.jpg",
+      "description": "旅を創作の源泉としてきた齋藤芽生。均質化が進む街並みを離れ、画家は、さいはての地を目指す。その視線には、社会への密かな批評性が宿っている。ありふれた商店の窓を描きながら、その絵画には非現実のオーラが立ち昇る。旅の記録として撮影した写真をもとに、初めて色鉛筆を用いて描いた新作を発表。絵画と写真によるインスタレーションを展開します。\n\n[関連イベント]\nトークイベント\n日時: 1月23日（土）14:00～15:30\nゲスト: 齋藤芽生、聞き手: 降旗千賀子\n定員: 20名 ※予約制\n※イベント詳細・お申し込み方法は公式ホームページよりご確認ください。",
+      "medium": "photo",
+      "exhibition_type": "solo",
+      "genre_tags": [],
+      "fee_type": "free",
+      "price_min": null,
+      "price_max": null,
+      "start_date": "2027-01-09",
+      "end_date": "2027-02-13",
+      "status": "upcoming",
+      "open_hours": null,
+      "venue": {
+        "id": "c6edd85e51f2",
+        "name": "ギャラリー・アートアンリミテッド",
+        "lang": "ja",
+        "tr": {
+          "ko": {
+            "name": "갤러리 아트 언리미티드"
+          },
+          "en": {
+            "name": "Gallery Art Unlimited"
+          }
+        },
+        "region": "六本木、乃木坂",
+        "district": null,
+        "lat": 35.66679278605789,
+        "lng": 139.7273010192391
+      },
+      "artists": [
+        {
+          "id": "06106b692d62",
+          "name": "齋藤芽生",
+          "lang": "ja",
+          "tr": {
+            "ko": {
+              "name": "사이토 메이"
+            },
+            "en": {
+              "name": "Mei Saito"
+            }
+          }
+        }
+      ],
+      "source_url": "https://www.tokyoartbeat.com/events/-/Meo-Saito-The-Shoppes-At-Last-Horizon-Window-Play/95360-DA8/2027-01-09",
       "featured": false,
       "popularity_score": null
     }
@@ -195973,6 +196036,19 @@
         },
         "ja": {
           "name": "Lee Inmi"
+        }
+      }
+    },
+    {
+      "id": "06106b692d62",
+      "name": "齋藤芽生",
+      "lang": "ja",
+      "tr": {
+        "ko": {
+          "name": "사이토 메이"
+        },
+        "en": {
+          "name": "Mei Saito"
         }
       }
     }
