@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T17:39:44.490425+00:00",
+  "generated_at": "2027-01-01T23:37:17.710294+00:00",
   "exhibitions": [
     {
       "id": "aa1868e0dbbf",
@@ -69766,7 +69766,7 @@
       "price_max": 0,
       "start_date": "2026-07-31",
       "end_date": "2026-12-31",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": "· 월~금요일 10:00~18:00\n· 수요일 14:00~18:00",
       "venue": {
         "id": "48954fac2433",
@@ -108003,7 +108003,7 @@
       "price_max": null,
       "start_date": "2026-10-23",
       "end_date": "2026-12-31",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "d2e95c70b2bc",
@@ -125723,7 +125723,7 @@
       "price_max": null,
       "start_date": "2026-09-01",
       "end_date": "2026-12-31",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": "18:00-23:00",
       "venue": {
         "id": "c1eb56770e08",
@@ -125770,7 +125770,7 @@
       "price_max": null,
       "start_date": "2025-12-02",
       "end_date": "2026-12-31",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": "10:00 ~ 18:00",
       "venue": {
         "id": "a50042165ab6",
@@ -136489,7 +136489,7 @@
       "price_max": null,
       "start_date": "2026-12-23",
       "end_date": "2026-12-31",
-      "status": "ongoing",
+      "status": "past",
       "open_hours": null,
       "venue": {
         "id": "0ab936137d00",
@@ -139241,6 +139241,57 @@
         }
       ],
       "source_url": "https://www.tokyoartbeat.com/events/-/Meo-Saito-The-Shoppes-At-Last-Horizon-Window-Play/95360-DA8/2027-01-09",
+      "featured": false,
+      "popularity_score": null
+    },
+    {
+      "id": "d1d6612c3b3a",
+      "source": "tokyo_art_beat",
+      "title": "「Find it」",
+      "lang": "en",
+      "tr": {
+        "ko": {
+          "title": "「Find it」",
+          "description": "갤러리 명칭 변경에 맞춰 개최되는 전람회입니다. 사진, 에디션, 프린트를 중심으로 국내외 작가들의 작품 약 60점을 전시합니다."
+        },
+        "ja": {
+          "title": "「Find it」"
+        },
+        "en": {
+          "description": "An exhibition held in conjunction with the gallery's name change. It features approximately 60 works by domestic and international artists, centered around photography, editions, and prints."
+        }
+      },
+      "poster_image_url": "https://cdn.prod.tabdev.net/asset_files/uploaded/2027-01/a7949920/e775d823-450b-4cbd-a6eb-0a262c4fe1df.png",
+      "description": "ギャラリーの名称変更にあわせて開催する展覧会。写真、エディション、プリントを中心に、国内外の作家による作品約60点を展示します。",
+      "medium": "photo",
+      "exhibition_type": "curated",
+      "genre_tags": [],
+      "fee_type": "free",
+      "price_min": null,
+      "price_max": null,
+      "start_date": "2027-01-12",
+      "end_date": "2027-01-18",
+      "status": "upcoming",
+      "open_hours": null,
+      "venue": {
+        "id": "de67b716aeba",
+        "name": "suematsu",
+        "lang": "en",
+        "tr": {
+          "ko": {
+            "name": "스에마츠"
+          },
+          "ja": {
+            "name": "スエマツ"
+          }
+        },
+        "region": "六本木、乃木坂",
+        "district": null,
+        "lat": 35.66747,
+        "lng": 139.7297
+      },
+      "artists": [],
+      "source_url": "https://www.tokyoartbeat.com/events/-/Find-it/Suematsu/2027-01-12",
       "featured": false,
       "popularity_score": null
     }
@@ -153902,6 +153953,27 @@
       "country": "JP",
       "lat": 35.67404967607602,
       "lng": 139.76834873720577,
+      "website": null
+    },
+    {
+      "id": "de67b716aeba",
+      "name": "suematsu",
+      "lang": "en",
+      "tr": {
+        "ko": {
+          "name": "스에마츠"
+        },
+        "ja": {
+          "name": "スエマツ"
+        }
+      },
+      "venue_type": "other",
+      "region": "六本木、乃木坂",
+      "district": null,
+      "address": null,
+      "country": "JP",
+      "lat": 35.66747,
+      "lng": 139.7297,
       "website": null
     }
   ],
